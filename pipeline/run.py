@@ -1,6 +1,6 @@
 """Pipeline entry point.
 
-  python pipeline/run.py daily      # after market close: NSE bhavcopy prices, feeds, rotating fundamentals
+  python pipeline/run.py daily      # after market close: day's prices (NSE bhavcopy, or Yahoo until it is out), feeds, rotating fundamentals
   python pipeline/run.py weekly     # full price re-sync from Yahoo (re-adjusts splits) + more fundamentals
   python pipeline/run.py full       # first-time backfill of everything
   python pipeline/run.py analyze    # rebuild site data only
@@ -19,7 +19,7 @@ from common import FUND, read_json
 from analyze import build_all
 from events import fetch_feeds, load_events
 from fundamentals import refresh_fundamentals
-from prices import append_bhavcopies, backfill_yf, corporate_action_suspects, price_path
+from prices import append_bhavcopies, append_yahoo_today, backfill_yf, corporate_action_suspects, price_path
 from screener_import import import_all
 from universe import refresh_universe
 
@@ -84,7 +84,9 @@ def main():
             backfill_yf(missing, period="max")
         got = append_bhavcopies(syms)
         print("bhavcopy days appended:", got, flush=True)
-        if not got:  # NSE unreachable -> fall back to Yahoo's recent bars
+        early = append_yahoo_today(syms)  # nothing to do once today's bhavcopy is in
+        print("provisional Yahoo closes for today:", len(early), flush=True)
+        if not got and not early:  # NSE unreachable -> fall back to Yahoo's recent bars
             backfill_yf(syms, period="1mo")
         sus = corporate_action_suspects(syms)
         if sus:  # a split/bonus since the last weekly re-sync: re-download those stocks fully adjusted

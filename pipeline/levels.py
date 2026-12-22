@@ -80,6 +80,7 @@ import os
 from concurrent.futures import ProcessPoolExecutor
 
 from common import ROOT
+from prices import provisional_date
 
 HIST_BARS = 500           # about two trading years of history
 CACHE = ROOT / "data" / "cache" / "levels"
@@ -102,6 +103,14 @@ def _bar_levels(ind, c: pd.DataFrame) -> list:
 
 def _fingerprint(c: pd.DataFrame) -> list:
     return [c["time"].tolist(), [round(x, 2) for x in c["close"].tolist()]]
+
+
+def _without_bar(h: dict, day: str | None) -> dict:
+    """The per-bar lists without the candle dated `day`."""
+    if day not in h["t"]:
+        return h
+    i = h["t"].index(day)
+    return {k: v[:i] + v[i + 1:] for k, v in h.items()}
 
 
 def history_for(sym: str, prices: pd.DataFrame, sets=None, cache=None, hist_bars=None) -> dict:
@@ -146,7 +155,9 @@ def history_for(sym: str, prices: pd.DataFrame, sets=None, cache=None, hist_bars
             lv.append(_bar_levels(ind, c))
         out[key] = {"t": times[start:], "c": closes[start:], "lv": lv}
     out["v"] = CACHE_VERSION
-    path.write_text(json.dumps(out, separators=(",", ":")))
+    prov = provisional_date(sym)  # that bar will still change: recompute it next run
+    keep = {k: _without_bar(v, prov) if k != "v" else v for k, v in out.items()}
+    path.write_text(json.dumps(keep, separators=(",", ":")))
     return out
 
 

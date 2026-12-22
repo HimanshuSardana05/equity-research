@@ -28,7 +28,8 @@ Charts use TradingView's open-source [lightweight-charts](https://github.com/tra
 
 `.github/workflows/update.yml` runs:
 
-* **18:00 IST, Monday to Friday**: appends the day's NSE bhavcopy closes, collects new filings, refreshes fundamentals for companies that just reported plus a rotating slice of the others, rebuilds every metric and redeploys the site.
+* **16:00 IST, Monday to Friday**: stores the day's closes, collects new filings, refreshes fundamentals for companies that just reported plus a rotating slice of the others, rebuilds every metric and redeploys the site. NSE publishes its official closing file at about 16:33 IST, so this run uses Yahoo's closes for the day.
+* **16:45 IST, Monday to Friday**: the same update again, replacing Yahoo's closes with NSE's official ones. GitHub can start scheduled runs hours late.
 * **Saturday morning**: a full price re-sync from Yahoo (which picks up split adjustments) and a larger fundamentals refresh.
 * **On push** of a Screener export or app change: a rebuild.
 
