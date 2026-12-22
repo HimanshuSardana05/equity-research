@@ -2,7 +2,10 @@ name: Update data and publish
 
 on:
   schedule:
-    - cron: "30 12 * * 1-5"   # 18:00 IST, Mon-Fri, after NSE bhavcopy is published
+    # GitHub often starts these hours late. A daily run dispatched from outside at 16:00 IST is the on-time one;
+    # these are the backup, and they replace Yahoo's closes with NSE's official ones (file out at about 16:33 IST).
+    - cron: "30 10 * * 1-5"   # 16:00 IST, Mon-Fri, just after market close
+    - cron: "15 11 * * 1-5"   # 16:45 IST, Mon-Fri, after NSE bhavcopy is published
     - cron: "0 3 * * 6"       # Saturday 08:30 IST: full price re-sync + bigger fundamentals refresh
   workflow_dispatch:
     inputs:

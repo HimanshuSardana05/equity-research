@@ -1273,7 +1273,7 @@ async function viewNews(){
   const v=$("#view");v.innerHTML='<div class="empty">Loading…</div>';
   let ev=[];try{ev=await getJSON("data/events.json")}catch(e){}
   const subj=[...new Set(ev.map(e=>e.subject).filter(Boolean))].sort();
-  v.innerHTML=`<div class="grid" style="gap:var(--s4)"><div><h1>Announcements</h1><p class="muted" style="margin:4px 0 0">Nifty 500 filings from NSE's public feeds, collected every evening. History grows from the day the app started.</p></div>
+  v.innerHTML=`<div class="grid" style="gap:var(--s4)"><div><h1>Announcements</h1><p class="muted" style="margin:4px 0 0">Nifty 500 filings from NSE's public feeds, collected after market close on weekdays. History grows from the day the app started.</p></div>
    <div class="row"><select id="ns" aria-label="Type"><option value="">All types</option>${subj.map(s=>`<option>${esc(s)}</option>`).join("")}</select><input id="nq" placeholder="Filter by symbol" aria-label="Filter by symbol"></div>
    <div class="card" id="nf"></div></div>`;
   const draw=()=>{const s=$("#ns").value,q=$("#nq").value.trim().toUpperCase();const it=ev.filter(e=>(!s||e.subject===s)&&(!q||e.symbol.includes(q))).slice(0,200);$("#nf").innerHTML=feedHtml(it)||"<p class='muted'>Nothing yet.</p>"};
@@ -1303,7 +1303,7 @@ async function viewScrip(sym){
   const opts=(S.summary||[]).map(x=>`<option value="${esc(x.symbol)}">${esc(x.name||"")}</option>`).join("");
   v.innerHTML=`<div class="grid" style="gap:var(--s4)">
    <div><h1>${esc(r.name||sym)} <span class="mono note">${esc(sym)}</span></h1>
-    <p class="muted" style="margin:4px 0 0">Latest news headlines with links to the original sources, collected every evening from Google News. ${nw?`Last checked ${esc((nw.updated||"").replace("T"," "))} UTC.`:""}</p>
+    <p class="muted" style="margin:4px 0 0">Latest news headlines with links to the original sources, collected after market close on weekdays from Google News. ${nw?`Last checked ${esc((nw.updated||"").replace("T"," "))} UTC.`:""}</p>
     <div class="row" style="margin-top:8px;gap:8px;flex-wrap:wrap"><input id="sn-pick" list="sn-list" placeholder="Another company (symbol)" aria-label="Pick company" style="max-width:240px"><datalist id="sn-list">${opts}</datalist>
      <a class="pill" href="#company-${enc(sym)}" style="border-color:var(--line);text-decoration:none;color:var(--ink)">Company page</a></div></div>
    <div class="card"><h2 style="margin-top:0">In brief</h2>
@@ -1327,7 +1327,7 @@ function viewMethod(){
   const c=S.meta.config||{};
   $("#view").innerHTML=`<div class="prose">
   <h1>How the valuation works</h1>
-  <p>Every evening after NSE closes, the pipeline pulls official closing prices, new filings and refreshed fundamentals, then recomputes everything below. It is a research aid. It is not investment advice.</p>
+  <p>At 4 PM IST on weekdays, just after NSE closes, the pipeline pulls the day's closing prices (Yahoo's first, replaced by NSE's official ones once published), new filings and refreshed fundamentals, then recomputes everything below. It is a research aid. It is not investment advice.</p>
   <h2>1. Coffee Can filter (primary)</h2>
   <p>From Saurabh Mukherjea's <i>Coffee Can Investing</i>: a company qualifies only if revenue grew more than ${pct(c.cc_rev_growth,0)} and ROCE was above ${pct(c.cc_roce,0)} in <b>every</b> one of the last ${c.cc_years} years. Missing one year fails it. That is the point: consistency signals a durable moat. For lenders, ROE stands in for ROCE until the book's exact banking criteria are added. With fewer than 10 years of data the result reads "passes N years", and adding a Screener export completes the test.</p>
   <h2>2. Buffett-style quality</h2>

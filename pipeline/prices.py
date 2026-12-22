@@ -4,21 +4,27 @@
   and bonus issues (what charts show). The "adj" column is Yahoo's dividend factor (Adj Close / Close): multiply
   prices by it for total-return figures (the backtest and research do this).
 * A daily close that jumps like a split or bonus triggers a Yahoo re-download for that stock the same day.
-* Daily append: NSE's official end-of-day bhavcopy (public archive file).
+* Daily append: NSE's official end-of-day bhavcopy (public archive file, out at about 16:33 IST).
+* The 16:00 IST run is earlier than that file, so it stores Yahoo's bar for the day and lists those stocks in
+  data/raw/provisional.json. The next run that finds the official file overwrites them.
 """
 from __future__ import annotations
 
 import io
 import zipfile
-from datetime import date, timedelta
+from datetime import date, datetime, time, timedelta, timezone
 
 import pandas as pd
 import requests
 
-from common import PRICES, UA, yf_symbol
+from common import PRICES, RAW, UA, read_json, write_json, yf_symbol
 
 BHAV_URL = "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_{d}_F_0000.csv.zip"
 
+
+IST = timezone(timedelta(hours=5, minutes=30))
+SETTLED = time(15, 50)  # market closes 15:30 IST; Yahoo runs up to 15 minutes behind
+PROVISIONAL = RAW / "provisional.json"  # {symbol: date} for bars still waiting for NSE's official close
 
 COLS = ["open", "high", "low", "close", "volume", "adj"]
 
@@ -50,6 +56,52 @@ def save_prices(sym, df: pd.DataFrame):
     out.to_csv(price_path(sym), date_format="%Y-%m-%d")
 
 
+def drop_unfinished(df: pd.DataFrame, now: datetime | None = None) -> pd.DataFrame:
+    """Remove today's bar while the market is still trading: Yahoo serves a half-finished one."""
+    now = now or datetime.now(IST)
+    if now.time() >= SETTLED:
+        return df
+    return df[df.index < pd.Timestamp(now.date())]
+
+
+def provisional_date(sym) -> str | None:
+    """Date of the stock's bar that still waits for NSE's official close. Don't cache results for that bar."""
+    return (read_json(PROVISIONAL, {}) or {}).get(sym)
+
+
+def append_yahoo_today(symbols: list[str], batch=50, now: datetime | None = None) -> list[str]:
+    """Store today's Yahoo bar, marked provisional, for stocks that have no bar for today yet."""
+    import yfinance as yf
+    now = now or datetime.now(IST)
+    if now.weekday() >= 5 or now.time() < SETTLED:
+        return []
+    today = pd.Timestamp(now.date())
+    prov = read_json(PROVISIONAL, {}) or {}
+    need = [s for s in symbols if today not in load_prices(s).index]
+    done = []
+    for i in range(0, len(need), batch):
+        chunk = need[i:i + batch]
+        data = yf.download([yf_symbol(s) for s in chunk], period="5d", interval="1d", auto_adjust=False,
+                           group_by="ticker", progress=False, threads=True)
+        for s in chunk:
+            try:
+                d = data[yf_symbol(s)].dropna(subset=["Close"])
+                d.index = pd.to_datetime(d.index).tz_localize(None).normalize()
+                if today not in d.index:  # exchange holiday, or Yahoo has no bar for this stock
+                    continue
+                r = d.loc[today]
+                df = load_prices(s)
+                df.loc[today] = [float(r["Open"]), float(r["High"]), float(r["Low"]), float(r["Close"]),
+                                 int(r["Volume"]), 1.0]
+                save_prices(s, df)
+                prov[s] = now.date().isoformat()
+                done.append(s)
+            except Exception as e:
+                print("yf today fail", s, e)
+    write_json(PROVISIONAL, prov)
+    return done
+
+
 def backfill_yf(symbols: list[str], period="max", batch=50):
     """Download (or re-download, re-adjusting for splits) history from Yahoo."""
     import yfinance as yf
@@ -72,7 +124,8 @@ def backfill_yf(symbols: list[str], period="max", batch=50):
                 d.index = pd.to_datetime(d.index).tz_localize(None).normalize()
                 if period != "max":  # merge recent rows into stored history
                     old = load_prices(s)
-                    d = pd.concat([old, d])
+                    d = pd.concat([d, old])  # stored (official) bars win; only missing days are added
+                d = drop_unfinished(d)
                 save_prices(s, d)
                 done.append(s)
             except Exception as e:
@@ -100,8 +153,11 @@ def fetch_bhavcopy(d: date) -> pd.DataFrame | None:
 def append_bhavcopies(symbols: list[str], lookback_days=10) -> list[str]:
     """Append official NSE closes for every trading day missing from stored history."""
     last_dates = {}
+    prov = read_json(PROVISIONAL, {}) or {}
     for s in symbols:
         df = load_prices(s)
+        if s in prov:  # count a provisional bar as missing, so the official one replaces it
+            df = df[df.index < pd.Timestamp(prov[s])]
         last_dates[s] = df.index.max().date() if len(df) else None
     known = [d for d in last_dates.values() if d]
     if not known:
@@ -127,6 +183,10 @@ def append_bhavcopies(symbols: list[str], lookback_days=10) -> list[str]:
                                            float(row["close"]), int(row["volume"]), 1.0]
                 save_prices(s, df)
                 last_dates[s] = d
+                if s in prov and d.isoformat() >= prov[s]:
+                    del prov[s]
+    if PROVISIONAL.exists():
+        write_json(PROVISIONAL, prov)
     return fetched
 
 

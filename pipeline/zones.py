@@ -26,7 +26,8 @@ from statistics import median
 import numpy as np
 
 from common import ROOT, SITE_DATA, write_json
-from levels import DailyLevelIndicator, _candles
+from levels import DailyLevelIndicator, _candles, _without_bar
+from prices import provisional_date
 
 BARS = 520            # candles analysed (about two years); stats use the last year and both years
 YEAR = 250
@@ -102,7 +103,8 @@ def zone_maps(sym, full):
             continue
         datr = z["dailyAtr"].iloc[0] or z["bandAtr"].iloc[0]
         maps.append(_merge([[float(r.low), float(r.high), int(r.touches)] for r in z.itertuples()], datr))
-    path.write_text(json.dumps({"v": CACHE_V, "t": times[start:], "c": closes[start:], "m": maps}, separators=(",", ":")))
+    keep = _without_bar({"t": times[start:], "c": closes[start:], "m": maps}, provisional_date(sym))
+    path.write_text(json.dumps({"v": CACHE_V, **keep}, separators=(",", ":")))
     return start, maps
 
 
