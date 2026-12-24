@@ -1,0 +1,56 @@
+name: Watch for surprises and send WhatsApp alerts
+
+on:
+  schedule:
+    - cron: "40 3 * * 1-5"   # 09:10 IST. GitHub often starts this hours late, so an outside dispatch at 09:10 is the on-time one.
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Only send one sample message"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+env:
+  WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+  WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID }}
+  WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+
+jobs:
+  # A job may run for 6 hours at most and the market is open for 6 hours 15 minutes, so the day is split in two.
+  morning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 235
+    steps: &steps
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore the list of sent alerts
+        uses: actions/cache/restore@v4
+        with:
+          path: data/cache/watch_sent.json
+          key: watch-none
+          restore-keys: watch-
+      - name: Watch
+        run: python pipeline/watch.py ${{ inputs.test && '--test' || (github.job == 'morning' && '--until 12:25' || '--until 15:30') }}
+      - name: Save the list of sent alerts
+        if: always() && hashFiles('data/cache/watch_sent.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: data/cache/watch_sent.json
+          key: watch-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.job }}
+  afternoon:
+    needs: morning
+    if: ${{ !cancelled() && !inputs.test }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 235
+    steps: *steps

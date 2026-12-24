@@ -1,0 +1,11 @@
+{
+ "enabled": true,
+ "note": "Market-hours alerts for the Surprises tab. Needs repo secrets WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO.",
+ "every_minutes": 5,
+ "first_scan": "09:30",
+ "last_scan": "15:30",
+ "min_score": 50,
+ "max_per_day": 20,
+ "template": "surprise_stock",
+ "template_language": "en"
+}
