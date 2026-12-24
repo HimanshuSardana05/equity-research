@@ -19,6 +19,10 @@ undervalued and says why. Research tooling only; this is not investment advice.
 
 Charts use TradingView's open-source [lightweight-charts](https://github.com/tradingview/lightweight-charts).
 
+## WhatsApp alerts for surprises
+
+`.github/workflows/watch.yml` runs `pipeline/watch.py` from 09:30 to 15:30 IST on weekdays. Every 5 minutes it applies the Surprises rules to the unfinished day and sends each new stock once through Meta's WhatsApp Cloud API. It needs the repository secrets `WHATSAPP_TOKEN`, `WHATSAPP_PHONE_ID` and `WHATSAPP_TO`, and an approved message template (text in `pipeline/whatsapp.py`). Settings are in `config/surprise_alerts.json`; set `enabled` to `false` to stop. To send a sample, run the workflow by hand with "test" ticked. `python pipeline/watch.py --once` prints what it would send now.
+
 ## Data sources and terms of use
 
 * **Google News RSS**: headlines per company, linked to the original publisher.
