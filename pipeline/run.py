@@ -113,6 +113,11 @@ def main():
         build_zones(uni)
     except Exception as e:
         print("zones failed:", repr(e), flush=True)
+    try:  # unexpected news with an unusual market reaction (needs summary.json from build_all)
+        from surprises import build as build_surprises
+        print("surprises:", build_surprises(uni), flush=True)
+    except Exception as e:
+        print("surprises failed:", repr(e), flush=True)
 
 
 if __name__ == "__main__":

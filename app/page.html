@@ -159,6 +159,9 @@ nav.tabs{order:3;flex:1 1 100%}
 .sn-brief{margin:0;padding-left:18px}.sn-brief li{margin-bottom:8px;line-height:1.45}
 .sn-it{padding:6px 0;border-bottom:1px solid var(--line);line-height:1.4}.sn-it a{color:var(--ink);font-weight:500}.sn-it a:hover{color:var(--accent)}
 .sn-f button{border-radius:999px;font-size:12px;padding:4px 10px;cursor:pointer}.sn-f button.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.sp-nm{font-family:var(--f-display);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}.sp-nm:hover{color:var(--accent)}.sp-mv{font-size:20px;white-space:nowrap}
+.sp-h{margin:0 0 8px;line-height:1.4}.sp-h a{color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}.sp-h a:hover{color:var(--accent);text-decoration:underline}.sp-w{margin:0 0 10px}
+.sp .legend i{height:8px}#sp-x a,.sp .note a{color:var(--accent)}
 /* ---- phones ---- */
 @media (max-width:640px){
   .mast .wrap{gap:8px;padding-block:8px}
@@ -194,6 +197,7 @@ nav.tabs{order:3;flex:1 1 100%}
   <a class="brand" href="#screen"><img src="assets/logo-64.png" alt="" width="30" height="30"><span>Nifty 500 Research Desk<small id="asof">loading…</small></span></a>
   <nav class="tabs" id="tabs">
     <a href="#setups" data-v="setups">Setups</a>
+    <a href="#surprises" data-v="surprises">Surprises</a>
     <a href="#backtest" data-v="backtest">Backtest</a>
     <a href="#research" data-v="research">Research</a>
     <a href="#explore" data-v="explore">Explorer</a>
@@ -262,6 +266,46 @@ function mkChart(el,opts={}){
   S.charts.push(c);return c}
 const ser=(t,v)=>{const o=[];for(let i=0;i<t.length;i++)if(v[i]!=null&&isFinite(v[i]))o.push({time:t[i],value:v[i]});return o};
 
+/* ---------- support & resistance drawing, shared by every price chart ---------- */
+// candles for lightweight-charts, and each candle's position by date
+function candleData(P){const d=[];for(let i=0;i<P.t.length;i++){const o=P.o[i],h=P.h[i],l=P.l[i],cl=P.c[i];if(cl==null)continue;
+  d.push(o!=null&&h!=null&&l!=null?{time:P.t[i],open:o,high:Math.max(h,o,cl),low:Math.min(l,o,cl),close:cl}:{time:P.t[i],open:cl,high:cl,low:cl,close:cl})}return d}
+function candleIndex(P){const m={};let k=0;for(let i=0;i<P.t.length;i++)if(P.c[i]!=null)m[P.t[i]]=k++;return m}
+const candleStyle=()=>({upColor:css("--up"),downColor:css("--down"),borderVisible:true,borderUpColor:css("--up"),borderDownColor:css("--down"),wickUpColor:css("--up"),wickDownColor:css("--down")});
+function levelChains(H,IDX){H=H||{zones:[],swings:[]};
+    const zs=(H.zones||[]).slice().sort((a,b)=>a.from<b.from?-1:1),open=[];
+    zs.forEach(z=>{const i=IDX[z.from];const p=open.find(o=>o.side===z.side&&IDX[o.to]+1===i&&o.lo<=z.hi&&o.hi>=z.lo&&!o.next);if(p){p.next=z;z.start=p.start}else z.start=z.from;open.push(z)});
+    const ws=(H.swings||[]).slice().sort((a,b)=>a.from<b.from?-1:1),ow=[];
+    ws.forEach(w=>{const i=IDX[w.from];const p=ow.find(o=>o.side===w.side&&o.p===w.p&&IDX[o.to]+1===i&&!o.next);if(p){p.next=w;w.start=p.start}else w.start=w.from;ow.push(w)});
+    return{zones:zs,swings:ws}}
+// first candle to show so the levels in play and the recent move are visible
+function autoFrom(n,H,IDX,asOf){const ph=innerWidth<700,mn=ph?30:50,mx=ph?55:100;let s0=n-mn;
+  try{[...(H.zones||[]),...(H.swings||[])].forEach(z=>{if(z.to===asOf){const i=IDX[z.start];if(i!=null)s0=Math.min(s0,i-8)}})}catch(e){}
+  return Math.max(n-mx,Math.min(n-mn,s0))}
+// levels within 6% of the close, kept inside the vertical scale
+function levelRange(zs,swings,last){const near=[...zs.flatMap(z=>[z.low,z.high]),...swings.map(w=>w.price)].filter(p=>last&&Math.abs(p/last-1)<0.06);
+  return near.length?{lo:Math.min(...near),hi:Math.max(...near)}:null}
+// draws zones, swing lines, tags and axis labels; returns the price axis width
+function paintLevels({pc,pl,host,zl,tl,zs,swings,last,zStart,wStart,IDX,plines}){
+    let nr=0,ns=0;zs.slice().sort((a,b)=>Math.abs(a.mid-last)-Math.abs(b.mid-last)).forEach(z=>{z.tag=z.kind==="res"?"R"+(++nr):z.kind==="sup"?"S"+(++ns):"Z"});
+    swings.forEach(w=>plines.push(pl.createPriceLine({price:w.price,color:w.side==="high"?css("--bad"):css("--good"),lineWidth:2,lineStyle:w.broken?2:0,lineVisible:false,axisLabelVisible:true,title:""})));
+    zs.forEach(z=>plines.push(pl.createPriceLine({price:z.mid,color:z.kind==="res"?css("--bad"):z.kind==="sup"?css("--good"):css("--warn"),lineWidth:1,lineStyle:3,lineVisible:false,axisLabelVisible:true,title:""})));
+    const W=pc.priceScale("right").width(),tags=[];
+    zs.forEach(z=>{const y1=pl.priceToCoordinate(z.high),y2=pl.priceToCoordinate(z.low);if(y1==null||y2==null)return;
+      const top=Math.min(y1,y2),h=Math.max(4,Math.abs(y2-y1));
+      const el=document.createElement("div");el.className="zone z-"+z.kind;el.style.top=top+"px";el.style.height=h+"px";el.style.right=W+"px";let x0=0;{const i0=IDX[zStart(z)];const x=i0==null?null:pc.timeScale().logicalToCoordinate(i0);if(x!=null&&x>0)x0=x}el.style.left=x0+"px";
+      // tag sits at the zone's left end; for a level that only just appeared, it goes just left of the zone so it does not cover the latest candles
+      const Wd=host.clientWidth-W;tags.push({t:z.tag,col:z.kind==="res"?"--bad":z.kind==="sup"?"--good":"--warn",x:x0,y:top+h/2,out:x0>Wd-70,k:0});zl.appendChild(el)});
+    {const ts=pc.timeScale(),Wd=host.clientWidth-W;swings.forEach(w=>{const y=pl.priceToCoordinate(w.price);if(y==null)return;const i0=IDX[wStart(w)];
+      let l=i0==null?0:ts.logicalToCoordinate(i0);if(l==null||l<0)l=0;if(l>=Wd)return;const el=document.createElement("div");el.className="sw cur"+(w.broken?" b":"");
+      el.style.cssText=`left:${l}px;width:${Wd-l}px;top:${y-1}px;border-color:var(${w.side==="high"?"--bad":"--good"})`;
+      tags.push({t:w.side==="high"?"SH":"SL",col:w.side==="high"?"--bad":"--good",x:l,y,out:l>Wd-70,k:1});zl.appendChild(el)})}
+    {const placed=[],hit=(x,y,w)=>placed.some(p=>x<p.x+p.w+3&&x+w+3>p.x&&Math.abs(y-p.y)<15);
+      tags.sort((a,b)=>b.x-a.x||a.k-b.k).forEach(g=>{const w=g.t.length*6+8;let x=g.out?g.x-4-w:g.x+4,y=g.y-7;let n=0;
+        while(hit(x,y,w)&&n++<40)x=g.out||x>w*2?x-(w+4):x+(w+4);if(x<0)x=2;placed.push({x,y,w});
+        const sp=document.createElement("span");sp.className="ztag";sp.textContent=g.t;sp.style.cssText=`left:${x}px;top:${y}px;background:var(${g.col})`;tl.appendChild(sp)})}
+    return W}
+
 /* ---------- routing ---------- */
 let current="screen";
 /* Back to the list you came from, with its filters and scroll position */
@@ -294,6 +338,7 @@ function routeView(h){
   if(h==="sector"){if(!S.lastSector&&S.lastCompany){const r=S.summary.find(x=>x.symbol===S.lastCompany);if(r)S.lastSector=r.industry}return viewSector(S.lastSector)}
   if(h==="factors")return viewFactors();
   if(h==="setups")return viewSetups();
+  if(h==="surprises")return viewSurprises();
   if(h==="backtest")return viewBacktest();
   if(h==="research")return viewResearch();
   if(h==="explore")return viewExplore();
@@ -446,22 +491,15 @@ async function viewCompany(sym){
     return {...r,priceRange:{minValue:Math.min(r.priceRange.minValue,LVR.lo),maxValue:Math.max(r.priceRange.maxValue,LVR.hi)}}};
   const P=c.price,hasOHLC=P.o&&P.o.some(x=>x!=null);let pl,DATA=[];const RP={on:false,idx:null,picking:false,timer:null};
   if(hasOHLC){
-    pl=pc.addCandlestickSeries({autoscaleInfoProvider:lvScale,upColor:css("--up"),downColor:css("--down"),borderVisible:true,borderUpColor:css("--up"),borderDownColor:css("--down"),wickUpColor:css("--up"),wickDownColor:css("--down")});
-    const d=[];for(let i=0;i<P.t.length;i++){const o=P.o[i],h=P.h[i],l=P.l[i],cl=P.c[i];if(cl==null)continue;
-      d.push(o!=null&&h!=null&&l!=null?{time:P.t[i],open:o,high:Math.max(h,o,cl),low:Math.min(l,o,cl),close:cl}:{time:P.t[i],open:cl,high:cl,low:cl,close:cl})}
-    pl.setData(d);DATA=d;
+    pl=pc.addCandlestickSeries({autoscaleInfoProvider:lvScale,...candleStyle()});
+    DATA=candleData(P);pl.setData(DATA);
   }else{pl=pc.addAreaSeries({autoscaleInfoProvider:lvScale,lineColor:PAL[0],topColor:"rgba(47,111,224,.25)",bottomColor:"rgba(47,111,224,0)",lineWidth:2});DATA=ser(P.t,P.c);pl.setData(DATA)}
   // support / resistance from the LevelIndicator (computed nightly in the pipeline)
-  let plines=[];const IDX={};{let k=0;for(let i=0;i<P.t.length;i++)if(P.c[i]!=null)IDX[P.t[i]]=k++}
+  let plines=[];const IDX=candleIndex(P);
   const zl=$("#zlayer"),LV=c.levels||{},CH={};
   // link day-to-day pieces of the same level (same side, overlapping, on consecutive candles) so each level
   // can be drawn only from the day it appeared to the day it was dropped or broken
-  const chains=set=>{if(CH[set])return CH[set];const H=(LV[set]||{}).history||{zones:[],swings:[]};
-    const zs=(H.zones||[]).slice().sort((a,b)=>a.from<b.from?-1:1),open=[];
-    zs.forEach(z=>{const i=IDX[z.from];const p=open.find(o=>o.side===z.side&&IDX[o.to]+1===i&&o.lo<=z.hi&&o.hi>=z.lo&&!o.next);if(p){p.next=z;z.start=p.start}else z.start=z.from;open.push(z)});
-    const ws=(H.swings||[]).slice().sort((a,b)=>a.from<b.from?-1:1),ow=[];
-    ws.forEach(w=>{const i=IDX[w.from];const p=ow.find(o=>o.side===w.side&&o.p===w.p&&IDX[o.to]+1===i&&!o.next);if(p){p.next=w;w.start=p.start}else w.start=w.from;ow.push(w)});
-    return CH[set]={zones:zs,swings:ws}};
+  const chains=set=>CH[set]||(CH[set]=levelChains((LV[set]||{}).history,IDX));
   const drawLevels=()=>{if(!zl.isConnected)return;
     const set=$("#lvset").value;plines.forEach(x=>pl.removePriceLine(x));plines=[];zl.innerHTML="";$("#ztags").innerHTML="";
     if(set==="off"){$("#lg-lv").innerHTML="";if(LVR){LVR=null;pc.priceScale("right").applyOptions({autoScale:true})}return}
@@ -475,26 +513,9 @@ async function viewCompany(sym){
       swings:(H.swings||[]).filter(act).map(w=>({price:w.p,side:w.side>0?"high":"low",broken:w.b,pivotTime:"",holdBars:null,since:w.from}))}:L0;
     const last=replay?DATA[RP.idx].close:P.c[P.c.length-1];const dist=p=>last?((p/last-1)*100):null;
     const zs=(L.zones||[]).map(z=>({...z,kind:z.side==="above"?"res":z.side==="below"?"sup":"in"}));
-    {const near=[...zs.flatMap(z=>[z.low,z.high]),...(L.swings||[]).map(w=>w.price)].filter(p=>last&&Math.abs(p/last-1)<0.06);
-      const nv=near.length?{lo:Math.min(...near),hi:Math.max(...near)}:null;
+    {const nv=levelRange(zs,L.swings||[],last);
       if(JSON.stringify(nv)!==JSON.stringify(LVR)){LVR=nv;pc.priceScale("right").applyOptions({autoScale:true})}}
-    let nr=0,ns=0;zs.slice().sort((a,b)=>Math.abs(a.mid-last)-Math.abs(b.mid-last)).forEach(z=>{z.tag=z.kind==="res"?"R"+(++nr):z.kind==="sup"?"S"+(++ns):"Z"});
-    (L.swings||[]).forEach(w=>plines.push(pl.createPriceLine({price:w.price,color:w.side==="high"?css("--bad"):css("--good"),lineWidth:2,lineStyle:w.broken?2:0,lineVisible:false,axisLabelVisible:true,title:""})));
-    zs.forEach(z=>plines.push(pl.createPriceLine({price:z.mid,color:z.kind==="res"?css("--bad"):z.kind==="sup"?css("--good"):css("--warn"),lineWidth:1,lineStyle:3,lineVisible:false,axisLabelVisible:true,title:""})));
-    const W=pc.priceScale("right").width(),tags=[];
-    zs.forEach(z=>{const y1=pl.priceToCoordinate(z.high),y2=pl.priceToCoordinate(z.low);if(y1==null||y2==null)return;
-      const top=Math.min(y1,y2),h=Math.max(4,Math.abs(y2-y1));
-      const el=document.createElement("div");el.className="zone z-"+z.kind;el.style.top=top+"px";el.style.height=h+"px";el.style.right=W+"px";let x0=0;{const i0=IDX[zStart(z)];const x=i0==null?null:pc.timeScale().logicalToCoordinate(i0);if(x!=null&&x>0)x0=x}el.style.left=x0+"px";
-      // tag sits at the zone's left end; for a level that only just appeared, it goes just left of the zone so it does not cover the latest candles
-      const Wd=$("#ch-price").clientWidth-W;tags.push({t:z.tag,col:z.kind==="res"?"--bad":z.kind==="sup"?"--good":"--warn",x:x0,y:top+h/2,out:x0>Wd-70,k:0});zl.appendChild(el)});
-    {const ts=pc.timeScale(),Wd=$("#ch-price").clientWidth-W;(L.swings||[]).forEach(w=>{const y=pl.priceToCoordinate(w.price);if(y==null)return;const i0=IDX[wStart(w)];
-      let l=i0==null?0:ts.logicalToCoordinate(i0);if(l==null||l<0)l=0;if(l>=Wd)return;const el=document.createElement("div");el.className="sw cur"+(w.broken?" b":"");
-      el.style.cssText=`left:${l}px;width:${Wd-l}px;top:${y-1}px;border-color:var(${w.side==="high"?"--bad":"--good"})`;
-      tags.push({t:w.side==="high"?"SH":"SL",col:w.side==="high"?"--bad":"--good",x:l,y,out:l>Wd-70,k:1});zl.appendChild(el)})}
-    {const placed=[],hit=(x,y,w)=>placed.some(p=>x<p.x+p.w+3&&x+w+3>p.x&&Math.abs(y-p.y)<15);
-      tags.sort((a,b)=>b.x-a.x||a.k-b.k).forEach(g=>{const w=g.t.length*6+8;let x=g.out?g.x-4-w:g.x+4,y=g.y-7;let n=0;
-        while(hit(x,y,w)&&n++<40)x=g.out||x>w*2?x-(w+4):x+(w+4);if(x<0)x=2;placed.push({x,y,w});
-        const sp=document.createElement("span");sp.className="ztag";sp.textContent=g.t;sp.style.cssText=`left:${x}px;top:${y}px;background:var(${g.col})`;$("#ztags").appendChild(sp)})}
+    const W=paintLevels({pc,pl,host:$("#ch-price"),zl,tl:$("#ztags"),zs,swings:L.swings||[],last,zStart,wStart,IDX,plines});
     if($("#lvhist").checked&&H){
       const ts=pc.timeScale(),bs=Math.max(1,(ts.logicalToCoordinate(1)??1)-(ts.logicalToCoordinate(0)??0)),Wd=$("#ch-price").clientWidth-W;
       const X=t=>{const i=IDX[t];return i==null?null:ts.logicalToCoordinate(i)};const frag=document.createDocumentFragment();
@@ -567,9 +588,8 @@ async function viewCompany(sym){
     const d0=new Date(end);d0.setMonth(d0.getMonth()-Math.round(y*12));let from=d0.toISOString().slice(0,10);if(from<t0)from=t0;
     pc.timeScale().setVisibleRange({from,to:end})};
   // Auto: short-term view - back to where today's levels formed, 30 to 55 candles on a phone (50 to 100 wider)
-  const autoR=()=>{const n=DATA.length,set=$("#lvset").value==="off"?"daily":$("#lvset").value;const ph=innerWidth<700,mn=ph?30:50,mx=ph?55:100;let s0=n-mn;
-    try{const H=chains(set);[...(H.zones||[]),...(H.swings||[])].forEach(z=>{if(z.to===LV.as_of){const i=IDX[z.start];if(i!=null)s0=Math.min(s0,i-8)}})}catch(e){}
-    s0=Math.max(n-mx,Math.min(n-mn,s0));pc.timeScale().setVisibleLogicalRange({from:s0,to:n+3})};
+  const autoR=()=>{const n=DATA.length,set=$("#lvset").value==="off"?"daily":$("#lvset").value;
+    pc.timeScale().setVisibleLogicalRange({from:autoFrom(n,chains(set),IDX,LV.as_of),to:n+3})};
   const r0=hasOHLC?(DATA.length>60?"Auto":"Max"):(yrsHist>=5?"5Y":"Max");$("#rng").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.r===r0));setR(r0);
   if(S.focusSetup&&S.focusSetup.sym===sym){const f=S.focusSetup;S.focusSetup=null;const i=IDX[f.date];
     if(i!=null){pc.timeScale().setVisibleLogicalRange({from:i-(innerWidth<700?70:110),to:i+Math.min(25,DATA.length-1-i)+4});const x=SU.find(z=>z.date===f.date);
@@ -1280,6 +1300,84 @@ async function viewNews(){
   $("#ns").onchange=draw;$("#nq").oninput=draw;draw();
 }
 
+
+/* ================= SURPRISES: unexpected news with an unusual move ================= */
+// price chart with today's levels, drawn as on the Company tab; mark = {date,dir} puts an arrow on the news day
+function levelChart(el,c,mark){
+  el.innerHTML='<div class="zlayer"></div><div class="ztags"></div>';const zl=$(".zlayer",el),tl=$(".ztags",el);
+  const P=c.price,IDX=candleIndex(P),D=candleData(P),L=(c.levels||{}).daily||{},H=levelChains(L.history,IDX),asOf=(c.levels||{}).as_of,last=D.length?D[D.length-1].close:null;
+  const zs=(L.zones||[]).map(z=>({...z,kind:z.side==="above"?"res":z.side==="below"?"sup":"in"})),swings=L.swings||[],R=levelRange(zs,swings,last);
+  // a page of charts: the wheel and vertical swipes scroll the page, sideways drags move the chart
+  const pc=mkChart(el,{extra:{handleScroll:{mouseWheel:false,vertTouchDrag:false},handleScale:{mouseWheel:false}}});
+  pc.timeScale().applyOptions({fixRightEdge:false,rightOffset:4});pc.priceScale("right").applyOptions({scaleMargins:{top:0.12,bottom:0.08}});
+  const pl=pc.addCandlestickSeries({...candleStyle(),autoscaleInfoProvider:orig=>{const r=orig();return r&&r.priceRange&&R?{...r,priceRange:{minValue:Math.min(r.priceRange.minValue,R.lo),maxValue:Math.max(r.priceRange.maxValue,R.hi)}}:r}});
+  pl.setData(D);
+  if(mark&&IDX[mark.date]!=null)pl.setMarkers([{time:mark.date,position:mark.dir>=0?"belowBar":"aboveBar",color:css("--accent"),shape:mark.dir>=0?"arrowUp":"arrowDown",text:"news"}]);
+  const on=x=>x.from<=asOf&&x.to>=asOf;
+  const zStart=z=>{const m=H.zones.find(h=>on(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:z.firstPivotTime};
+  const wStart=w=>{const m=H.swings.find(h=>on(h)&&h.p===w.price&&h.side===(w.side==="high"?1:-1));return m?m.start:w.pivotTime};
+  let plines=[],key="";
+  const watch=()=>{if(!zl.isConnected)return;
+    const k=[last&&pl.priceToCoordinate(last),last&&pl.priceToCoordinate(last*1.1),pc.timeScale().logicalToCoordinate(0),el.clientWidth,el.clientHeight].join();
+    if(k!==key){key=k;plines.forEach(x=>pl.removePriceLine(x));plines=[];zl.innerHTML="";tl.innerHTML="";paintLevels({pc,pl,host:el,zl,tl,zs,swings,last,zStart,wStart,IDX,plines})}
+    requestAnimationFrame(watch)};
+  pc.timeScale().setVisibleLogicalRange({from:autoFrom(D.length,H,IDX,asOf),to:D.length+3});requestAnimationFrame(watch);
+  // nearest level each side of the close, in words
+  const all=[...zs.map(z=>({lo:z.low,hi:z.high})),...swings.map(w=>({lo:w.price,hi:w.price}))],lab=z=>z.lo===z.hi?rs(z.lo):rs(z.lo)+"–"+nf(z.hi,z.hi<100?2:0),d=p=>(p/last-1)*100;
+  const up=all.filter(z=>z.lo>last).sort((a,b)=>a.lo-b.lo)[0],dn=all.filter(z=>z.hi<last).sort((a,b)=>b.hi-a.hi)[0],inz=all.find(z=>z.lo<=last&&z.hi>=last&&z.lo!==z.hi);
+  return[inz?`<span>Price is inside the zone ${lab(inz)}</span>`:"",up?`<span><i style="background:var(--bad)"></i>Next resistance ${lab(up)} (+${d(up.lo).toFixed(1)}%)</span>`:"",dn?`<span><i style="background:var(--good)"></i>Next support ${lab(dn)} (${d(dn.hi).toFixed(1)}%)</span>`:""].join("")||"<span>No zone or swing level in play near this price.</span>"}
+const dayName=d=>new Date(d+"T00:00:00Z").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
+function spWhy(x){
+  if(x.state==="fresh")return`Came out after the ${dayName(x.date)} close, so the market has not traded on it yet.`;
+  const m=Math.abs(x.market)<0.0005?"in a flat market":`while the median Nifty 500 stock ${x.market>0?"rose":"fell"} ${pct(Math.abs(x.market))}`;
+  const usual=x.news_usual<1?"usually fewer than one a day":`usually about ${Math.round(x.news_usual)} a day`;
+  return`${x.ret>0?"Up":"Down"} ${pct(Math.abs(x.ret))} on ${dayName(x.date)} ${m}, on ${x.volx>=10?Math.round(x.volx):x.volx.toFixed(1)}x normal volume.${x.record?" "+x.record[0].toUpperCase()+x.record.slice(1)+".":""}${x.news_n?` ${x.news_n} headline${x.news_n>1?"s":""}, ${usual}.`:""}`}
+async function viewSurprises(){
+  const v=$("#view");v.innerHTML='<div class="empty">Loading surprises…</div>';
+  let D;try{D=await getJSON("data/surprises.json")}catch(e){v.innerHTML='<div class="empty">No surprises file yet. The next daily update creates it.</div>';return}
+  if(location.hash.slice(1)!=="surprises")return;
+  const ss=D.sessions||[],opt=(o,s)=>o.map(([k,l])=>`<option value="${k}"${k===s?" selected":""}>${esc(l)}</option>`).join("");
+  const kinds=[...new Set(D.picks.map(p=>p.type))].sort((a,b)=>D.types[a].localeCompare(D.types[b]));
+  const n0=D.picks.some(p=>p.date===ss[0])?1:ss.length;
+  v.innerHTML=`<div class="grid" style="gap:var(--s4)">
+   <div><h1>Surprises</h1><p class="muted" style="margin:4px 0 0">Stocks to watch because unexpected news and an unusual move arrived together. Prices to ${esc(D.as_of)}.</p></div>
+   <div class="row"><select id="sp-days" aria-label="Period">${opt([[1,"Latest session ("+dayName(ss[0])+")"],[3,"Last 3 sessions"],[ss.length,"Last "+ss.length+" sessions"]].filter((o,i,a)=>a.findIndex(q=>q[0]===o[0])===i),n0)}</select>
+    <select id="sp-dir" aria-label="Direction">${opt([["","Up and down"],["up","Up"],["down","Down"],["fresh","Not traded yet"]],"")}</select>
+    <select id="sp-type" aria-label="Kind of news"><option value="">All kinds of news</option>${kinds.map(k=>`<option value="${k}">${esc(D.types[k])}</option>`).join("")}</select>
+    <span class="note" id="sp-n"></span></div>
+   <div class="grid g2e" id="sp-l"></div><p class="note" id="sp-x" style="margin:0"></p>
+   <details class="card"><summary style="cursor:pointer;font-weight:600">How a stock gets here</summary><div class="prose">
+    <p>Each stock needs a real news story or NSE filing and an unusual reaction in the same session. The score out of 100 adds up:</p>
+    <ul><li><b>Price, up to ${D.weights.price}:</b> the move against the median Nifty 500 stock, compared with how much this stock normally moves.</li>
+    <li><b>Volume, up to ${D.weights.volume}:</b> shares traded against the 20-day median.</li><li><b>Headlines, up to ${D.weights.buzz}:</b> stories that day against the stock's usual count.</li>
+    <li><b>Kind of news, up to ${D.weights.event}:</b> fraud, tax raids, exits and takeovers count most, broker calls least.</li></ul>
+    <p>Only scores of ${D.min_score} or more are listed. Quote pages, scheduled notices and round-ups are ignored, and so are tax demands, orders and stakes that are tiny next to the company. Headlines are matched by rules, so the reason shown can be wrong: open the source before acting.</p></div></details></div>`;
+  let io=null;
+  const draw=()=>{clearCharts();if(io)io.disconnect();
+    const days=ss.slice(0,+$("#sp-days").value),dir=$("#sp-dir").value,ty=$("#sp-type").value,by={};
+    D.picks.filter(p=>days.includes(p.date)&&(!ty||p.type===ty)&&(!dir||(dir==="fresh"?p.state==="fresh":p.state==="traded"&&(p.ret>0)===(dir==="up")))).forEach(p=>(by[p.symbol]=by[p.symbol]||[]).push(p));
+    // one card per stock: its strongest day, with its other days listed under it
+    const L=Object.values(by).map(a=>{a.sort((x,y)=>y.score-x.score);return{...a[0],more:a.slice(1).sort((x,y)=>x.date<y.date?1:-1)}}).sort((a,b)=>b.score-a.score);
+    $("#sp-n").textContent=L.length+(L.length===1?" stock":" stocks");
+    $("#sp-l").innerHTML=L.map((x,i)=>{const [h,...rest]=x.links,link=l=>safeUrl(l.url)?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.t)}</a>`:esc(l.t),src=l=>`<span class="note">${esc(l.src)} · ${esc(dayName(l.at.slice(0,10)))} ${esc(l.at.slice(11,16))}</span>`;
+      const mv=x.state==="fresh"?'<span class="pill p-warn">Not traded yet</span>':`<b class="mono sp-mv" style="color:var(${x.ret>0?"--good":"--bad"})">${x.ret>0?"+":"−"}${pct(Math.abs(x.ret))}</b>`;
+      return`<article class="card sp"><div class="row between" style="flex-wrap:nowrap;align-items:baseline"><div><a class="sp-nm" href="#company-${enc(x.symbol)}">${esc(x.short)}</a> <span class="mono note">${esc(x.symbol)}</span></div>${mv}</div>
+       <div class="row" style="margin:6px 0 8px"><span class="pill p-neutral">${esc(D.types[x.type])}</span><span class="note"${x.parts?` title="Price ${x.parts.price}, volume ${x.parts.volume}, headlines ${x.parts.buzz}, kind of news ${x.parts.event}"`:""}>Surprise score ${x.score}</span></div>
+       <p class="sp-h">${link(h)}<br>${src(h)}</p>
+       <p class="sp-w">${esc(spWhy(x))}${x.state==="traded"&&x.date!==D.as_of?` Since then it is ${x.since>=0?"up":"down"} ${pct(Math.abs(x.since))}, at ${rs(x.last)}.`:""}</p>
+       <div class="chart sp-c" data-i="${i}"></div><div class="legend sp-lv" style="margin-top:8px"></div>
+       ${x.more.length?`<p class="note" style="margin:8px 0 0">Also ${x.more.map(m=>m.state==="fresh"?`fresh news after the close: ${link(m.links[0])}`:`${m.ret>0?"+":"−"}${pct(Math.abs(m.ret))} on ${dayName(m.date)}`).join(", ")}</p>`:""}
+       ${rest.length?`<details style="margin-top:8px"><summary class="note" style="cursor:pointer">${rest.length} more source${rest.length>1?"s":""}</summary>${rest.map(l=>`<div class="sn-it">${link(l)}<br>${src(l)}</div>`).join("")}</details>`:""}</article>`}).join("")||'<div class="empty">Nothing matched. Try more sessions or all kinds of news.</div>';
+    const U=(D.unexplained||[]).filter(u=>days.includes(u.date));
+    $("#sp-x").innerHTML=(U.length&&!ty&&!dir?"Moved sharply with no clear news found: "+U.map(u=>`<a href="#company-${enc(u.symbol)}">${esc(u.symbol)}</a> ${u.ret>0?"+":"−"}${pct(Math.abs(u.ret))} on ${dayName(u.date)}`).join(", ")+". ":"")
+      +((D.skipped||[]).length?`Left out until their price history is adjusted for a recent split or bonus: ${D.skipped.map(esc).join(", ")}.`:"");
+    // company files are large, so each chart loads as its card comes into view
+    io=new IntersectionObserver(es=>es.forEach(async e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const x=L[+e.target.dataset.i];
+      let c;try{c=await company(x.symbol)}catch(_){e.target.innerHTML='<div class="empty">Chart not available.</div>';return}
+      if(!e.target.isConnected)return;$(".sp-lv",e.target.parentElement).innerHTML=levelChart(e.target,c,x.state==="traded"?{date:x.date,dir:x.ret}:null)}),{rootMargin:"300px"});
+    document.querySelectorAll(".sp-c").forEach(e=>io.observe(e))};
+  $("#sp-days").onchange=draw;$("#sp-dir").onchange=draw;$("#sp-type").onchange=draw;draw();
+}
 
 /* ================= NEWS FOR ONE SCRIP ================= */
 const NTHEMES=["Results","Orders and deals","Analyst views","Dividend and capital","Management","Regulatory and legal","Share price","Other"];
