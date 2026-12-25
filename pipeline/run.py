@@ -19,6 +19,7 @@ from common import FUND, read_json
 from analyze import build_all
 from events import fetch_feeds, load_events
 from fundamentals import refresh_fundamentals
+from intraday import update_intraday
 from prices import append_bhavcopies, append_yahoo_today, backfill_yf, corporate_action_suspects, price_path
 from screener_import import import_all
 from universe import refresh_universe
@@ -92,6 +93,8 @@ def main():
         if sus:  # a split/bonus since the last weekly re-sync: re-download those stocks fully adjusted
             print("re-adjusting after corporate action:", sus, flush=True)
             backfill_yf(sus, period="max")
+    if a.mode != "research":  # a rebuild only fetches stocks that have no recent 5-minute candles yet
+        print("5-minute candles:", update_intraday(syms, only_missing=a.mode == "analyze"), flush=True)
     if a.mode in ("weekly", "research"):
         research_step(syms, reserve_min=25 if a.mode == "weekly" else 12)
     if a.mode not in ("analyze", "research"):
