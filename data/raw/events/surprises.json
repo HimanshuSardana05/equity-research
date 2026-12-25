@@ -113,11 +113,11 @@
   "parts": {
    "price": 11,
    "volume": 20,
-   "buzz": 9,
+   "buzz": 10,
    "event": 11
   },
   "news_n": 5,
-  "news_usual": 1.9,
+  "news_usual": 1.8,
   "record": "biggest one-day fall since 4 Jun 2024",
   "links": [
    {
@@ -309,11 +309,11 @@
   "parts": {
    "price": 34,
    "volume": 20,
-   "buzz": 7,
+   "buzz": 8,
    "event": 5
   },
   "news_n": 7,
-  "news_usual": 3.5,
+  "news_usual": 3.2,
   "record": "biggest one-day gain since 9 Jun 2025",
   "links": [
    {
@@ -393,7 +393,7 @@
    "event": 5
   },
   "news_n": 9,
-  "news_usual": 1.0,
+  "news_usual": 0.9,
   "record": "biggest one-day gain since 11 Sep 2023",
   "links": [
    {
@@ -477,15 +477,15 @@
   "close": 199.04,
   "state": "traded",
   "type": "capital",
-  "score": 74,
+  "score": 77,
   "parts": {
    "price": 40,
    "volume": 16,
-   "buzz": 6,
+   "buzz": 9,
    "event": 12
   },
-  "news_n": 6,
-  "news_usual": 3.1,
+  "news_n": 7,
+  "news_usual": 2.6,
   "record": "biggest one-day fall since 1 Jan 2024",
   "links": [
    {
@@ -674,7 +674,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 18,
+  "news_n": 17,
   "news_usual": 0.5,
   "record": "biggest one-day gain in its price history",
   "links": [
@@ -772,7 +772,7 @@
    "buzz": 20,
    "event": 18
   },
-  "news_n": 9,
+  "news_n": 5,
   "news_usual": 0.5,
   "record": "biggest one-day fall since 22 Jan 2026",
   "links": [
@@ -793,12 +793,6 @@
     "src": "NewsBytes",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFFKMXluR2FfZWpGT01VNXdSdjJaTXp0TmJacmJjeUVpVWRfTWtxUWN5MGZTdHlUTExHOXcwZmc1eEU2Nll4MHlLcDlsSFluQzNseWhCZ0lrajlPbVE1VlNnZGFIaWZubHJjbUp0MnFxRVdkVVFIaWpwV29lUUhfalFDZkFUaGpGOVVmUnAyQ2hiY2p4UmxKWG5tWmhoU0JEY2w2c3ZR?oc=5",
     "at": "2026-12-21T19:50"
-   },
-   {
-    "t": "IIFL Finance Faces Rs. 9,291.84 Crore Tax Notice Over Alleged Splitting of Gold Loan Installments",
-    "src": "The 420.in",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDZ0bGhCRGFCd1dKMktLWi1SMlhZMXZlWEdiX3ZxWjZNYTlSYUpHNFJCQjZCNW93SHRtYWlBYW1COS1jb0o5RjFVb1NSb3N4N0dBeDh1SUp5YXhNN19kc29RcjFueXJpUHlsNVpGZkV4QVREaXdYNk1wQlBFbWU3NzlKcDBhVXRGZDJHT2ZFaV85MTJFWVBIbzVla1prQlNsTW1mMUQ1dkxOMGt6c0E1VW1uSjY?oc=5",
-    "at": "2026-12-21T19:05"
    }
   ]
  },
@@ -919,7 +913,7 @@
    "buzz": 20,
    "event": 10
   },
-  "news_n": 21,
+  "news_n": 20,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1011,7 +1005,7 @@
    "buzz": 20,
    "event": 12
   },
-  "news_n": 32,
+  "news_n": 31,
   "news_usual": 2.0,
   "record": "",
   "links": [
@@ -1207,7 +1201,7 @@
    "buzz": 20,
    "event": 20
   },
-  "news_n": 35,
+  "news_n": 34,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1256,8 +1250,8 @@
    "buzz": 11,
    "event": 12
   },
-  "news_n": 10,
-  "news_usual": 3.1,
+  "news_n": 9,
+  "news_usual": 2.9,
   "record": "biggest one-day fall since 27 Mar 2025",
   "links": [
    {
@@ -1347,15 +1341,15 @@
   "close": 226.5,
   "state": "traded",
   "type": "order",
-  "score": 54,
+  "score": 53,
   "parts": {
    "price": 10,
    "volume": 15,
-   "buzz": 16,
+   "buzz": 15,
    "event": 13
   },
   "news_n": 10,
-  "news_usual": 1.8,
+  "news_usual": 2.0,
   "record": "",
   "links": [
    {
@@ -1852,7 +1846,7 @@
    "event": 11
   },
   "news_n": 2,
-  "news_usual": 1.0,
+  "news_usual": 0.9,
   "record": "",
   "links": [
    {
@@ -1930,15 +1924,15 @@
   "close": 2285.0,
   "state": "traded",
   "type": "deal",
-  "score": 50,
+  "score": 52,
   "parts": {
    "price": 15,
    "volume": 10,
-   "buzz": 8,
+   "buzz": 11,
    "event": 17
   },
   "news_n": 12,
-  "news_usual": 5.0,
+  "news_usual": 4.0,
   "record": "",
   "links": [
    {
