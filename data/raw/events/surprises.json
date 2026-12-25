@@ -264,7 +264,7 @@
    "event": 15
   },
   "news_n": 18,
-  "news_usual": 1.1,
+  "news_usual": 1.2,
   "record": "",
   "links": [
    {
@@ -313,7 +313,7 @@
    "event": 5
   },
   "news_n": 7,
-  "news_usual": 3.4,
+  "news_usual": 3.5,
   "record": "biggest one-day gain since 9 Jun 2025",
   "links": [
    {
@@ -348,15 +348,15 @@
   "close": 218.51,
   "state": "traded",
   "type": "raid",
-  "score": 52,
+  "score": 51,
   "parts": {
    "price": 11,
    "volume": 20,
-   "buzz": 3,
+   "buzz": 2,
    "event": 18
   },
   "news_n": 2,
-  "news_usual": 1.1,
+  "news_usual": 1.2,
   "record": "",
   "links": [
    {
@@ -434,15 +434,15 @@
   "close": 232.86,
   "state": "traded",
   "type": "other",
-  "score": 80,
+  "score": 79,
   "parts": {
    "price": 40,
    "volume": 20,
-   "buzz": 15,
+   "buzz": 14,
    "event": 5
   },
   "news_n": 4,
-  "news_usual": 0.8,
+  "news_usual": 0.9,
   "record": "biggest one-day gain since 16 Apr 2026",
   "links": [
    {
@@ -477,15 +477,15 @@
   "close": 199.04,
   "state": "traded",
   "type": "capital",
-  "score": 72,
+  "score": 74,
   "parts": {
    "price": 40,
    "volume": 16,
-   "buzz": 4,
+   "buzz": 6,
    "event": 12
   },
-  "news_n": 5,
-  "news_usual": 3.2,
+  "news_n": 6,
+  "news_usual": 3.1,
   "record": "biggest one-day fall since 1 Jan 2024",
   "links": [
    {
@@ -526,14 +526,14 @@
   "close": 29.43,
   "state": "traded",
   "type": "other",
-  "score": 59,
+  "score": 61,
   "parts": {
    "price": 19,
    "volume": 20,
-   "buzz": 15,
+   "buzz": 17,
    "event": 5
   },
-  "news_n": 4,
+  "news_n": 5,
   "news_usual": 0.9,
   "record": "",
   "links": [
@@ -556,10 +556,10 @@
     "at": "2026-12-22T15:41"
    },
    {
-    "t": "BHARATCOAL Share Price: fresh 52-week low and analysis",
-    "src": "Univest",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0haaV9SbEZ2Q29kVU1wR2UydmM2UUxMV2ZYbkl1VjdacEl3M25wTTJtekhIckhaRC1RLUZsRWZNVmVCM19VQmpRN1p6OVdNZ2F0NF9WSGxVVVlkdm1VVUU3OTNqZXdVbTJmVFVfQVFHa3dUYTViWGZIQ2lkZmRQSmNFaWtzXzM4eWFMVTBzSQ?oc=5",
-    "at": "2026-12-22T09:32"
+    "t": "Bharat Coking Coal litigation disposed of by court order",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDJZOVNrSUE2NVd1NWwyLWo1NTZJVW5neG1iSmlkbW8xSTdXcVNNTlA0Zm5GZUk0Vk5DX1lWQUN6ZXZXa0dLWnpuRzd3QWFVd2E1bWtlZ3FiMHlXMFNQUGhyQzhkbnVtNVoyYlFmV1hjaDNsZk81MzJpSVFQVHhIV1ZrU2J5UEUyNFdUVkd3YjhDd18ycmNjTEtOTU9JdVM5YWQ3blBuY1I1aW8?oc=5",
+    "at": "2026-12-22T15:14"
    }
   ]
  },
@@ -583,7 +583,7 @@
    "event": 10
   },
   "news_n": 18,
-  "news_usual": 0.9,
+  "news_usual": 1.1,
   "record": "",
   "links": [
    {
@@ -674,7 +674,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 17,
+  "news_n": 18,
   "news_usual": 0.5,
   "record": "biggest one-day gain in its price history",
   "links": [
@@ -705,6 +705,55 @@
   ]
  },
  {
+  "symbol": "AFFLE",
+  "name": "Affle 3i Ltd.",
+  "industry": "Information Technology",
+  "date": "2026-12-21",
+  "ret": 0.0944,
+  "market": -0.0102,
+  "z": 4.2474,
+  "volx": 27.873,
+  "close": 1581.3,
+  "state": "traded",
+  "type": "deal",
+  "score": 89,
+  "parts": {
+   "price": 32,
+   "volume": 20,
+   "buzz": 20,
+   "event": 17
+  },
+  "news_n": 4,
+  "news_usual": 0.5,
+  "record": "",
+  "links": [
+   {
+    "t": "Affle 3i shares rise 9% as Perion merger competing proposal withdrawn",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORnF1bDBaTVNSQjRFbXd2d2Y0MFNHTmROYVVrMG1nNW9oV1lOY2hyV3BBb0w0Sm1fVVVWc0p3ejYxYkRMNnRoVnJLX2k5ckdiRGg0ZUYwT08xNXZ0MXZUcE1NVUJNaWRQN053ZnZJY0szbndiX0VMVzlUODhPZHQ1WmJZZUxqaENlRHFZSkJLekd1QzF6dzhXT3IwRzRQS3Ewa0xPZmJlYmpjREhQbk56WHBKemhUWWxILXRIYzNUUE53VG1fU3p0S2RNZjJKQdIB0wFBVV95cUxOVjFRVGN5MjV3aFBrTVlyOVNIU24xanhrbnVTaHZUZVBBMWFERF95TXcxRW13S3lVVFAxb3dhdVBXQlJlUE1zNjBhVmFudHlXRDJSWlhLUjZVaVcxUzJucUJYNkxRY1ktVnd3dkd5QTJmMGkzU1J5RFhsaGFLTzg0dmlnLWF1dWNmYWlFZmJUN04wd08wbEhhcjFLYmxpVVM5dzdONkpTRW5SYW1SNjZkRjlRWW9OS2xrTDNLUG5BX3VFbmx0cWplZEdyWjRrcHhXb2xJ?oc=5",
+    "at": "2026-12-21T16:25"
+   },
+   {
+    "t": "Affle 3i updates on acquisition of Perion Network",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTh5ZmJGZWZFOG9KcDA4RVlfWF9mTnRYMWRXd2JjX0prUU5OYmdySnFOTkQ1R2YzVFNxbmVadlB4VVlsTWdzZGdoX0tLSzlHeHdrWkJQVHpQeF9yZjRBLWxUZUIwSThWWFpSSmlsYS1wczNIb3VWMUNVX0dKRURxUDctZGw0dFlYYndSdjIxVQ?oc=5",
+    "at": "2026-12-20T20:14"
+   },
+   {
+    "t": "Rival bidder exits Perion race, clearing path for Affle 3i's $420M buyout",
+    "src": "Adgully",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOERnNTZpN3hWR2tHM3pabS1EWXpkTHR4aXNGZEZXcmszeG1jLWpHbkEzdDY1T2t6czBVVnppOXJLRmZBUDkzenJXRG9HWTBmVkh0MGpkTVZTa3dTRjM3a295akNKQnRkV1czVDgxdVVyNVNkOGs2SmhxU3ZJWG1TX2x4RUlwd0RORWRfdWkzQVhhaW5PY1Ixb1pMazdkVzQ0bjhlQVZ0cl8?oc=5",
+    "at": "2026-12-21T16:06"
+   },
+   {
+    "t": "Affle 3i promoter acquires 29.8 lakh shares via warrant exercise",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2FMNmUtc0V4aFRUQjV2YUtVcEx2YnJEdDVPUmZlZG42ZU5Sb041Wml6SE5nTG9oUnRvY0Y5OWZ2dk9ZZTNKaUV2b0lRNEhjLWJnM0ZNV2pPQjA2SmVLaG9idmZzb2d1YUM5MXJoQnkwZzlReXg2MUdDNGxxN09UZlY5WG91OHFuNHg1WDVYVTZIbmNoMVlMWC1ZZU1OMTJXeTdGWlZ0RS1fYUpPWlhJT1lBaWNRU25SRnd6VQ?oc=5",
+    "at": "2026-12-20T00:08"
+   }
+  ]
+ },
+ {
   "symbol": "IIFL",
   "name": "IIFL Finance Ltd.",
   "industry": "Financial Services",
@@ -723,7 +772,7 @@
    "buzz": 20,
    "event": 18
   },
-  "news_n": 11,
+  "news_n": 9,
   "news_usual": 0.5,
   "record": "biggest one-day fall since 22 Jan 2026",
   "links": [
@@ -732,12 +781,6 @@
     "src": "The Hans India",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUUd0UVJLYmdZSDZORlpGOTFJZHhoeEstTnB1ZzVOYzEwZF81bDdUM3dlSy1xeUNXM1FHRHBKVXpkby1lcmRDblJPM2k5YzNFT3NpTEU5cXNRaEl0ZlBGUzU5ck5JWWdieG82ejhfQzV6SjlKb0VGV2NodlNENUZtakZqZVVMc0NGQlBSRnkzdW44bUNNNF9ReUxGUDRVQklXTW5nNUs0d3VpRjdHTkpvMjMwRTZkeGNGb2dMSUNtY2dpN055M0gzYkpn0gHPAUFVX3lxTFBOUnhIQ2ZGbEE4ckNtOWpiN1JzVEd0WjF4UURGY0lEVzR2VVc5ZWxWUTZsOEtkcFd2a0NVQks2QTJuREVPRUExQnJrUUx3cGVpOV8wdDBBdWtsYmRic3hQUWRTQnZTelNTU2pNYV9Wcmx4SFZJa1pTNUc5WUNmUklWSFhZWWFHV3IzWFZyaWpUdEdGaHJ2Mm5sNUV5c2pnOUlLU0VHYmhSVXZCdW1XS0lkR2JSRUVmeGpyVGdUWDk3VW12WmtqMHQwd1U3SlNCZw?oc=5",
     "at": "2026-12-21T22:19"
-   },
-   {
-    "t": "IIFL Finance share price crashes 13% to 6-month low on ₹9,292 crore tax penalty threat; key levels to watch",
-    "src": "Livemint",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOS1JxMDlXZ1VRcl90WVV1UzNZdlBWNFB5Q1k1V016Um9kLWJraEVDNjJPbDRUbXNmbVB3OVU4a1RGek5UWTdMOFBZNlR0MS1HUU5YSEttUUtxcTBHTHF3X2xGRUc5MU5hRU5HbDlYcWxrb09BWER4ckJBR1FQb0pzYld5aGlrZ1BaQ2RmekN2N1FqREplSDBhSVZ4eHllLVltVHJmWkh1dlZIVHU2dnhLaHNja0xLVm5NZ3hObkc5ejhtaGp5M0FQTDZLUmpIdGg0aExNNlZuRWVuSGcxTGh0djBCYkZUNlFsTklzbV9weXFMSzNxQjFUYmVya1B6OTJqREdFU1llWdIBjAJBVV95cUxQNS10QUhsX3ptZmlueEY1aTk2RHVmbkdBd1JoaTM4ZEtMRDMzeEI4blpfSnJPYkNMRUdoWkNSVFJ0bnl0VC04cUpEc3Q3UkVQa2lGMGpjektISTI3ZXhxUjJRaUIwWGJ4aUFaZVlBUlZxUTEyNmVqZDlab3hBOEd0NlhKS3BjVzFVcVNGWW9QbXh4c3ViR2ZLQ0IxY2VBczJLc0c2LVdoYU1BRGhDWmFqb1YtUnFGeGpiQV8wR3RYVmg0ZWVTaEdnYmtnQ3JYUGtIOVg2WURUbnh0WVM0emcxVXVyTlhxTDJzemI3QTZUYmxzeGN1MXRMUV9QWi1tRDgyakJpVWh5S05aUTBV?oc=5",
-    "at": "2026-12-21T15:35"
    },
    {
     "t": "IIFL Finance shares tank 12.3%; Bombay HC stays tax penalty proceedings",
@@ -750,49 +793,12 @@
     "src": "NewsBytes",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFFKMXluR2FfZWpGT01VNXdSdjJaTXp0TmJacmJjeUVpVWRfTWtxUWN5MGZTdHlUTExHOXcwZmc1eEU2Nll4MHlLcDlsSFluQzNseWhCZ0lrajlPbVE1VlNnZGFIaWZubHJjbUp0MnFxRVdkVVFIaWpwV29lUUhfalFDZkFUaGpGOVVmUnAyQ2hiY2p4UmxKWG5tWmhoU0JEY2w2c3ZR?oc=5",
     "at": "2026-12-21T19:50"
-   }
-  ]
- },
- {
-  "symbol": "AFFLE",
-  "name": "Affle 3i Ltd.",
-  "industry": "Information Technology",
-  "date": "2026-12-21",
-  "ret": 0.0944,
-  "market": -0.0102,
-  "z": 4.2474,
-  "volx": 27.873,
-  "close": 1581.3,
-  "state": "traded",
-  "type": "deal",
-  "score": 82,
-  "parts": {
-   "price": 32,
-   "volume": 20,
-   "buzz": 13,
-   "event": 17
-  },
-  "news_n": 3,
-  "news_usual": 0.5,
-  "record": "",
-  "links": [
-   {
-    "t": "Affle 3i shares rise 9% as Perion merger competing proposal withdrawn",
-    "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORnF1bDBaTVNSQjRFbXd2d2Y0MFNHTmROYVVrMG1nNW9oV1lOY2hyV3BBb0w0Sm1fVVVWc0p3ejYxYkRMNnRoVnJLX2k5ckdiRGg0ZUYwT08xNXZ0MXZUcE1NVUJNaWRQN053ZnZJY0szbndiX0VMVzlUODhPZHQ1WmJZZUxqaENlRHFZSkJLekd1QzF6dzhXT3IwRzRQS3Ewa0xPZmJlYmpjREhQbk56WHBKemhUWWxILXRIYzNUUE53VG1fU3p0S2RNZjJKQdIB0wFBVV95cUxOVjFRVGN5MjV3aFBrTVlyOVNIU24xanhrbnVTaHZUZVBBMWFERF95TXcxRW13S3lVVFAxb3dhdVBXQlJlUE1zNjBhVmFudHlXRDJSWlhLUjZVaVcxUzJucUJYNkxRY1ktVnd3dkd5QTJmMGkzU1J5RFhsaGFLTzg0dmlnLWF1dWNmYWlFZmJUN04wd08wbEhhcjFLYmxpVVM5dzdONkpTRW5SYW1SNjZkRjlRWW9OS2xrTDNLUG5BX3VFbmx0cWplZEdyWjRrcHhXb2xJ?oc=5",
-    "at": "2026-12-21T16:25"
    },
    {
-    "t": "Affle 3i updates on acquisition of Perion Network",
-    "src": "Business Upturn",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTh5ZmJGZWZFOG9KcDA4RVlfWF9mTnRYMWRXd2JjX0prUU5OYmdySnFOTkQ1R2YzVFNxbmVadlB4VVlsTWdzZGdoX0tLSzlHeHdrWkJQVHpQeF9yZjRBLWxUZUIwSThWWFpSSmlsYS1wczNIb3VWMUNVX0dKRURxUDctZGw0dFlYYndSdjIxVQ?oc=5",
-    "at": "2026-12-20T20:14"
-   },
-   {
-    "t": "Affle 3i promoter acquires 29.8 lakh shares via warrant exercise",
-    "src": "scanx.trade",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2FMNmUtc0V4aFRUQjV2YUtVcEx2YnJEdDVPUmZlZG42ZU5Sb041Wml6SE5nTG9oUnRvY0Y5OWZ2dk9ZZTNKaUV2b0lRNEhjLWJnM0ZNV2pPQjA2SmVLaG9idmZzb2d1YUM5MXJoQnkwZzlReXg2MUdDNGxxN09UZlY5WG91OHFuNHg1WDVYVTZIbmNoMVlMWC1ZZU1OMTJXeTdGWlZ0RS1fYUpPWlhJT1lBaWNRU25SRnd6VQ?oc=5",
-    "at": "2026-12-20T00:08"
+    "t": "IIFL Finance Faces Rs. 9,291.84 Crore Tax Notice Over Alleged Splitting of Gold Loan Installments",
+    "src": "The 420.in",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDZ0bGhCRGFCd1dKMktLWi1SMlhZMXZlWEdiX3ZxWjZNYTlSYUpHNFJCQjZCNW93SHRtYWlBYW1COS1jb0o5RjFVb1NSb3N4N0dBeDh1SUp5YXhNN19kc29RcjFueXJpUHlsNVpGZkV4QVREaXdYNk1wQlBFbWU3NzlKcDBhVXRGZDJHT2ZFaV85MTJFWVBIbzVla1prQlNsTW1mMUQ1dkxOMGt6c0E1VW1uSjY?oc=5",
+    "at": "2026-12-21T19:05"
    }
   ]
  },
@@ -815,7 +821,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 20,
+  "news_n": 21,
   "news_usual": 0.9,
   "record": "biggest one-day fall since 23 Mar 2020",
   "links": [
@@ -913,7 +919,7 @@
    "buzz": 20,
    "event": 10
   },
-  "news_n": 22,
+  "news_n": 21,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1005,8 +1011,8 @@
    "buzz": 20,
    "event": 12
   },
-  "news_n": 31,
-  "news_usual": 4.0,
+  "news_n": 32,
+  "news_usual": 2.0,
   "record": "",
   "links": [
    {
@@ -1028,9 +1034,9 @@
     "at": "2026-12-21T15:36"
    },
    {
-    "t": "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
+    "t": "Adani Enterprises Share Price: Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
     "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzdaVUh5aVpRV0F2dUkzNlY1WEdYb1lLTTI0Zk5Lak1ENFpwYmlFSXY1N0NGbERzRDFueUZLdDZrM09PdFN3aVljbFNmVlByZnp6TWZvcXR4a01qUWdhS1hIa1h2OXh0OUYwMGlyMlQyelRFUXdYNGdvRTZ3WjcyNUl2WlZtVm1JSFItQlJEY1o2UnZHd1pZTjF0NHduYm9lSE9waFFTMlBYcXlTZUlQRkI5VThPdGtZSEJndUx4V1BYN3lUY2Z1OGxpMNIB0AFBVV95cUxPa1NvbWZ4NE51SHBuUy1wQmpzRE1zODdpSWJYSHhwTnRqeXA3MG4wUWM5a2hFUHlqck5odUdheUtYRUQ2dFhXbzVYVjJHSjBBeEpKMEtUTkk0d19GVjRrSnc3cEdaX3JHbXhKQjkwNjViWm1meExpbDR2WXo3dzV6WFdzYkE0WkVCTkZIM1RNQm1vZWFfdnY5QU81T1NCX2NDLUFGbG9KLUVUVGNtR19TZWRyM05nNmx0M1RXVjRGTUFHWHp1VGNBbTdYSEJELWVU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzdaVUh5aVpRV0F2dUkzNlY1WEdYb1lLTTI0Zk5Lak1ENFpwYmlFSXY1N0NGbERzRDFueUZLdDZrM09PdFN3aVljbFNmVlByZnp6TWZvcXR4a01qUWdhS1hIa1h2OXh0OUYwMGlyMlQyelRFUXdYNGdvRTZ3WjcyNUl2WlZtVm1JSFItQlJEY1o2UnZHd1pZTjF0NHduYm9lSE9waFFTMlBYcXlTZUlQRkI5VThPdGtZSEJndUx4V1BYN3lUY2Z1OGxpMA?oc=5",
     "at": "2026-12-21T10:01"
    }
   ]
@@ -1061,7 +1067,7 @@
    {
     "t": "Azad Engineering shares rally 80% YTD; brokerage initiates 'Buy'; check target price",
     "src": "Business Today",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTTN2Q1l3OE02cWRIcEtiX3RZbFdxdXA5dGRielVHcUpNR1ZEcmdUZWFaVTFUeVVNcUlHTHpjeG5WcmtjNFlNWnFZY0YzUWlaSWdMQnpHbHRFTVQxTzV6OHprRDdXQ2tocDc5MEpMVzVRZGNOaEdyR19Ob0xLWjhHTjdrTm5jOVNPQUxFRnoxWjlqN194eHhZTjE4N2RpdndUN1BwUC1RQ296U0I5RU52a2lFVEpiaWtFMVVHRUZqcXJDdmREdTBUMXp6TlR2M1Z6TVhoYlBHam0xbXFWU0FXNtIB5gFBVV95cUxNalZCQXZCM0VfYVBVa0dCd2tFT1VCNW91cElZU3dVbTNIbkNkeWx1Mjk3SVhHRHh1LW1iT0NHcURfMGZmQ1o0YW8zOEtKZkRLN2RTQ3BWbm9rSHE1c18xc09UWDdyX0RyUWdiZjFOY0piTm5LOWRlTC1lT1A1SnlmQXpkVGxXeXFOc01TWGpIR0pmdFIzV0x1em5ncEhlRXFJeXBXZGJxdTI2aUNlSThCbmVEbndaQ3NyVXZZUXR6QVZJU19jcjlmTFpzS1NSanBDaHFPVmQ3OTN5cmpMaVhKcHdkSkZtZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNalZCQXZCM0VfYVBVa0dCd2tFT1VCNW91cElZU3dVbTNIbkNkeWx1Mjk3SVhHRHh1LW1iT0NHcURfMGZmQ1o0YW8zOEtKZkRLN2RTQ3BWbm9rSHE1c18xc09UWDdyX0RyUWdiZjFOY0piTm5LOWRlTC1lT1A1SnlmQXpkVGxXeXFOc01TWGpIR0pmdFIzV0x1em5ncEhlRXFJeXBXZGJxdTI2aUNlSThCbmVEbndaQ3NyVXZZUXR6QVZJU19jcjlmTFpzS1NSanBDaHFPVmQ3OTN5cmpMaVhKcHdkSkZtZ9IB5gFBVV95cUxNalZCQXZCM0VfYVBVa0dCd2tFT1VCNW91cElZU3dVbTNIbkNkeWx1Mjk3SVhHRHh1LW1iT0NHcURfMGZmQ1o0YW8zOEtKZkRLN2RTQ3BWbm9rSHE1c18xc09UWDdyX0RyUWdiZjFOY0piTm5LOWRlTC1lT1A1SnlmQXpkVGxXeXFOc01TWGpIR0pmdFIzV0x1em5ncEhlRXFJeXBXZGJxdTI2aUNlSThCbmVEbndaQ3NyVXZZUXR6QVZJU19jcjlmTFpzS1NSanBDaHFPVmQ3OTN5cmpMaVhKcHdkSkZtZw?oc=5",
     "at": "2026-12-21T10:39"
    },
    {
@@ -1201,7 +1207,7 @@
    "buzz": 20,
    "event": 20
   },
-  "news_n": 39,
+  "news_n": 35,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1225,7 +1231,7 @@
    },
    {
     "t": "PSU Bank Stocks Tumble Amid Bank of Maharashtra Cyberattack",
-    "src": "Rediff MoneyWiz",
+    "src": "Rediff Money",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRWEyYlpyaDZLVmtacTdQYk5GSVRfSTlTRGFkUWZRRFhYcFYza2dsUTNWa2stZWR6cEN1NDI3S0JkQXVtN0pUSENKTzZTVW96T01XT2x2cGdPVDlMSU5oUmM2dmJFMWhUYXRfUWIyMllDMS1NY3dCUnU3SlptSkVWYUFWcmhzcHBsVlQ2X0c5WnAyYWdROHphRmZSMnVFb3ZoLVdYVU1GQlVrdTdaMUpJWdIBtgFBVV95cUxPcndaQVhGaGZ3WDZubWFFcUpreWRXQzFXeV9kQWt0SUMyU2l3NC11STFfZ2FMVlp6Ym5DRHhxZEJuSXZWejJ0NkdadTVERHlLQmRtQ2lybHEtVzNONkxtY1BRT2pQUmVITVVXZXBPZm1WMkg3Sld6eEpsZ0ZXbmwxYm5MZUY0bEo4VTNsVDVKZ1UtbXRHdkg0Z0U1LXM0UUR6V2lUeWdkcGtnakQxQ19yeC1oc2hvZw?oc=5",
     "at": "2026-12-21T17:32"
    }
@@ -1243,15 +1249,15 @@
   "close": 238.33,
   "state": "traded",
   "type": "capital",
-  "score": 57,
+  "score": 58,
   "parts": {
    "price": 24,
    "volume": 10,
-   "buzz": 10,
+   "buzz": 11,
    "event": 12
   },
   "news_n": 10,
-  "news_usual": 3.4,
+  "news_usual": 3.1,
   "record": "biggest one-day fall since 27 Mar 2025",
   "links": [
    {
@@ -1349,7 +1355,7 @@
    "event": 13
   },
   "news_n": 10,
-  "news_usual": 1.9,
+  "news_usual": 1.8,
   "record": "",
   "links": [
    {
@@ -1488,7 +1494,7 @@
   "close": 324.25,
   "state": "traded",
   "type": "policy",
-  "score": 52,
+  "score": 51,
   "parts": {
    "price": 11,
    "volume": 10,
@@ -1496,7 +1502,7 @@
    "event": 15
   },
   "news_n": 8,
-  "news_usual": 1.6,
+  "news_usual": 1.7,
   "record": "",
   "links": [
    {
@@ -1673,55 +1679,6 @@
   ]
  },
  {
-  "symbol": "BSE",
-  "name": "BSE Ltd.",
-  "industry": "Financial Services",
-  "date": "2026-12-18",
-  "ret": 0.0921,
-  "market": 0.0031,
-  "z": 4.0464,
-  "volx": 4.9806,
-  "close": 4317.1,
-  "state": "traded",
-  "type": "policy",
-  "score": 81,
-  "parts": {
-   "price": 30,
-   "volume": 15,
-   "buzz": 20,
-   "event": 15
-  },
-  "news_n": 6,
-  "news_usual": 0.5,
-  "record": "biggest one-day gain since 28 Mar 2025",
-  "links": [
-   {
-    "t": "BSE shares surge over 9% as brokerages raise targets after fee hike",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTdxX283MnNKMTVFcE5aUFpIOHo3YkkwY2w5ZXgtN2hpaF9pUDVueWVGZEI3VFdVempoYk1kR1YzQVNsN0tkUExuY3ZhNkZDMGZTVkVVWm9WODV6Rml0QmlwM1NIZmhWb01oX21fRGpWamRSWnMxMVNycTA1aFhMcjVmY2UzeXUtTWdfZHB2bl9zclhOM0lKSE1kWGlPd2lvdWU1YXVzVS1uNmVIb24wdlhrOFpjUW9HWHR1cnI4Q0JQenhiQ0J4aWlkUmlMQdIB0wFBVV95cUxQalo4dUZUdnpwUGRtN0lRaGJVRS1Sa1NCcmxPQ19MOE9BM0ljYVl5b1JvMFl6X1lOeUFQVnpJbWFEek9BM0VDTjVKck5RbXRIN0t3OGZXdDAwODJvWjJ6U2VrS20weEN3LXo5RW5ENkVEZFBQMmVyV3dQbnFvYzR0Tk5IYk53RC13enJIQlNwWU9EekoydllLSWNGNXpudmdITTZjdnN6eTJoUHVnZzgxR2NkUXJORVM0NDlYdXVobVFOcmdGNUFSNF9ZclgxTzVlUkY0?oc=5",
-    "at": "2026-12-18T20:25"
-   },
-   {
-    "t": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
-    "src": "Livemint",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONUFuODlTd0N2a1JFS3VQdWVLOXhNUUFxRVZmTVR5N2lhRlctYzFaYWx2T01RWnBmSEhKV3h4Tl8tSWZqWjYtTUFUdmpuanBtLXN0emZGNVdxSkxONmV5eHRLdzBSNU9BcjJhX0RWWVAxU2MxYlVBVEFkUkRwYThFYjdqSmdUd2RlaFpFLWFRdEo4REtEZl9oZmhHMHpPZ2ZTTUVjckRmNGVvMEdTMDVMYVZpR251UERDRlV1aDZKQndqb0FraU9hNVRpdXNxeGppdlNyM09tQmhZeUVMOXBvMGFpeC1ieDl2bUJ3QWhGVHMwa0hacnNwOHFIMC1jcU9wZEV5M2ZXU2VCeTc3TW1rRdIBlgJBVV95cUxQX05MOHp0cVJMQnE3QkIxMmJHYll2cHBTcWM1cl9OdVdLYWtvNzdmZkRZU0FUZ2V4eFBBODdXUjJNLVJPUDY1VldiVy1LandKN2l3SlNZcGRud2Y1MGVJVmhaS1REUU5DNF9SMDhoelg4NVB1RHc4Y09kN2otVElLRENGeUJkd3lQZ1hmdmRJQ3FUSmg1WnU0S1A5czZYVEotenZGd0NFVXJpNHh5Zk5KUTFYS3FGSEtuaEZCY0hQZ3FWa0wxY2ZoenllMkpuM2FQUzl2TFZEWmJQS295bEZEOEhwWXE2TzZsUkJ1bzRxc3dzZmFjeWlqQnBpMF9zZDY4MDRxUWJ6OFh1V1NTRWFxSDRZWmt4QQ?oc=5",
-    "at": "2026-12-18T14:22"
-   },
-   {
-    "t": "Why BSE Share Price is Rising",
-    "src": "Equitymaster",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlhYV3l4Qk9sX25oa05VWGlLa1I4SngxcG1qZ3ZFZE1ILWh6NlVnNExlOG5PaHBtajFEeVMwWXpuUGpMb0VSTFFRamM5TEo5RkR3ZVVpNW5FTXJ0a2dERVVZOHZsRXFKRndjTm05Sl9CVVBTdVpRSkQ1bWtCc0VrOE1NUUZOdU5kVXRWejRoSFktNktTaWl5QWFHaE8zRDV0?oc=5",
-    "at": "2026-12-18T15:20"
-   },
-   {
-    "t": "High-Speed Traders in India Face Fresh Hit as BSE Hikes Fees",
-    "src": "Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTTZialRqUEEwX2YwSVd6bFBIWXZTcFlCUUtMMWloZmE1Y0hBVzJpLTc4dXYxMDRQaTd0bVNlTDBNNEZXVDRGU09jZGpHN0lkUU5ISFY1MEQ3Tmh4ZE1NMzZCeV9Cd3pHZGs2ME1JQU1hdFJrcC1CRnZUSERTUWRtbVRtOFNvUTM3OHlMdjB1YlFXbkkzRWNzOTl6aE1IUEpSbFRXMVhTMmF4LVJPTHdrR1B3?oc=5",
-    "at": "2026-12-18T15:55"
-   }
-  ]
- },
- {
   "symbol": "PREMIERENE",
   "name": "Premier Energies Ltd.",
   "industry": "Capital Goods",
@@ -1771,6 +1728,43 @@
   ]
  },
  {
+  "symbol": "GRAPHITE",
+  "name": "Graphite India Ltd.",
+  "industry": "Capital Goods",
+  "date": "2026-12-18",
+  "ret": 0.0826,
+  "market": 0.0031,
+  "z": 3.3337,
+  "volx": 12.6722,
+  "close": 868.35,
+  "state": "traded",
+  "type": "rating",
+  "score": 73,
+  "parts": {
+   "price": 23,
+   "volume": 20,
+   "buzz": 20,
+   "event": 10
+  },
+  "news_n": 4,
+  "news_usual": 0.5,
+  "record": "biggest one-day gain since 9 Sep 2026",
+  "links": [
+   {
+    "t": "Graphite India shares rise up to 9% as Emkay sees 43% upside",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjB3ZWpGa2l5eE5wRlAxZ29uS3lFM0p5X0dUQUtpbkd5M2tabURpbFBkS2FiQ2QzUG1DTVBNRUFMcTZlc1ZucHd4a29XQU9hVFA5MEVUWGNyZTlhSFFPT1RwRjB5T2Ytckh4NktDemdoQU1MSWcwemtCTEgzMm1rQVA4T0puMFE2ejc0RXlOdUpsVkNjUHM0VWVub2VQUDhDaExmSlJYYVd5TGx4OVFlX3VKX3g3SFNJZG9PM0dVaGXSAcYBQVVfeXFMUFp3TDN0ZkFoNG9kcXB5NTRGZUVXWFJZYUFrTWNpcnBhNUdYNjZEb1B3akoyTnhZSDFUVnptUE1MUUxBcTFSQ1V5SVQyRmtEWG45Z2ZTb0VmNUNHalNHRTduem9BSXBweGFoVXFRdWI0ZEZ1YURMd0pWMUR0QVIyc2lod28xemkwWVFfN01fZTg1YlowUXkwOTd4R0Y2clhzNUt5VE43Y2NubEhlbjhoUXl2WVp0NThPdUVTcm42b0h6ZE15ZE93?oc=5",
+    "at": "2026-12-18T13:03"
+   },
+   {
+    "t": "Graphite India jumps 9% after Emkay projects 43% potential upside",
+    "src": "FlipItMoney",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVGotZ25FMnVNT2RrZjcxR204eU0yM1psTFU3blc5b1M2aTVMbVEyWjA0alFhZXgtcU1PemVsZkJNYWdlR3JhN0wtZ0ZBdm1vNDdMUzVhSkM3eUVXOTVtR3dEUUVEZ0hYb0c4X2VLNXFiTmktU2NsTTJXNzlnenpCdzFaMHZiek83cEUxNXlqRlo3UXBq?oc=5",
+    "at": "2026-12-18T13:30"
+   }
+  ]
+ },
+ {
   "symbol": "CIPLA",
   "name": "Cipla Ltd.",
   "industry": "Healthcare",
@@ -1782,14 +1776,14 @@
   "close": 1589.5,
   "state": "traded",
   "type": "policy",
-  "score": 73,
+  "score": 72,
   "parts": {
    "price": 33,
    "volume": 10,
-   "buzz": 16,
+   "buzz": 14,
    "event": 15
   },
-  "news_n": 7,
+  "news_n": 6,
   "news_usual": 1.4,
   "record": "biggest one-day gain since 22 Jun 2026",
   "links": [
@@ -1808,45 +1802,33 @@
   ]
  },
  {
-  "symbol": "GRAPHITE",
-  "name": "Graphite India Ltd.",
-  "industry": "Capital Goods",
+  "symbol": "BSE",
+  "name": "BSE Ltd.",
+  "industry": "Financial Services",
   "date": "2026-12-18",
-  "ret": 0.0826,
+  "ret": 0.0921,
   "market": 0.0031,
-  "z": 3.3337,
-  "volx": 12.6722,
-  "close": 868.35,
+  "z": 4.0464,
+  "volx": 4.9806,
+  "close": 4317.1,
   "state": "traded",
-  "type": "rating",
-  "score": 66,
+  "type": "policy",
+  "score": 63,
   "parts": {
-   "price": 23,
-   "volume": 20,
-   "buzz": 13,
-   "event": 10
+   "price": 30,
+   "volume": 15,
+   "buzz": 2,
+   "event": 15
   },
-  "news_n": 3,
+  "news_n": 1,
   "news_usual": 0.5,
-  "record": "biggest one-day gain since 9 Sep 2026",
+  "record": "biggest one-day gain since 28 Mar 2025",
   "links": [
    {
-    "t": "Graphite India jumps 9% after Emkay projects 43% potential upside",
-    "src": "FlipItMoney",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVGotZ25FMnVNT2RrZjcxR204eU0yM1psTFU3blc5b1M2aTVMbVEyWjA0alFhZXgtcU1PemVsZkJNYWdlR3JhN0wtZ0ZBdm1vNDdMUzVhSkM3eUVXOTVtR3dEUUVEZ0hYb0c4X2VLNXFiTmktU2NsTTJXNzlnenpCdzFaMHZiek83cEUxNXlqRlo3UXBq?oc=5",
-    "at": "2026-12-18T13:30"
-   },
-   {
-    "t": "Graphite India Jumps 9% as Electrode Prices Rise",
-    "src": "Equitypandit",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1NpeHdFWTVNZ1J2eDI2eXBEWnNqTGZzWmM4RWVSOHdiWWRrYTZUdzlpZ1BkOUs1LW9ITURzNlBlazlyRWhCeVRGSHd2ZU9OM2xfQUE1MU5nVFZUaXNUUDloSVVjdG9vMXZWYlc2QXpyeVZmTXBxV0hhd0FDT0dEb09EZw?oc=5",
-    "at": "2026-12-18T15:41"
-   },
-   {
-    "t": "HEG to Graphite India: Emkay sees up to 49% upside as graphite electrode price cycle turns",
-    "src": "The Financial Express",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdU1aM2hjdDBPMl85SERrWEEtR2YzQjlCQnAycDliY0xvMEFQTjBTMUhLZFpVM3BiYUw1UUxhV0FlMkhJY2drbTh0bzIzUE50ZXlab0RmS3hMVU56MHkxeTRWY3IzSGVDX1lpRk1iNWMyamM2LVUwb3FUMjlYZEZhQ3Z1Y3ZQVDhJNFBRdHViTEp5UlJtZTFmMTIwUXlnZVFaWEhiR2VybXdjR2k0T2E3M2JWTy0tcFhnMkw1OHVrMVItY1hXZTJQS051dEsyVzVMU1VV0gHaAUFVX3lxTFB1NjVXdHh0dUlBdlkydVdsQjNiX2ZuQkxmVVNhQjFLVnJRSHRDNlVmU2RibmUzcXdJdmJYc0szXzlNLWtlbzFTRGIyYUI2dUpVQkZMbFN6b0h6V0t4MG5LcmRrVEx5dnZELXMtMGtxcFlWRXJybHZGZkxnRWw3S185THc0VldmTDV2VF93a2VHamRwOVZnNUdudkNta1FiWTNlVTg2SjRjaVJvWEJZZ18xQmtXY3VDcXR5LW5NY1dBX0daMENZeWd6QmdYZXh0ZEx1Unk2ZUpqeDhn?oc=5",
-    "at": "2026-12-18T12:25"
+    "t": "BSE shares surge over 9% as brokerages raise targets after fee hike",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTdxX283MnNKMTVFcE5aUFpIOHo3YkkwY2w5ZXgtN2hpaF9pUDVueWVGZEI3VFdVempoYk1kR1YzQVNsN0tkUExuY3ZhNkZDMGZTVkVVWm9WODV6Rml0QmlwM1NIZmhWb01oX21fRGpWamRSWnMxMVNycTA1aFhMcjVmY2UzeXUtTWdfZHB2bl9zclhOM0lKSE1kWGlPd2lvdWU1YXVzVS1uNmVIb24wdlhrOFpjUW9HWHR1cnI4Q0JQenhiQ0J4aWlkUmlMQdIB0wFBVV95cUxQalo4dUZUdnpwUGRtN0lRaGJVRS1Sa1NCcmxPQ19MOE9BM0ljYVl5b1JvMFl6X1lOeUFQVnpJbWFEek9BM0VDTjVKck5RbXRIN0t3OGZXdDAwODJvWjJ6U2VrS20weEN3LXo5RW5ENkVEZFBQMmVyV3dQbnFvYzR0Tk5IYk53RC13enJIQlNwWU9EekoydllLSWNGNXpudmdITTZjdnN6eTJoUHVnZzgxR2NkUXJORVM0NDlYdXVobVFOcmdGNUFSNF9ZclgxTzVlUkY0?oc=5",
+    "at": "2026-12-18T20:25"
    }
   ]
  },
@@ -1866,7 +1848,7 @@
   "parts": {
    "price": 19,
    "volume": 20,
-   "buzz": 3,
+   "buzz": 4,
    "event": 11
   },
   "news_n": 2,
@@ -1907,7 +1889,7 @@
    "event": 15
   },
   "news_n": 5,
-  "news_usual": 3.6,
+  "news_usual": 3.5,
   "record": "",
   "links": [
    {
@@ -1933,6 +1915,61 @@
     "src": "PSU Connect",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUtuSmNXS1d2ZEhjVGo2X0FJMTV6NEZRQ1h2c1QxenBlMDFPQXpqc3dKRGZaMTdKV0tZbEV2NE5uaUpSMktUbWU2T2lKclE5Y2xlUlA1eXdPd0N0X2xWQ21lckF5QjNRd3pRQVVmamVicEpIT1c1cGhmMFNrQ2g3TmhKT2NKcDVlQ212VHJlN3h0N2V2?oc=5",
     "at": "2026-12-18T18:33"
+   }
+  ]
+ },
+ {
+  "symbol": "LUPIN",
+  "name": "Lupin Ltd.",
+  "industry": "Healthcare",
+  "date": "2026-12-18",
+  "ret": 0.0376,
+  "market": 0.0031,
+  "z": 2.4839,
+  "volx": 2.8063,
+  "close": 2285.0,
+  "state": "traded",
+  "type": "deal",
+  "score": 50,
+  "parts": {
+   "price": 15,
+   "volume": 10,
+   "buzz": 8,
+   "event": 17
+  },
+  "news_n": 12,
+  "news_usual": 5.0,
+  "record": "",
+  "links": [
+   {
+    "t": "Lupin to divest entire stake in Brazilian arm Medquímica to Biolab & Co for $40 million",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk5ZTzVhbG05RGhCMFF1Tjh0eDNGQkJqTFZQalBmR1FIRFhHd25xTWRzTFAxNmFvSEpyRUp2ZTJ1ZjRJRWNEeFI2RHFNTWlreUJ5aHY1VHB5aXdPd3pFbTF0Qkg1emhyeC1NZlE2V1dxeUFrQVo5MU5sV1ZmZVdsanBtdWM4U1hDM3hQeWRVSExDdGxaZXo2R19ueWdSeVIzdVlPUHBmZWJnRHBkdDJwRTJWS2F1Y2tvTXZmaER2SGZGY19sUlkxeDB3dE82ZmFRSE13SjFSQjlObURzdlltMTFB0gHnAUFVX3lxTE0tVy1wNUtqbmdTeG5EamZuZ2lXck5VWW5aczJUV3Z0cGRzTFR4cWg4amxlNzJ5c3pVQXFPY3Y3dEpuWUt1Wmo2VGo5a3ROem9kQmd6XzU0YkxPaWJCVC1JUUdRRDhlSjFpRy1WcnNialhONmJGWVJva0Y3THNLSlFFdnhwcTk0akdqT2xkelQyOHF1QWlRd0pPQ0pZek00ZWJvVHdjdWVFbVRXNHFRVldaYkRDc29XWVd2V0lKZFJzYkRvQW5rT2VmcUxEbFlLX2s1Q2tWaXlaSkZvZHZzMVVVcjlROHJ5Zw?oc=5",
+    "at": "2026-12-18T16:04"
+   },
+   {
+    "t": "Lupin to sell Brazilian subsidiary MedQuímica to Biolab after 11 years",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSXZuWWp5el9qWTZfY1pDTktjc1BOdjhWbGhlVWxiTm1nbXEwMzM1UVdOb19FS0ZsVW12bFZMT0lzUGpMemJ0YXZPUW01WDlZczVMNWhvdVNQclVWbWU0UGhHMEdiQkxkVDJZMFV4VEttRE1mMno0dU4zUDR4X21GX2JPQUw4d01HdURjR2JZUkNmQ2JJVXRmRFg5OGd0S3JQNGNiZWxiUzM2Y25oOW9McHVCNTNwbXJSVGRpTUdtc2lQQmNfR1R6cV9NYlZaZnBFVzRHT2F30gHbAUFVX3lxTE9oeDI1eUk1LXBSNEJJU3ZiTmpCWVIyRGJyek1FWjRZaHJJVkV5bVdJdElRbmk3cjhiNGd3eUY1M25BN19kUVRFYnpVMmFWclVNeURXVXk3Q0RfaEZyUnhScWhMbXVxd3JXVXVpTjNXdHB6cV9xY3JJWVhaWTVBMXNXNlp5QWZXdWRkMVN3SjZuNERkemxRZi1qVExtM18wRVlXQzd3TnNWdUdSYmRnVHFVZ3hzZ24zV01KQ2VhbDkxMFpQUnBNNFBaT3lHQWhTajNSMkF4SnRNR2NZQQ?oc=5",
+    "at": "2026-12-18T18:45"
+   },
+   {
+    "t": "Apollo Tyres, Lupin, Indraprastha Gas Q4 Results Today: Here's What To Expect",
+    "src": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFlIaTdNWlRqeFg5cS05dXNNbWY5RjdJVi1VVW9jTWlFWDZCWHpaeE55YXBCSU96NllaM01iSmxIOG15MldKeTRpY1pmTU5qZ01PNVJEYzByVF9Fbml3eFA2M1NjeFV4cHRxTzY2NHNrdE01TjRfemRzYXU2V0dzdFU3cmRKMmtrMVlIbThjbE1TRHFVQ2E5RmlxVGdRMlNsTUtCSF9YTzJ5TmZqVU5fZkRQdFhvNFhwVkHSAcIBQVVfeXFMT0syM3lsN3hDdmhzVXAwWDBmWnVSWUZoR25jSTI4U2pUR21jUWVKbGc5T1JwOVl2YnlKeUNrTURrZDlZVkc3UDFQckUwUHl4SEVXRks4QmJzWTVzV2tiWlMyWll4Wl9LVENtS0RhenNsODI1Y2wzSUdyNlBxbmQwMFNXMDljLUZtc0tYVU1mV2EyOFFwelQ0WlpMbmYtRkV4NnROb1pjbUs1MkduR3d4cDFvbGY1SHFXeS1KR1djcVFXdVE?oc=5",
+    "at": "2026-12-18T12:33"
+   },
+   {
+    "t": "Lupin, Ather Energy, Data Patterns: Top stocks to trade — Check key levels, targets & stop loss",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSUd1Y2pEX3IyY1ZmalJ1bTJpcGJHdm5YMDhTWjFMcHR1SExuNFE0b2JtN0t6UVlPa3pMOVZMY0V2eWlFRFpnQ0M4WnFsUWJqODJPX2xYeG9CNElCblMxS2wxVXM0bkFNQ0Z1NGVqei1ZdmN2YWFZLXFmbDQ2Nmc2bnpGS1ZsLUNJVUtDeVZqQzNMLXJpSkJEcEpnQWZNZFRuTHk5LVlwLXlSWmlhZGhTZmZmSFNOdjNzdkhFcjFMMXdIWHBXRjlzMHJFQzVhWDhVOGNQNVJSRF9fb2pzbmhIamNpLTYxN3hDb1N5VmJVUElZa1JMYkc00gH8AUFVX3lxTE1XUjJEaTNfZHBJVW1zNkEtMi11aGVtUExycUR3Z0dfMUZFWTNfTlk4azdrMUJJZ0RSNUpPVWhLcHAxOTVjWmNfcG1uNmJaV01rdm9XZElma1VDcDRWd1p4REFqcXlRTmxuc0JIcDFXN21XODVDQl9OSGtVaVRfSGNEQUJkbnZfOHE4M1JMY1JCS2NaaFpwNHM5alJWYjRuUnloSmVmakhPbVFuNHh6OThqNnhpZ0swYU81aS1SVDJsazR3ODJJaFNINUxkRk9uVFBuMkxhUjVLU080anhWVllfcEdUVWpwX2xOZ0I3YW5CaVoxOWl4QTdnQk1qQQ?oc=5",
+    "at": "2026-12-18T07:51"
+   },
+   {
+    "t": "Sale or disposal of unit(s)/division(s)/subsidiary",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1988_WebXMLFile_20261218_154756879.xml",
+    "at": "2026-12-18T15:47"
    }
   ]
  },
