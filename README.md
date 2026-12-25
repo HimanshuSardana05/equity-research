@@ -8,6 +8,7 @@ undervalued and says why. Research tooling only; this is not investment advice.
 
 | Tab | What it answers |
 |---|---|
+| Surprises | Stocks to watch because unexpected news and an unusual move arrived together, each with its headlines and a chart with support and resistance (pipeline/surprises.py) |
 | Screen | Which companies pass the Coffee Can filter, how they score on Buffett-style quality, and which look cheap or expensive |
 | Company | Price chart, valuation history (PE, P/B, EV/EBITDA, P/S) against its own median and the sector median, fundamentals by year, reverse DCF, fair-value range, Coffee Can grid, Buffett checks, where the return came from, how it differs from peers, results expectations, filings |
 | Sector peers | Sector median valuation through time, what the market rewards in the sector, peer fundamentals by year, a peer table with quality-justified PE |
@@ -20,6 +21,7 @@ Charts use TradingView's open-source [lightweight-charts](https://github.com/tra
 
 ## Data sources and terms of use
 
+* **Google News RSS**: headlines per company, linked to the original publisher.
 * **NSE**: the Nifty 500 constituents CSV, the daily bhavcopy (official closing prices) and the public RSS feeds for announcements, results and board meetings. These are static public files.
 * **Yahoo Finance via yfinance**: split-adjusted price history, about 4 annual years plus recent quarters of statements, and analyst estimates. It's unofficial and meant for personal research.
 * **Screener.in**: Screener's terms don't allow automated scraping, so the app never fetches it. To get 10-12 years of history (needed for the full Coffee Can test), open a company on screener.in while logged in, click **Export to Excel**, and commit the file to `data/screener_exports/` (naming it `SYMBOL.xlsx` is easiest). The next run imports it, and those years take priority over Yahoo's.
