@@ -8,6 +8,7 @@ undervalued and says why. Research tooling only; this is not investment advice.
 
 | Tab | What it answers |
 |---|---|
+| Setups | Recent candle patterns at support or resistance and the evidence behind each. Every card shows the last 30 candles with zones and levels; the Chart / Text switch brings back the written reasons |
 | Surprises | Stocks to watch because unexpected news and an unusual move arrived together, each with its headlines and a chart with support and resistance (pipeline/surprises.py) |
 | Screen | Which companies pass the Coffee Can filter, how they score on Buffett-style quality, and which look cheap or expensive |
 | Company | Price chart, valuation history (PE, P/B, EV/EBITDA, P/S) against its own median and the sector median, fundamentals by year, reverse DCF, fair-value range, Coffee Can grid, Buffett checks, where the return came from, how it differs from peers, results expectations, filings |

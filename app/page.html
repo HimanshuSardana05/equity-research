@@ -84,6 +84,7 @@ h3{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
 .z-res{background:color-mix(in srgb,var(--bad) 10%,transparent);border-color:color-mix(in srgb,var(--bad) 70%,transparent)}.z-res span{background:var(--bad)}
 .z-sup{background:color-mix(in srgb,var(--good) 10%,transparent);border-color:color-mix(in srgb,var(--good) 70%,transparent)}.z-sup span{background:var(--good)}
 .z-in{background:color-mix(in srgb,var(--warn) 12%,transparent);border-color:color-mix(in srgb,var(--warn) 70%,transparent)}.z-in span{background:var(--warn)}
+.z-set{background:color-mix(in srgb,var(--warn) 8%,transparent);border-color:color-mix(in srgb,var(--warn) 70%,transparent);border-block-style:dashed}
 .zh{position:absolute;pointer-events:none}
 .zh.res{background:color-mix(in srgb,var(--bad) 16%,transparent);border-block:1px solid color-mix(in srgb,var(--bad) 45%,transparent)}
 .zh.sup{background:color-mix(in srgb,var(--good) 16%,transparent);border-block:1px solid color-mix(in srgb,var(--good) 45%,transparent)}
@@ -287,7 +288,7 @@ function levelRange(zs,swings,last){const near=[...zs.flatMap(z=>[z.low,z.high])
   return near.length?{lo:Math.min(...near),hi:Math.max(...near)}:null}
 // draws zones, swing lines, tags and axis labels; returns the price axis width
 function paintLevels({pc,pl,host,zl,tl,zs,swings,last,zStart,wStart,IDX,plines}){
-    let nr=0,ns=0;zs.slice().sort((a,b)=>Math.abs(a.mid-last)-Math.abs(b.mid-last)).forEach(z=>{z.tag=z.kind==="res"?"R"+(++nr):z.kind==="sup"?"S"+(++ns):"Z"});
+    let nr=0,ns=0;zs.slice().sort((a,b)=>Math.abs(a.mid-last)-Math.abs(b.mid-last)).forEach(z=>{z.tag=z.kind==="res"?"R"+(++nr):z.kind==="sup"?"S"+(++ns):z.kind==="set"?"Setup":"Z"});
     swings.forEach(w=>plines.push(pl.createPriceLine({price:w.price,color:w.side==="high"?css("--bad"):css("--good"),lineWidth:2,lineStyle:w.broken?2:0,lineVisible:false,axisLabelVisible:true,title:""})));
     zs.forEach(z=>plines.push(pl.createPriceLine({price:z.mid,color:z.kind==="res"?css("--bad"):z.kind==="sup"?css("--good"):css("--warn"),lineWidth:1,lineStyle:3,lineVisible:false,axisLabelVisible:true,title:""})));
     const W=pc.priceScale("right").width(),tags=[];
@@ -799,7 +800,7 @@ function suPass(s,R,noScore){if(R.patterns[s.pattern]===false||R.kinds[s.kind]==
 /* Calls: setups backed by evidence from Research (model), Explorer (validated factor zones), Zones (how the stock
    behaves between zones) and your live Backtest strategies. Settings saved on this device. */
 const CALL_KEY="his.calls";
-const CALL_DEF={days:3,need:2,use:{zone:true,model:true,behave:true,strategy:true},zone:{min_n:100,min_r:0.05},model:{min_exp:0.05,min_prob:0.55,oos:true},behave:{test:"deflecting",brk:"directional"},min_score:0};
+const CALL_DEF={view:"chart",days:3,need:2,use:{zone:true,model:true,behave:true,strategy:true},zone:{min_n:100,min_r:0.05},model:{min_exp:0.05,min_prob:0.55,oos:true},behave:{test:"deflecting",brk:"directional"},min_score:0};
 const callLoad=()=>{try{const o=JSON.parse(localStorage.getItem(CALL_KEY)||"{}");return {...CALL_DEF,...o,use:{...CALL_DEF.use,...(o.use||{})},zone:{...CALL_DEF.zone,...(o.zone||{})},model:{...CALL_DEF.model,...(o.model||{})},behave:{...CALL_DEF.behave,...(o.behave||{})}}}catch(e){return JSON.parse(JSON.stringify(CALL_DEF))}};
 const callSave=c=>{try{localStorage.setItem(CALL_KEY,JSON.stringify(c))}catch(e){}};
 async function viewSetups(){
@@ -821,12 +822,15 @@ async function viewSetups(){
    .call h4{margin:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:16px}.call .sub{font-size:13px;color:var(--muted)}
    .why{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:13px}.why li{display:grid;grid-template-columns:18px 1fr;gap:4px}
    .why .y{color:var(--good);font-weight:700}.why .n{color:var(--muted)}.why b{font-weight:600}
+   .call .cc{height:250px;pointer-events:none}.call .legend i{height:8px}.call .legend:empty{display:none}.call .legend{gap:2px 12px}.call .cw{border:0;background:none;padding:6px 0;font-weight:400;text-decoration:underline dotted;text-underline-offset:3px}
+   .cseg{display:flex;gap:4px}.cseg button{min-height:36px;padding-inline:14px}@media(max-width:640px){.cseg{flex:1 1 100%}.cseg button{flex:1;min-height:40px}}
    .cset{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.cset fieldset{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0}
    .cset legend{font-weight:600;font-size:13px;padding:0 4px}.cset label{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:13px;margin:4px 0}</style>
   <div class="grid" style="gap:var(--s3)">
    <div class="row between" style="flex-wrap:wrap;gap:8px"><h1 style="margin:0">Calls</h1><div class="row" style="gap:8px">
      <select id="c-days" aria-label="Days">${opt([[1,"Latest day ("+(dates[0]||"")+")"],[3,"Last 3 days"],[5,"Last 5 days"]],C.days)}</select>
-     <select id="c-need" aria-label="Evidence needed">${opt([[1,"1+ reasons"],[2,"2+ reasons"],[3,"3+ reasons"],[4,"All 4 reasons"]],C.need)}</select></div></div>
+     <select id="c-need" aria-label="Evidence needed">${opt([[1,"1+ reasons"],[2,"2+ reasons"],[3,"3+ reasons"],[4,"All 4 reasons"]],C.need)}</select>
+     <div class="cseg" id="c-view" role="group" aria-label="Show on each card">${[["chart","Chart"],["text","Text"]].map(([k,l])=>`<button data-view="${k}" class="${C.view===k?"on":""}" aria-pressed="${C.view===k}">${l}</button>`).join("")}</div></div></div>
    <div id="c-pin"></div>
    <div id="c-list"></div>
    <details class="card" id="c-set"><summary style="cursor:pointer;font-weight:600">Call settings</summary>
@@ -878,12 +882,20 @@ async function viewSetups(){
   const readR=()=>{const o={min_score:+$("#r-min").value,weights:{},tolerance_atr:+$("#r-tol").value,level_full_at:+$("#r-full").value,volume:{...R.volume,full:+$("#r-vol").value},direction:$("#r-dir").value,patterns:{},kinds:{},level_types:{}};
     W.forEach(([k])=>o.weights[k]=+$("#r-w-"+k).value);v.querySelectorAll("[data-rp]").forEach(x=>o.patterns[x.dataset.rp]=x.checked);v.querySelectorAll("[data-rk]").forEach(x=>o.kinds[x.dataset.rk]=x.checked);v.querySelectorAll("[data-rl]").forEach(x=>o.level_types[x.dataset.rl]=x.checked);return o};
   // ---------- draw
-  const card=(r,i,cls)=>{const E=r._E,n=E.filter(e=>e.ok).length;
-    return `<div class="call${cls||""}" data-i="${i}"><h4><span class="pill ${r.dir>0?"p-good":"p-bad"}">${r.dir>0?"BUY":"SELL"}</span><span class="mono">${esc(r.symbol)}</span><span class="note" style="font-weight:400">${esc(r.date.slice(5))}</span><span class="note" style="margin-left:auto;font-weight:400">${n}/${E.length} reasons</span><button class="pill p-neutral" data-note="${i}" title="Save this call to notes" style="cursor:pointer">+ Note</button></h4>
+  const card=(r,i,cls)=>{const E=r._E,n=E.filter(e=>e.ok).length,ch=C.view==="chart";
+    return `<div class="call${cls||""}" data-i="${i}"><h4><span class="pill ${r.dir>0?"p-good":"p-bad"}">${r.dir>0?"BUY":"SELL"}</span><span class="mono">${esc(r.symbol)}</span><span class="note" style="font-weight:400">${esc(r.date.slice(5))}</span>${ch?`<button class="note cw" data-why aria-expanded="false" title="Show the reasons on this card" style="margin-left:auto">${n}/${E.length} reasons</button>`:`<span class="note" style="margin-left:auto;font-weight:400">${n}/${E.length} reasons</span>`}<button class="pill p-neutral" data-note="${i}" title="Save this call to notes" style="cursor:pointer">+ Note</button></h4>
      <div class="sub">${esc(P[r.pattern]||r.pattern)} ${r.kind==="test"?(r.dir>0?"holding support":"rejected at resistance"):(r.dir>0?"breaking resistance":"breaking support")} ${px(r.lo)}${r.hi!==r.lo?"–"+px(r.hi):""} · score ${r._sc}</div>
-     <ul class="why">${E.map(e=>`<li><span class="${e.ok?"y":"n"}">${e.ok?"✓":"·"}</span><span${e.ok?"":' class="note"'}>${e.t}</span></li>`).join("")}</ul></div>`};
-  let shown=[];
-  const draw=()=>{const from=dates[Math.min(C.days,dates.length)-1]||"";
+     ${ch?`<div class="chart cc" data-c="${i}"></div><div class="legend"></div>`:""}<ul class="why"${ch?" hidden":""}>${E.map(e=>`<li><span class="${e.ok?"y":"n"}">${e.ok?"✓":"·"}</span><span${e.ok?"":' class="note"'}>${e.t}</span></li>`).join("")}</ul></div>`};
+  let shown=[],io=null;
+  // the last 30 candles on each card. Hundreds of cards can be listed, so a chart exists only while its card is near the screen
+  const charts=()=>{const wait=s=>'<div class="empty">'+s+'</div>';
+    io=new IntersectionObserver(es=>es.forEach(async e=>{const el=e.target;el._on=e.isIntersecting;if(!el._on){dropChart(el);return}
+      const r=shown[+el.dataset.c];if(!r||el._pc)return;if(!el.firstChild)el.innerHTML=wait("Loading chart…");
+      let c;try{c=await company(r.symbol)}catch(_){delete S.cache[r.symbol];if(el.isConnected)el.innerHTML=wait("Chart not available.");return}
+      if(!el.isConnected||!el._on||el._pc)return;
+      el.nextElementSibling.innerHTML=levelChart(el,c,{date:r.date,dir:r.dir,text:PATSHORT[r.pattern]||"",color:r.dir>0?"--good":"--bad"},{bars:30,level:{lo:r.lo,hi:r.hi}})}),{rootMargin:"400px"});
+    v.querySelectorAll(".cc").forEach(el=>io.observe(el))};
+  const draw=()=>{if(io)io.disconnect();clearCharts();const from=dates[Math.min(C.days,dates.length)-1]||"";
     const rows=D.recent.filter(r=>r.date>=from&&suPass(r,R,true)).map(r=>({...r,_sc:suScore(r,R)})).filter(r=>r._sc>=R.min_score);
     rows.forEach(r=>{r._E=evid(r);r._n=r._E.filter(e=>e.ok).length});
     const used=Object.values(C.use).filter(Boolean).length,need=Math.min(C.need,used||1);
@@ -897,12 +909,16 @@ async function viewSetups(){
       :`<div class="card"><p style="margin:0">No setup has ${need}+ reasons right now.</p><p class="note" style="margin:6px 0 0">Of ${rows.length} setups: ${cnt.zone} in a validated zone, ${cnt.model} with good model odds, ${cnt.behave} fit the stock's zone behaviour, ${cnt.strategy} taken by a live strategy. Lower "reasons" or loosen the call settings.</p></div>`;
     $("#c-on").textContent=`· ${rest.length}`;
     $("#c-ot").innerHTML=rest.length?`<div class="tablewrap"><table><thead><tr><th>Setup</th><th>Company</th><th class="hs">Day</th><th class="n">Score</th><th class="n">Reasons</th></tr></thead><tbody>${rest.map(r=>`<tr data-i="${shown.indexOf(r)}" style="cursor:pointer"><td><span class="pill ${r.dir>0?"p-good":"p-bad"}">${r.dir>0?"▲":"▼"} ${esc(PATSHORT[r.pattern]||r.pattern)}</span></td><td><b class="mono">${esc(r.symbol)}</b></td><td class="hs mono">${esc(r.date.slice(5))}</td><td class="n">${r._sc}</td><td class="n">${r._n}/${r._E.length}</td></tr>`).join("")}</tbody></table></div>`:'<p class="note">None.</p>';
+    if(C.view==="chart")charts();
+    v.querySelectorAll("[data-why]").forEach(b=>b.onclick=e=>{e.stopPropagation();const u=$(".why",b.closest(".call"));u.hidden=!u.hidden;b.setAttribute("aria-expanded",!u.hidden)});
     v.querySelectorAll("[data-note]").forEach(b=>b.onclick=e=>{e.stopPropagation();const r=shown[+b.dataset.note];if(!r||!window.HisNotes)return;
       const txt=`${r.dir>0?"BUY":"SELL"} ${r.symbol} · ${P[r.pattern]||r.pattern} ${r.date} · score ${r._sc}\n`+r._E.map(x=>(x.ok?"✓ ":"· ")+x.t.replace(/<[^>]+>/g,"")).join("\n")+"\n\nMy view: ";
       HisNotes.capture(b.closest(".call"),{title:`${r.dir>0?"BUY":"SELL"} ${r.symbol} · ${r.date}`,text:txt,url:"#company-"+encodeURIComponent(r.symbol)})});
     v.querySelectorAll("[data-i]").forEach(el=>el.onclick=()=>{const i=+el.dataset.i,r=shown[i];if(!r)return;S.focusSetup={sym:r.symbol,date:r.date};
       S.setupNav={list:shown.map(y=>({sym:y.symbol,date:y.date,sc:y._sc,pattern:y.pattern,dir:y.dir})),i};goCompany(r.symbol)})};
   $("#c-days").onchange=e=>{C.days=+e.target.value;callSave(C);draw()};
+  $("#c-view").onclick=e=>{const b=e.target.closest("button");if(!b||b.dataset.view===C.view)return;C.view=b.dataset.view;callSave(C);
+    $("#c-view").querySelectorAll("button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});draw()};
   $("#c-need").onchange=e=>{C.need=+e.target.value;callSave(C);draw()};
   v.querySelectorAll("[data-u]").forEach(x=>x.onchange=()=>{C.use[x.dataset.u]=x.checked;callSave(C);draw()});
   v.querySelectorAll("[data-k]").forEach(x=>x.onchange=()=>{const [a,b]=x.dataset.k.split(".");C[a][b]=x.value==="true"?true:x.value==="false"?false:(isNaN(+x.value)?x.value:+x.value);callSave(C);draw()});
@@ -1302,30 +1318,39 @@ async function viewNews(){
 
 
 /* ================= SURPRISES: unexpected news with an unusual move ================= */
-// price chart with today's levels, drawn as on the Company tab; mark = {date,dir} puts an arrow on the news day
-function levelChart(el,c,mark){
+// price chart with today's levels, drawn as on the Company tab; mark = {date,dir,text,color} puts an arrow on that day.
+// opt.bars: show exactly that many candles, with no dragging or zooming; opt.level = {lo,hi}: the level a setup formed at,
+// drawn too when it is no longer one of today's levels
+function levelChart(el,c,mark,opt={}){
   el.innerHTML='<div class="zlayer"></div><div class="ztags"></div>';const zl=$(".zlayer",el),tl=$(".ztags",el);
   const P=c.price,IDX=candleIndex(P),D=candleData(P),L=(c.levels||{}).daily||{},H=levelChains(L.history,IDX),asOf=(c.levels||{}).as_of,last=D.length?D[D.length-1].close:null;
-  const zs=(L.zones||[]).map(z=>({...z,kind:z.side==="above"?"res":z.side==="below"?"sup":"in"})),swings=L.swings||[],R=levelRange(zs,swings,last);
+  const zs=(L.zones||[]).map(z=>({...z,kind:z.side==="above"?"res":z.side==="below"?"sup":"in"})),swings=L.swings||[];
+  const words=zs.slice(),sl=opt.level;if(sl&&!zs.some(z=>z.low<=sl.hi*1.002&&z.high>=sl.lo*0.998)&&!swings.some(w=>w.price>=sl.lo*0.998&&w.price<=sl.hi*1.002))
+    zs.push({low:sl.lo,high:sl.hi,mid:(sl.lo+sl.hi)/2,kind:"set"});
+  const R=levelRange(zs,swings,last);
   // a page of charts: the wheel and vertical swipes scroll the page, sideways drags move the chart
-  const pc=mkChart(el,{extra:{handleScroll:{mouseWheel:false,vertTouchDrag:false},handleScale:{mouseWheel:false}}});
+  const pc=mkChart(el,{extra:opt.bars?{handleScroll:false,handleScale:false}:{handleScroll:{mouseWheel:false,vertTouchDrag:false},handleScale:{mouseWheel:false}}});el._pc=pc;
   pc.timeScale().applyOptions({fixRightEdge:false,rightOffset:4});pc.priceScale("right").applyOptions({scaleMargins:{top:0.12,bottom:0.08}});
   const pl=pc.addCandlestickSeries({...candleStyle(),autoscaleInfoProvider:orig=>{const r=orig();return r&&r.priceRange&&R?{...r,priceRange:{minValue:Math.min(r.priceRange.minValue,R.lo),maxValue:Math.max(r.priceRange.maxValue,R.hi)}}:r}});
   pl.setData(D);
-  if(mark&&IDX[mark.date]!=null)pl.setMarkers([{time:mark.date,position:mark.dir>=0?"belowBar":"aboveBar",color:css("--accent"),shape:mark.dir>=0?"arrowUp":"arrowDown",text:"news"}]);
+  if(mark&&IDX[mark.date]!=null)pl.setMarkers([{time:mark.date,position:mark.dir>=0?"belowBar":"aboveBar",color:css(mark.color||"--accent"),shape:mark.dir>=0?"arrowUp":"arrowDown",text:mark.text||"news"}]);
   const on=x=>x.from<=asOf&&x.to>=asOf;
-  const zStart=z=>{const m=H.zones.find(h=>on(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:z.firstPivotTime};
+  const zStart=z=>{const m=z.kind==="set"?null:H.zones.find(h=>on(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:z.firstPivotTime};
   const wStart=w=>{const m=H.swings.find(h=>on(h)&&h.p===w.price&&h.side===(w.side==="high"?1:-1));return m?m.start:w.pivotTime};
+  // in the short view a level starts at the turn that formed it, so one confirmed only today is still wide enough to see
+  const t0=(f,p)=>opt.bars&&p&&(!f||p<f)?p:f;
   let plines=[],key="";
   const watch=()=>{if(!zl.isConnected)return;
     const k=[last&&pl.priceToCoordinate(last),last&&pl.priceToCoordinate(last*1.1),pc.timeScale().logicalToCoordinate(0),el.clientWidth,el.clientHeight].join();
-    if(k!==key){key=k;plines.forEach(x=>pl.removePriceLine(x));plines=[];zl.innerHTML="";tl.innerHTML="";paintLevels({pc,pl,host:el,zl,tl,zs,swings,last,zStart,wStart,IDX,plines})}
+    if(k!==key){key=k;plines.forEach(x=>pl.removePriceLine(x));plines=[];zl.innerHTML="";tl.innerHTML="";paintLevels({pc,pl,host:el,zl,tl,zs,swings,last,zStart:z=>t0(zStart(z),z.firstPivotTime),wStart:w=>t0(wStart(w),w.pivotTime),IDX,plines})}
     requestAnimationFrame(watch)};
-  pc.timeScale().setVisibleLogicalRange({from:autoFrom(D.length,H,IDX,asOf),to:D.length+3});requestAnimationFrame(watch);
+  pc.timeScale().setVisibleLogicalRange(opt.bars?{from:D.length-opt.bars,to:D.length+1.2}:{from:autoFrom(D.length,H,IDX,asOf),to:D.length+3});requestAnimationFrame(watch);
   // nearest level each side of the close, in words
-  const all=[...zs.map(z=>({lo:z.low,hi:z.high})),...swings.map(w=>({lo:w.price,hi:w.price}))],lab=z=>z.lo===z.hi?rs(z.lo):rs(z.lo)+"–"+nf(z.hi,z.hi<100?2:0),d=p=>(p/last-1)*100;
+  const all=[...words.map(z=>({lo:z.low,hi:z.high})),...swings.map(w=>({lo:w.price,hi:w.price}))],lab=z=>z.lo===z.hi?rs(z.lo):rs(z.lo)+"–"+nf(z.hi,z.hi<100?2:0),d=p=>(p/last-1)*100;
   const up=all.filter(z=>z.lo>last).sort((a,b)=>a.lo-b.lo)[0],dn=all.filter(z=>z.hi<last).sort((a,b)=>b.hi-a.hi)[0],inz=all.find(z=>z.lo<=last&&z.hi>=last&&z.lo!==z.hi);
   return[inz?`<span>Price is inside the zone ${lab(inz)}</span>`:"",up?`<span><i style="background:var(--bad)"></i>Next resistance ${lab(up)} (+${d(up.lo).toFixed(1)}%)</span>`:"",dn?`<span><i style="background:var(--good)"></i>Next support ${lab(dn)} (${d(dn.hi).toFixed(1)}%)</span>`:""].join("")||"<span>No zone or swing level in play near this price.</span>"}
+// free a chart that has scrolled out of view
+function dropChart(el){const pc=el._pc;if(!pc)return;el._pc=null;S.charts=S.charts.filter(x=>x!==pc);try{pc.remove()}catch(e){}el.innerHTML=""}
 const dayName=d=>new Date(d+"T00:00:00Z").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
 function spWhy(x){
   if(x.state==="fresh")return`Came out after the ${dayName(x.date)} close, so the market has not traded on it yet.`;
