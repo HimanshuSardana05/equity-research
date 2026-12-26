@@ -109,15 +109,15 @@
   "close": 62.2,
   "state": "traded",
   "type": "results",
-  "score": 51,
+  "score": 50,
   "parts": {
    "price": 11,
    "volume": 20,
-   "buzz": 10,
+   "buzz": 8,
    "event": 11
   },
   "news_n": 5,
-  "news_usual": 1.8,
+  "news_usual": 2.2,
   "record": "biggest one-day fall since 4 Jun 2024",
   "links": [
    {
@@ -264,7 +264,7 @@
    "event": 15
   },
   "news_n": 18,
-  "news_usual": 1.2,
+  "news_usual": 1.3,
   "record": "",
   "links": [
    {
@@ -392,8 +392,8 @@
    "buzz": 20,
    "event": 5
   },
-  "news_n": 9,
-  "news_usual": 0.9,
+  "news_n": 10,
+  "news_usual": 1.0,
   "record": "biggest one-day gain since 11 Sep 2023",
   "links": [
    {
@@ -583,7 +583,7 @@
    "event": 10
   },
   "news_n": 18,
-  "news_usual": 1.1,
+  "news_usual": 1.3,
   "record": "",
   "links": [
    {
@@ -636,12 +636,6 @@
   "record": "biggest one-day fall since 16 Feb 2026",
   "links": [
    {
-    "t": "Anupam Rasayan India makes open offer for Bliss GVS Pharma stake",
-    "src": "scanx.trade",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSEN2MFNoQzdvRWkzZjd1R3FoaUQ0Z0xkdmpPcm96T2l5YjJtVS1Oc1loSjAySWxubFpURmVRQ1R2NTM2TUJXN0pneE1CWnZseXZzekJYU2lTVzN6OTd6OE5jOUxsOHZzM1FJdDBHNk1uX18xV0d0TDEyajA2VS1fQ0szZHZzV19palJ2VGVHSXBoNEVpS2FWSTRYRTVPSGdhWXR4MnBCSmVRVG1sb0lmblVSZVNvUU9QdXdrcWQ0N1VIb2ZP?oc=5",
-    "at": "2026-12-22T14:33"
-   },
-   {
     "t": "Anupam Rasayan revises Bliss GVS open offer timeline, IDC recommends tender",
     "src": "scanx.trade",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVltXzZGLUliX2lsODBuQ2lianl1UzVDampZUEN6TjljYWc2a1VCR3NsVjgxeXdrSnlOTGY4LVRoOXZzM2dQU0hNNFQ0c1hPTnVlSXp1VWc4SEVpclk1bDVEMUpGbWgzRzJLeTdPMk5ndnoxc0hLRXFjZ1RYNHJXbFpHRjFlcDZsSGliY2tFSFItYkE4Nm5CX0lOcTBCRFF3YTZTNkh6ckRCdG9hV1Fz?oc=5",
@@ -652,6 +646,12 @@
     "src": "scanx.trade",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0ljVE9HNGFHUXFSMktEckNKOWNQTXFJQVVQS1ZJN3duZzZBQjVyYmwyYWt5dFFHdkJvRGJjdFZTNldwQkJCOVhlTWg5Y0dvYm5IVGFDRUtRWjZVVHduTXVWR21JM3lMd21PUk54cGVVYV9wazE4SmlQVkh0WTVkNjJzV0JoWE1PY2huQlJlN2x6S1RPc21DX25uU3VsdGQzRzl2TzlVcEo4TGJ6MUE?oc=5",
     "at": "2026-12-22T15:11"
+   },
+   {
+    "t": "Broad-Based Technical Strength Lifts Anupam Rasayan India Ltd to 52-Week High of Rs 1451.85",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVlJ3NjRVSUZrVmlXaFRwZTJEOFY5aUFaeUtEMjRBRWNVSmxrek9Zc1hSb09tZF9TT1F1SmhVc2RXdzBsd1lrNjBsMklyd2J6UFRRY1Y2V085Ulh1VDZWRUVtbHF5R3dxZVIyN2pOWTlXQjRlQkVaSkc2VWpzTVZqeFJwb2swYUh3RHdqVjgzR1pidWM4WHFWZnZibjFkZkg2aVFtcUw0SGttNVMzNjZYT0h0cW9RcHM?oc=5",
+    "at": "2026-12-22T10:32"
    }
   ]
  },
@@ -913,7 +913,7 @@
    "buzz": 20,
    "event": 10
   },
-  "news_n": 20,
+  "news_n": 18,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1100,11 +1100,11 @@
   "parts": {
    "price": 25,
    "volume": 17,
-   "buzz": 15,
+   "buzz": 14,
    "event": 5
   },
   "news_n": 9,
-  "news_usual": 1.9,
+  "news_usual": 2.1,
   "record": "biggest one-day fall in its price history",
   "links": [
    {
@@ -1183,6 +1183,55 @@
   ]
  },
  {
+  "symbol": "CGCL",
+  "name": "Capri Global Capital Ltd.",
+  "industry": "Financial Services",
+  "date": "2026-12-21",
+  "ret": -0.0753,
+  "market": -0.0102,
+  "z": -3.4437,
+  "volx": 2.9719,
+  "close": 238.33,
+  "state": "traded",
+  "type": "capital",
+  "score": 60,
+  "parts": {
+   "price": 24,
+   "volume": 10,
+   "buzz": 13,
+   "event": 12
+  },
+  "news_n": 10,
+  "news_usual": 2.6,
+  "record": "biggest one-day fall since 27 Mar 2025",
+  "links": [
+   {
+    "t": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0ZMYjFnOGFmVmJVT1duYWpCX1VtZVhjSGV0c0VoaEx6eFl0OEFqV3hZZXBnMmpraExIU2ZqbG15MWZwRnB5TGpadzFnMGVEVkM3VlJjQVlsVFozS1hGd0ZIZV9sTmRJTVktQzdJdVNadno1bUpGQ0Z0SHFVdEx1M0pkX203S3FiZEQ1c1NiSlo5UDVyakFTNS1PMVY5VkRKRVp3WnB5LVkwZENLVTZLRXV3SFN4Zkh6OG9zeExtVmJWbnJnLUpJ0gHMAUFVX3lxTE1HamdBU3lpWVlnZ3ZncTFOaUtBd1dkcHVQMzlCY0ZSbThXVnBfV2ZjVl9NRFJBZjJ4NzZyamk4NzUyWUNYWGVmMHZpWUpYcWhraDNWNndCM1JFNDVxbkxEYV9hNlpoMHpOY1FjYjRaNWJIRm9tbURqUktRNkY1bzlnbm05cE5XeGJLeFhuYXRNYXhwQUFrX1EwU3Eta0RhLXlOZXhsSERlbk5jcDQxQnY0TVdxa0duU0hFQ3RLSEU0alN1cFVfVTBUVGkxMg?oc=5",
+    "at": "2026-12-21T14:22"
+   },
+   {
+    "t": "CGCL raises ₹3,500 crore via QIP route; stock plunges 10%",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmpadW9QeklTNVc2WnhKV3RaSkNhYjRKZGw5ZFh4UkVteTU1V2RwODZJWl9VR0w1VFB3X29TV0JWZXRQZVJlWjhZUE84WjdmX0x2MlV2M0hPNnFYaS11X2VZQWJ2RkRuRWxPMXBaRWxjTGhwaGdnYlZlMWlWSTB6b29LOVN6S2JJRlZDUnBvZWxEaDMyT3ZpamNNT25IYkRVM3lYTnpYcS1YVW1xLVIwSnJZV3Y1cU1IQ1AyNXFjeljSAcYBQVVfeXFMTzlpLVFxNVBVRWhJaDJOQkNmVGozZzhqNHg2ZFR4UVVWTEhrTzV3ZHBjbnZsY0JrVDhhX18yaU5FN3NyNk0wWERaekFkYnd5d3EzRVdULUgtRENQVEs2ZFZzeWxGMkJrcGlUMFRjSnAzTmRZanhtU0RHeDdUX3hJeERwTEtJdVRDX19LNXJhY2NPWm8wQ3hIalkyNDNIVHl4TlY1YTRvX19XOU9LbTdLaDgyQ3duaW5XbVRfWGtlY1J2OGllX1p3?oc=5",
+    "at": "2026-12-21T12:17"
+   },
+   {
+    "t": "Capri Global eyes balance sheet growth after ₹3,500-crore QIP; remains bullish on gold loans",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU0p4Y3ZiUmlnR3pJQUVMcjVjVl9ZTXJDdXAyVVVZUHNIVnp2UDF0SngwaUljd3c5cjJ0Y25PVnZUaGsyMXFmX0JON3BRcFFFY0Q5NHBPS2tjeU5iVVJjYU9kTzdEdC1TWWJHQW4xNHJ1dWJ4N3JXendEV2JFM0dnUzNoRWJiY3FRU0NWMU5zTFJ0b3A1dWxETjY0SkRacnlSMU9seVQ2c2dfR3R6SFFxNDdyeWxXS1RIT3d5NlFFWkZaRS11OFJVOHVPZXbSAdIBQVVfeXFMTXBSMzV4V2RWUWlGdkZicU95bWNaMTViYURoeVJXZjExeEkxTnQyZDRqYmpYYlo5cUtpdjlaODZVZzdac2pMZGdrdUFLRHBiQUtpaVVodE9aMGdiRkROLVJJd2Y0aEVWeTRiNllYYU90VDRBZ3NnZURDXzJHd3pzTEFMb1M1QnJxbV94eW9sYXM3ckw2V3liYlktQWYxSWtTVVBIYWFnWnBSbGUxTzJVbV9MNHV2NDRKekpYcHh2TGMxZWh2eldTX1doWUF5Z2dtbzJB?oc=5",
+    "at": "2026-12-21T16:34"
+   },
+   {
+    "t": "Capri Global raises ₹3,500 crore through second QIP, draws global investors",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVFl2RTRuaVlkNjRvNlFvbHVUVHlCUEhJOV92eDhaNUJXWm1UajF4a1VjdFUwMU1mQ20wSTBEejAyWlNsOVprSU4xOFJSX1lWYzlWZjV3MVpvWWNZS0dNWFdGeXR2bDdMWXZxYUFYUVF0YWc0N1l6RWpyWkNxYWpiY2RZcXo0ZUJmVXR0eS14QmJNSVNiWWhTN3h0SDhERHp4NnB6SlFtT0ZVR29ScXRBbDBjU2xkQXJMMWhwVDAyc013c1VHTXdYLVYyQVFIWTJ3N3JoV3c5NUdZZ9IB3wFBVV95cUxOczVOMFlKZ1YwLXdlV1BkNENuaHBaNFFROURoN0FGTUM3UmFOcG1TWU5tWUlsTmZscTZRRWllUUFwOWJ1bWF2RnRwSno2bkROTFZEQzlic2pRN3I0bVpxVk9ZcXpCUFZ2S0FjbkZ5ZEFZdy1hb0FyMTRYZUIwdDYtTzIzM1VtWU1jbnI2QmJoSmxvd2lVSVFQbTB1MWo1ZlBZS2hsMjlKR1ZZLVU1VF9DZ1VaSXJRU0ZCWXJ0Zm5SQ1pDTW9JUFU1M1N6dUVqc09mUEJmUmNDYzlIOFo3V1k4?oc=5",
+    "at": "2026-12-21T11:11"
+   }
+  ]
+ },
+ {
   "symbol": "MAHABANK",
   "name": "Bank of Maharashtra",
   "industry": "Financial Services",
@@ -1225,58 +1274,9 @@
    },
    {
     "t": "PSU Bank Stocks Tumble Amid Bank of Maharashtra Cyberattack",
-    "src": "Rediff Money",
+    "src": "Rediff MoneyWiz",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRWEyYlpyaDZLVmtacTdQYk5GSVRfSTlTRGFkUWZRRFhYcFYza2dsUTNWa2stZWR6cEN1NDI3S0JkQXVtN0pUSENKTzZTVW96T01XT2x2cGdPVDlMSU5oUmM2dmJFMWhUYXRfUWIyMllDMS1NY3dCUnU3SlptSkVWYUFWcmhzcHBsVlQ2X0c5WnAyYWdROHphRmZSMnVFb3ZoLVdYVU1GQlVrdTdaMUpJWdIBtgFBVV95cUxPcndaQVhGaGZ3WDZubWFFcUpreWRXQzFXeV9kQWt0SUMyU2l3NC11STFfZ2FMVlp6Ym5DRHhxZEJuSXZWejJ0NkdadTVERHlLQmRtQ2lybHEtVzNONkxtY1BRT2pQUmVITVVXZXBPZm1WMkg3Sld6eEpsZ0ZXbmwxYm5MZUY0bEo4VTNsVDVKZ1UtbXRHdkg0Z0U1LXM0UUR6V2lUeWdkcGtnakQxQ19yeC1oc2hvZw?oc=5",
     "at": "2026-12-21T17:32"
-   }
-  ]
- },
- {
-  "symbol": "CGCL",
-  "name": "Capri Global Capital Ltd.",
-  "industry": "Financial Services",
-  "date": "2026-12-21",
-  "ret": -0.0753,
-  "market": -0.0102,
-  "z": -3.4437,
-  "volx": 2.9719,
-  "close": 238.33,
-  "state": "traded",
-  "type": "capital",
-  "score": 58,
-  "parts": {
-   "price": 24,
-   "volume": 10,
-   "buzz": 11,
-   "event": 12
-  },
-  "news_n": 9,
-  "news_usual": 2.9,
-  "record": "biggest one-day fall since 27 Mar 2025",
-  "links": [
-   {
-    "t": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0ZMYjFnOGFmVmJVT1duYWpCX1VtZVhjSGV0c0VoaEx6eFl0OEFqV3hZZXBnMmpraExIU2ZqbG15MWZwRnB5TGpadzFnMGVEVkM3VlJjQVlsVFozS1hGd0ZIZV9sTmRJTVktQzdJdVNadno1bUpGQ0Z0SHFVdEx1M0pkX203S3FiZEQ1c1NiSlo5UDVyakFTNS1PMVY5VkRKRVp3WnB5LVkwZENLVTZLRXV3SFN4Zkh6OG9zeExtVmJWbnJnLUpJ0gHMAUFVX3lxTE1HamdBU3lpWVlnZ3ZncTFOaUtBd1dkcHVQMzlCY0ZSbThXVnBfV2ZjVl9NRFJBZjJ4NzZyamk4NzUyWUNYWGVmMHZpWUpYcWhraDNWNndCM1JFNDVxbkxEYV9hNlpoMHpOY1FjYjRaNWJIRm9tbURqUktRNkY1bzlnbm05cE5XeGJLeFhuYXRNYXhwQUFrX1EwU3Eta0RhLXlOZXhsSERlbk5jcDQxQnY0TVdxa0duU0hFQ3RLSEU0alN1cFVfVTBUVGkxMg?oc=5",
-    "at": "2026-12-21T14:22"
-   },
-   {
-    "t": "CGCL raises ₹3,500 crore via QIP route; stock plunges 10%",
-    "src": "Business Today",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmpadW9QeklTNVc2WnhKV3RaSkNhYjRKZGw5ZFh4UkVteTU1V2RwODZJWl9VR0w1VFB3X29TV0JWZXRQZVJlWjhZUE84WjdmX0x2MlV2M0hPNnFYaS11X2VZQWJ2RkRuRWxPMXBaRWxjTGhwaGdnYlZlMWlWSTB6b29LOVN6S2JJRlZDUnBvZWxEaDMyT3ZpamNNT25IYkRVM3lYTnpYcS1YVW1xLVIwSnJZV3Y1cU1IQ1AyNXFjeljSAcYBQVVfeXFMTzlpLVFxNVBVRWhJaDJOQkNmVGozZzhqNHg2ZFR4UVVWTEhrTzV3ZHBjbnZsY0JrVDhhX18yaU5FN3NyNk0wWERaekFkYnd5d3EzRVdULUgtRENQVEs2ZFZzeWxGMkJrcGlUMFRjSnAzTmRZanhtU0RHeDdUX3hJeERwTEtJdVRDX19LNXJhY2NPWm8wQ3hIalkyNDNIVHl4TlY1YTRvX19XOU9LbTdLaDgyQ3duaW5XbVRfWGtlY1J2OGllX1p3?oc=5",
-    "at": "2026-12-21T12:17"
-   },
-   {
-    "t": "Capri Global eyes balance sheet growth after ₹3,500-crore QIP; remains bullish on gold loans",
-    "src": "CNBC TV18",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU0p4Y3ZiUmlnR3pJQUVMcjVjVl9ZTXJDdXAyVVVZUHNIVnp2UDF0SngwaUljd3c5cjJ0Y25PVnZUaGsyMXFmX0JON3BRcFFFY0Q5NHBPS2tjeU5iVVJjYU9kTzdEdC1TWWJHQW4xNHJ1dWJ4N3JXendEV2JFM0dnUzNoRWJiY3FRU0NWMU5zTFJ0b3A1dWxETjY0SkRacnlSMU9seVQ2c2dfR3R6SFFxNDdyeWxXS1RIT3d5NlFFWkZaRS11OFJVOHVPZXbSAdIBQVVfeXFMTXBSMzV4V2RWUWlGdkZicU95bWNaMTViYURoeVJXZjExeEkxTnQyZDRqYmpYYlo5cUtpdjlaODZVZzdac2pMZGdrdUFLRHBiQUtpaVVodE9aMGdiRkROLVJJd2Y0aEVWeTRiNllYYU90VDRBZ3NnZURDXzJHd3pzTEFMb1M1QnJxbV94eW9sYXM3ckw2V3liYlktQWYxSWtTVVBIYWFnWnBSbGUxTzJVbV9MNHV2NDRKekpYcHh2TGMxZWh2eldTX1doWUF5Z2dtbzJB?oc=5",
-    "at": "2026-12-21T16:34"
-   },
-   {
-    "t": "Capri Global raises ₹3,500 crore through second QIP, draws global investors",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVFl2RTRuaVlkNjRvNlFvbHVUVHlCUEhJOV92eDhaNUJXWm1UajF4a1VjdFUwMU1mQ20wSTBEejAyWlNsOVprSU4xOFJSX1lWYzlWZjV3MVpvWWNZS0dNWFdGeXR2bDdMWXZxYUFYUVF0YWc0N1l6RWpyWkNxYWpiY2RZcXo0ZUJmVXR0eS14QmJNSVNiWWhTN3h0SDhERHp4NnB6SlFtT0ZVR29ScXRBbDBjU2xkQXJMMWhwVDAyc013c1VHTXdYLVYyQVFIWTJ3N3JoV3c5NUdZZ9IB3wFBVV95cUxOczVOMFlKZ1YwLXdlV1BkNENuaHBaNFFROURoN0FGTUM3UmFOcG1TWU5tWUlsTmZscTZRRWllUUFwOWJ1bWF2RnRwSno2bkROTFZEQzlic2pRN3I0bVpxVk9ZcXpCUFZ2S0FjbkZ5ZEFZdy1hb0FyMTRYZUIwdDYtTzIzM1VtWU1jbnI2QmJoSmxvd2lVSVFQbTB1MWo1ZlBZS2hsMjlKR1ZZLVU1VF9DZ1VaSXJRU0ZCWXJ0Zm5SQ1pDTW9JUFU1M1N6dUVqc09mUEJmUmNDYzlIOFo3V1k4?oc=5",
-    "at": "2026-12-21T11:11"
    }
   ]
  },
@@ -1300,7 +1300,7 @@
    "event": 5
   },
   "news_n": 8,
-  "news_usual": 1.0,
+  "news_usual": 0.5,
   "record": "",
   "links": [
    {
@@ -1326,6 +1326,61 @@
     "src": "MarketsMojo",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ2p3emRoOVdNZnpCTFBuYWZpZXhfT05RbHlFbUVOSVRvWXgyb2lNczQ3MTZWZlhoVm5yRWZ0UHNQVWdMdENCZGRwWVYzLTNRRUgwcjA0NkZ5MlZxRG5weVdyanZjb0VCVTZKUkEwbTdaWG5mZERScDN4TTkyS29qV2hoVFpyY3pCQzVGUlF1Q09BaHZkUFo5YnR1bkdyVWRWcTZOYlZ1N0c4TFpWX0l6NzZxVC1ieTkybUlTZmtNTTRDaFU?oc=5",
     "at": "2026-12-21T10:18"
+   }
+  ]
+ },
+ {
+  "symbol": "LUPIN",
+  "name": "Lupin Ltd.",
+  "industry": "Healthcare",
+  "date": "2026-12-21",
+  "ret": -0.0509,
+  "market": -0.0102,
+  "z": -2.8099,
+  "volx": 1.8036,
+  "close": 2168.7,
+  "state": "traded",
+  "type": "deal",
+  "score": 55,
+  "parts": {
+   "price": 18,
+   "volume": 6,
+   "buzz": 15,
+   "event": 17
+  },
+  "news_n": 23,
+  "news_usual": 5.0,
+  "record": "biggest one-day fall since 11 May 2026",
+  "links": [
+   {
+    "t": "Lupin shares fall over 2% as pharma major set to exit Brazilian subsidiary for $40 million",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOEVMRVhMWlk2QVA0TEhVU3pxSl9VMHR5Y2drbGdUbFVRTjl5ZENwUC1hYUI3S1RqbW1ES25nYWg0QTJvMnVxTDFLTFdZVG84Vl8xTVdFcmVXc0dXVDlwekxKQ1pUT0RfcUV6WldFS0hOcWN1NkM0RHVEZUtwUmdDdEd5cG4zV0dWVjBOQ2pfQkxieGlNLVhPeVhqelpMTUdtUlZsekQ4MjVIcHhqWkYzRzN5MmdGVmVKUVo2YlpJWTVma2pWZzloWk1WWXIzb3FDa2hRWlJkN1ZVMEE5dTJ0RGJLS2xPTmlxSF8w0gHwAUFVX3lxTE5mNUxmV1Rfb0g5NzYydTRJQzRtaWpKRHdIRWhPT2tIbV9NZzlONmh3c3ZTSVJSUzRrWmljWXBiQ3I4UEo3VWJsUzFnbDIzelZIVDd0eG1CR3B1aUdqZVVOWV9NUVR5Q21tQkk5UzlkcnZfRlduV0toQWdTc1RzZy16WlpsbzZvVW5BN1pEM0FMeTM1OEZleWY2a2NReC05Z2lrRTBQU2F4c2htdW1WcHQ3RS1aUVRRLU1qYXNXb2pPUXRrTkFmbXhiN1VHekpfSzY1YnpNUTZjUlNNRjE2ZEtXT2RwaG5TanZudFA0RzloQg?oc=5",
+    "at": "2026-12-21T09:27"
+   },
+   {
+    "t": "Delhi High Court Refers Himalaya–Lupin Trademark Dispute Over Similar ‘Liv’ Product Packaging to Mediation",
+    "src": "The Bar Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGNtU1kxTGo5Y1hSOVZIMHQ4RGFQdGZBOXctaEczajNaN2lqaHN0aXVkVGJCaGtPek5CV3M2eGxCamFMQ3h2U0FidDJDNnNkNmZ6aFFDdlpYdzJGbl9zZFdCb09aMGc0RW5VdEpHS2NNTTN5cTg0M21Ed0Z2UldaX3lDYkdmazFMaWZNbzhYaw?oc=5",
+    "at": "2026-12-21T11:48"
+   },
+   {
+    "t": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
+    "src": "Voice of Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5",
+    "at": "2026-12-21T19:07"
+   },
+   {
+    "t": "Lupin to divest entire stake in Brazilian arm Medquímica to Biolab & Co for $40 million",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk5ZTzVhbG05RGhCMFF1Tjh0eDNGQkJqTFZQalBmR1FIRFhHd25xTWRzTFAxNmFvSEpyRUp2ZTJ1ZjRJRWNEeFI2RHFNTWlreUJ5aHY1VHB5aXdPd3pFbTF0Qkg1emhyeC1NZlE2V1dxeUFrQVo5MU5sV1ZmZVdsanBtdWM4U1hDM3hQeWRVSExDdGxaZXo2R19ueWdSeVIzdVlPUHBmZWJnRHBkdDJwRTJWS2F1Y2tvTXZmaER2SGZGY19sUlkxeDB3dE82ZmFRSE13SjFSQjlObURzdlltMTFB0gHnAUFVX3lxTE0tVy1wNUtqbmdTeG5EamZuZ2lXck5VWW5aczJUV3Z0cGRzTFR4cWg4amxlNzJ5c3pVQXFPY3Y3dEpuWUt1Wmo2VGo5a3ROem9kQmd6XzU0YkxPaWJCVC1JUUdRRDhlSjFpRy1WcnNialhONmJGWVJva0Y3THNLSlFFdnhwcTk0akdqT2xkelQyOHF1QWlRd0pPQ0pZek00ZWJvVHdjdWVFbVRXNHFRVldaYkRDc29XWVd2V0lKZFJzYkRvQW5rT2VmcUxEbFlLX2s1Q2tWaXlaSkZvZHZzMVVVcjlROHJ5Zw?oc=5",
+    "at": "2026-12-18T16:04"
+   },
+   {
+    "t": "Sale or disposal of unit(s)/division(s)/subsidiary",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1988_WebXMLFile_20261218_154756879.xml",
+    "at": "2026-12-18T15:47"
    }
   ]
  },
@@ -1447,7 +1502,7 @@
    "event": 5
   },
   "news_n": 13,
-  "news_usual": 0.6,
+  "news_usual": 0.8,
   "record": "biggest one-day fall since 4 Jun 2024",
   "links": [
    {
@@ -1526,61 +1581,6 @@
   ]
  },
  {
-  "symbol": "LUPIN",
-  "name": "Lupin Ltd.",
-  "industry": "Healthcare",
-  "date": "2026-12-21",
-  "ret": -0.0509,
-  "market": -0.0102,
-  "z": -2.8099,
-  "volx": 1.8036,
-  "close": 2168.7,
-  "state": "traded",
-  "type": "deal",
-  "score": 50,
-  "parts": {
-   "price": 18,
-   "volume": 6,
-   "buzz": 9,
-   "event": 17
-  },
-  "news_n": 23,
-  "news_usual": 8.7,
-  "record": "biggest one-day fall since 11 May 2026",
-  "links": [
-   {
-    "t": "Lupin shares fall over 2% as pharma major set to exit Brazilian subsidiary for $40 million",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOEVMRVhMWlk2QVA0TEhVU3pxSl9VMHR5Y2drbGdUbFVRTjl5ZENwUC1hYUI3S1RqbW1ES25nYWg0QTJvMnVxTDFLTFdZVG84Vl8xTVdFcmVXc0dXVDlwekxKQ1pUT0RfcUV6WldFS0hOcWN1NkM0RHVEZUtwUmdDdEd5cG4zV0dWVjBOQ2pfQkxieGlNLVhPeVhqelpMTUdtUlZsekQ4MjVIcHhqWkYzRzN5MmdGVmVKUVo2YlpJWTVma2pWZzloWk1WWXIzb3FDa2hRWlJkN1ZVMEE5dTJ0RGJLS2xPTmlxSF8w0gHwAUFVX3lxTE5mNUxmV1Rfb0g5NzYydTRJQzRtaWpKRHdIRWhPT2tIbV9NZzlONmh3c3ZTSVJSUzRrWmljWXBiQ3I4UEo3VWJsUzFnbDIzelZIVDd0eG1CR3B1aUdqZVVOWV9NUVR5Q21tQkk5UzlkcnZfRlduV0toQWdTc1RzZy16WlpsbzZvVW5BN1pEM0FMeTM1OEZleWY2a2NReC05Z2lrRTBQU2F4c2htdW1WcHQ3RS1aUVRRLU1qYXNXb2pPUXRrTkFmbXhiN1VHekpfSzY1YnpNUTZjUlNNRjE2ZEtXT2RwaG5TanZudFA0RzloQg?oc=5",
-    "at": "2026-12-21T09:27"
-   },
-   {
-    "t": "Delhi High Court Refers Himalaya–Lupin Trademark Dispute Over Similar ‘Liv’ Product Packaging to Mediation",
-    "src": "The Bar Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGNtU1kxTGo5Y1hSOVZIMHQ4RGFQdGZBOXctaEczajNaN2lqaHN0aXVkVGJCaGtPek5CV3M2eGxCamFMQ3h2U0FidDJDNnNkNmZ6aFFDdlpYdzJGbl9zZFdCb09aMGc0RW5VdEpHS2NNTTN5cTg0M21Ed0Z2UldaX3lDYkdmazFMaWZNbzhYaw?oc=5",
-    "at": "2026-12-21T11:48"
-   },
-   {
-    "t": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
-    "src": "Voice of Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5",
-    "at": "2026-12-21T19:07"
-   },
-   {
-    "t": "Lupin to divest entire stake in Brazilian arm Medquímica to Biolab & Co for $40 million",
-    "src": "CNBC TV18",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk5ZTzVhbG05RGhCMFF1Tjh0eDNGQkJqTFZQalBmR1FIRFhHd25xTWRzTFAxNmFvSEpyRUp2ZTJ1ZjRJRWNEeFI2RHFNTWlreUJ5aHY1VHB5aXdPd3pFbTF0Qkg1emhyeC1NZlE2V1dxeUFrQVo5MU5sV1ZmZVdsanBtdWM4U1hDM3hQeWRVSExDdGxaZXo2R19ueWdSeVIzdVlPUHBmZWJnRHBkdDJwRTJWS2F1Y2tvTXZmaER2SGZGY19sUlkxeDB3dE82ZmFRSE13SjFSQjlObURzdlltMTFB0gHnAUFVX3lxTE0tVy1wNUtqbmdTeG5EamZuZ2lXck5VWW5aczJUV3Z0cGRzTFR4cWg4amxlNzJ5c3pVQXFPY3Y3dEpuWUt1Wmo2VGo5a3ROem9kQmd6XzU0YkxPaWJCVC1JUUdRRDhlSjFpRy1WcnNialhONmJGWVJva0Y3THNLSlFFdnhwcTk0akdqT2xkelQyOHF1QWlRd0pPQ0pZek00ZWJvVHdjdWVFbVRXNHFRVldaYkRDc29XWVd2V0lKZFJzYkRvQW5rT2VmcUxEbFlLX2s1Q2tWaXlaSkZvZHZzMVVVcjlROHJ5Zw?oc=5",
-    "at": "2026-12-18T16:04"
-   },
-   {
-    "t": "Sale or disposal of unit(s)/division(s)/subsidiary",
-    "src": "NSE filing",
-    "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1988_WebXMLFile_20261218_154756879.xml",
-    "at": "2026-12-18T15:47"
-   }
-  ]
- },
- {
   "symbol": "PREMIERENE",
   "name": "Premier Energies Ltd.",
   "industry": "Capital Goods",
@@ -1641,14 +1641,14 @@
   "close": 2119.0,
   "state": "traded",
   "type": "policy",
-  "score": 89,
+  "score": 82,
   "parts": {
    "price": 34,
    "volume": 20,
-   "buzz": 20,
+   "buzz": 13,
    "event": 15
   },
-  "news_n": 4,
+  "news_n": 3,
   "news_usual": 0.5,
   "record": "biggest one-day fall since 30 Apr 2026",
   "links": [
@@ -1657,55 +1657,6 @@
     "src": "Livemint",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYTM5YUFyc1NHRkEwTmIwWlNFamRMclJVdkdIV0ZiRDREVXFrR0hvNXB1RjlRcEJjSFZkWXFWcmlxR1oxZjI0U0xlNHhTR3pEeXhwOVA3MFJDTGJqTms4YmMyX0pWZ1l3UzV2bHJMcVUtYTVKMFBJUUhWZG4xY2lSVFNkVFFlM29IYUgxbTJ1ZGxVZGlWc1NXWFp3YWZlRWFVdTdld0loc1pBMERQNmlnS0tXWGZKZ3c0cUxTcWhlbGo2clFZQ3g4YkxHdlRkcjJ0TXVRT1UtVl9mVVFuUEpYQVcyb2NuQkUtWF9SS0lZTG42elVVV0U5VjhxNHZjMW5mUVRlN3pjQVlZeWxmQVdIeDBSTWNZUdIBmwJBVV95cUxNTE14eGh3NGNZRmp3cWprTlNXU1A5LTh2XzJqdjBqeXVBWlJUNzhnSGtJM1NJVkZMZEZiT3FmYWNoNjJUQlZ3OEgxQUxPOUdpZEc2aE9aTjBlWnBadk5lbDMzNk9ScXc3QWtTYjg4c01NOFpzMXN1WUg4WGx3SGxLNVpnZEctOFktUEZTekJMWXBmUzBITnV0ZFVFTjhOZWwyYjVXU0tkMmo4Ni1PTXNfNUFDMzJybDctQkQ4WGR2SWFZS3J3UWVJTUIxRkZRRHdrNDl5dEJpMV9ObC12NGtoTnNLdk5EbVlRcVpYZktXNmJGNFc3YWFzWDlSd1AwM0NndnNEN2lJTkNzZ1Q5MVdScmszUDJkQlJ6bzZr?oc=5",
     "at": "2026-12-18T17:07"
-   },
-   {
-    "t": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDJwZENEdTU3bElHczVTaVpiVktCQTN4cTk2YkdoX0hobC1HZmNsODJ0UnByNzV2dVVVczZjYjRFYmx5STBueG1PWmdoalVUcWthSVZJUlVDQ0xwOGxYMlNtWWNFSkt1NEp6TXlBLS1hdk1aVlY1T0tpekJmbmxkcGNvS0NibkRmMElvYVhDUnYwSFY4RDQyQzczVV9FUWtNZ2pyYmdoUTNpMGdybmVJVW5qUVNxc3lmWDBiamZzcFlJenlJN2pyVndJSVBtUVJP0gHWAUFVX3lxTE40dTl6UnpuejZFV09LczBvdjl1WXl3WnZkSmtGblU1emsyQl9BSm1BVDV0bF9EMWhROEk5NXdOZVg3U3o2TGR1R2ZWMVRWMGl0MWdLSkM2eUtKMnhYcmMyUnp2NG50ZjF0T01LcVVVOHp3R3VoTUlQeHIyengwM2NMNjYyNkZzVVNCNUt2WE44Nzd0eVlCSko4enM1dGpiMTVJOGpDMGQ1ejdwQ2ZzYU15Mkd5UFZaRzUtWHkxODFWak5ERS1FakU4VlktUEN5dlJlY1pFdWc?oc=5",
-    "at": "2026-12-18T15:01"
-   },
-   {
-    "t": "Premier Energies, Waaree Energies shares sink up to 12%: What has spooked investors?",
-    "src": "Dailyhunt",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOGpzWi1LRmtCR0wzQ1B0WjZkQmNrdmpvendXMk5COEQ3NU52dDRQb3drSFVaa1FNcUU2Wmo0N2diNnF5cGl0SkhPQ2pzdWd2QTRrS2JzaUhqamFiSmxkVmV6RW9XVDZKZVpDOFREelBVeGFVTHpodG9Hc3dpSXUtLXdjbGVIeC0yVGotZ0tGRnJ4LVBpenBueEJCejlOTThyclNpeldLbVZfb2kzVnB6THQtQW11SWxMM0tHRnF2aFFENUtHRGo4VzhkNllVT1pzNFhRY3RLSUc3ZG5wZ011QU54T2JsTURxOTY3TnlmdU1lVjg?oc=5",
-    "at": "2026-12-18T16:40"
-   }
-  ]
- },
- {
-  "symbol": "PREMIERENE",
-  "name": "Premier Energies Ltd.",
-  "industry": "Capital Goods",
-  "date": "2026-12-18",
-  "ret": -0.0722,
-  "market": 0.0031,
-  "z": -3.9922,
-  "volx": 23.3657,
-  "close": 730.0,
-  "state": "traded",
-  "type": "policy",
-  "score": 73,
-  "parts": {
-   "price": 30,
-   "volume": 20,
-   "buzz": 8,
-   "event": 15
-  },
-  "news_n": 8,
-  "news_usual": 3.6,
-  "record": "",
-  "links": [
-   {
-    "t": "Premier Energies Plunges 12% as Solar Scheme Hits Pause",
-    "src": "Equitypandit",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0VQZ3Fna2Jya0NkdUdxYXQzQXpMdzNPOHdFWU1TSl9mNGxLRHlJMUl6V1UyZ1hNcDQzcUZsb05NSzF6QTFWVlF1NjdNYTg2Y2RGcHFqdEVTY0ZlNUd0Z2FUYl85Qk5JZ0JUdE9kbUZiRUxjT1JabVZUU0FNMlRoYVlNR3N5dFJlNFl6Vg?oc=5",
-    "at": "2026-12-18T13:16"
-   },
-   {
-    "t": "Solar Stocks Under Pressure: Waaree, Premier Energies Shares Fall As Module Prices Sink",
-    "src": "NDTV Profit",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWZURElnbGlIOTNUNGN6UDFNRDRiUTRaMk9nYTIxY3hpc3FNaEt0Vk11Z05FcmZzVnhpQjhsTk44RFFsVTUxMVZsOXBDX19TTWVCVFR5MHBLRE9ySW13ejZVald5XzM0MmRUcm85cC15SGFXRmdZTzNHS1VITVdDOUpnNjkwSThsOXFUOUxwYnNfaFp3ZldGRHlBY2loT3hoTFJzRF8wSmE2NFHSAbMBQVVfeXFMTzFJcmt0bTNQa1ZVc2ZVeThtLXBBV2o0WEZIaTdlcUxJTmVqVEthYkhwM0djOXVUbVQ0Qy1LSHlham5aNThDRU40MHh0REdFQjdqZWRrcFZuRTVLcHI0bmVZRUNValBqWmVaTVpDLTNOY1dJLWM5M19LNE1Xbl9RSlNCX05CT2FmUHZBSGU4REtHd01nZi1qVzVQbEpXdDZ6Q3FaMloxS0pMWE5EeHJycGo1TzA?oc=5",
-    "at": "2026-12-18T10:22"
    },
    {
     "t": "Selloff alert! Waaree Energies, Premier Energies, other solar stocks tank up to 12%. What’s behind the slide?",
@@ -1740,20 +1691,26 @@
    "buzz": 20,
    "event": 10
   },
-  "news_n": 4,
+  "news_n": 5,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 9 Sep 2026",
   "links": [
    {
     "t": "Graphite India shares rise up to 9% as Emkay sees 43% upside",
     "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjB3ZWpGa2l5eE5wRlAxZ29uS3lFM0p5X0dUQUtpbkd5M2tabURpbFBkS2FiQ2QzUG1DTVBNRUFMcTZlc1ZucHd4a29XQU9hVFA5MEVUWGNyZTlhSFFPT1RwRjB5T2Ytckh4NktDemdoQU1MSWcwemtCTEgzMm1rQVA4T0puMFE2ejc0RXlOdUpsVkNjUHM0VWVub2VQUDhDaExmSlJYYVd5TGx4OVFlX3VKX3g3SFNJZG9PM0dVaGXSAcYBQVVfeXFMUFp3TDN0ZkFoNG9kcXB5NTRGZUVXWFJZYUFrTWNpcnBhNUdYNjZEb1B3akoyTnhZSDFUVnptUE1MUUxBcTFSQ1V5SVQyRmtEWG45Z2ZTb0VmNUNHalNHRTduem9BSXBweGFoVXFRdWI0ZEZ1YURMd0pWMUR0QVIyc2lod28xemkwWVFfN01fZTg1YlowUXkwOTd4R0Y2clhzNUt5VE43Y2NubEhlbjhoUXl2WVp0NThPdUVTcm42b0h6ZE15ZE93?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjB3ZWpGa2l5eE5wRlAxZ29uS3lFM0p5X0dUQUtpbkd5M2tabURpbFBkS2FiQ2QzUG1DTVBNRUFMcTZlc1ZucHd4a29XQU9hVFA5MEVUWGNyZTlhSFFPT1RwRjB5T2Ytckh4NktDemdoQU1MSWcwemtCTEgzMm1rQVA4T0puMFE2ejc0RXlOdUpsVkNjUHM0VWVub2VQUDhDaExmSlJYYVd5TGx4OVFlX3VKX3g3SFNJZG9PM0dVaGU?oc=5",
     "at": "2026-12-18T13:03"
    },
    {
     "t": "Graphite India jumps 9% after Emkay projects 43% potential upside",
     "src": "FlipItMoney",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVGotZ25FMnVNT2RrZjcxR204eU0yM1psTFU3blc5b1M2aTVMbVEyWjA0alFhZXgtcU1PemVsZkJNYWdlR3JhN0wtZ0ZBdm1vNDdMUzVhSkM3eUVXOTVtR3dEUUVEZ0hYb0c4X2VLNXFiTmktU2NsTTJXNzlnenpCdzFaMHZiek83cEUxNXlqRlo3UXBq?oc=5",
+    "at": "2026-12-18T13:30"
+   },
+   {
+    "t": "Graphite India Share Price Higher as Capital Goods Lead",
+    "src": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcnkyaDVSUWlsVVA0aTgzbWVWbV9lVTRYU0ZIMHdKaGx4Q1NjQ3hNMURYYjRqY3FBTGZaMXBfSEw2ZU9SS2NmelVyQlVNRUIxS2ktZElWRHFfTzI4aG5xVGIxMXh5NXZ3SUY1VTlzeGRaUVNwcV92OVRaLWt5MU1tWg?oc=5",
     "at": "2026-12-18T13:30"
    }
   ]
@@ -1777,8 +1734,8 @@
    "buzz": 14,
    "event": 15
   },
-  "news_n": 6,
-  "news_usual": 1.4,
+  "news_n": 7,
+  "news_usual": 1.6,
   "record": "biggest one-day gain since 22 Jun 2026",
   "links": [
    {
@@ -1792,6 +1749,61 @@
     "src": "MarketsMojo",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeXh4MWFvX2hXbXVUZVh6ZWpyTU16ZHVmSTVfZjBWSjN5dTdXQ200OFB4QzFGMUs4VW1sbFc4Q2drRXF1bTZFR3pmTjVaWko2MlQ2OTJLSU4tWFNwNmVIYlFWc01URi16ZWMxMmR2cFJLRkZzWWlHcWY3Z0Nod3JPMVg2SWpVUkVHMlp4ZnEzMk9WQVBUQVpJVTcyZU5mTEZuWnV2UF9uRlNMLXJqUWhMWkRjSkp5NW8?oc=5",
     "at": "2026-12-18T12:48"
+   },
+   {
+    "t": "CIPLA Outlook for the Week (December 28, 2026 – January 01, 2027)",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ja2w3TE9OWlJWOWM4Ynl0dkVYVURlM19CMXFncFZaQ0d5MkFvTWNmSjlpZkswV1JLcXgtQ0VtSEJQb2M1UkRnNVJCWk1TcEdrNHRhMTVQV2Exdkg3dXlVa3RxcnI4ZlE?oc=5",
+    "at": "2026-12-18T13:30"
+   }
+  ]
+ },
+ {
+  "symbol": "PREMIERENE",
+  "name": "Premier Energies Ltd.",
+  "industry": "Capital Goods",
+  "date": "2026-12-18",
+  "ret": -0.0722,
+  "market": 0.0031,
+  "z": -3.9922,
+  "volx": 23.3657,
+  "close": 730.0,
+  "state": "traded",
+  "type": "policy",
+  "score": 65,
+  "parts": {
+   "price": 30,
+   "volume": 20,
+   "buzz": 0,
+   "event": 15
+  },
+  "news_n": 8,
+  "news_usual": 8.1,
+  "record": "",
+  "links": [
+   {
+    "t": "Premier Energies Plunges 12% as Solar Scheme Hits Pause",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0VQZ3Fna2Jya0NkdUdxYXQzQXpMdzNPOHdFWU1TSl9mNGxLRHlJMUl6V1UyZ1hNcDQzcUZsb05NSzF6QTFWVlF1NjdNYTg2Y2RGcHFqdEVTY0ZlNUd0Z2FUYl85Qk5JZ0JUdE9kbUZiRUxjT1JabVZUU0FNMlRoYVlNR3N5dFJlNFl6Vg?oc=5",
+    "at": "2026-12-18T13:16"
+   },
+   {
+    "t": "Solar Stocks Under Pressure: Waaree, Premier Energies Shares Fall As Module Prices Sink",
+    "src": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWZURElnbGlIOTNUNGN6UDFNRDRiUTRaMk9nYTIxY3hpc3FNaEt0Vk11Z05FcmZzVnhpQjhsTk44RFFsVTUxMVZsOXBDX19TTWVCVFR5MHBLRE9ySW13ejZVald5XzM0MmRUcm85cC15SGFXRmdZTzNHS1VITVdDOUpnNjkwSThsOXFUOUxwYnNfaFp3ZldGRHlBY2loT3hoTFJzRF8wSmE2NFHSAbMBQVVfeXFMTzFJcmt0bTNQa1ZVc2ZVeThtLXBBV2o0WEZIaTdlcUxJTmVqVEthYkhwM0djOXVUbVQ0Qy1LSHlham5aNThDRU40MHh0REdFQjdqZWRrcFZuRTVLcHI0bmVZRUNValBqWmVaTVpDLTNOY1dJLWM5M19LNE1Xbl9RSlNCX05CT2FmUHZBSGU4REtHd01nZi1qVzVQbEpXdDZ6Q3FaMloxS0pMWE5EeHJycGo1TzA?oc=5",
+    "at": "2026-12-18T10:22"
+   },
+   {
+    "t": "Selloff alert! Waaree Energies, Premier Energies, other solar stocks tank up to 12%. What’s behind the slide?",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HWWlXdXlMS3hlRWZjcGxCRzBDRDA5dmlNV0N2VzNuQnh0QnkySVB3UTJYUF94X192VzNpTVBiN1F6X1RZdFNZS0xnRjloUkF3RS0yanhCUHpIM2U1aG90elpn?oc=5",
+    "at": "2026-12-18T19:38"
+   },
+   {
+    "t": "Premier Energies, Waaree Energies shares sink up to 12%: What has spooked investors?",
+    "src": "Dailyhunt",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOGpzWi1LRmtCR0wzQ1B0WjZkQmNrdmpvendXMk5COEQ3NU52dDRQb3drSFVaa1FNcUU2Wmo0N2diNnF5cGl0SkhPQ2pzdWd2QTRrS2JzaUhqamFiSmxkVmV6RW9XVDZKZVpDOFREelBVeGFVTHpodG9Hc3dpSXUtLXdjbGVIeC0yVGotZ0tGRnJ4LVBpenBueEJCejlOTThyclNpeldLbVZfb2kzVnB6THQtQW11SWxMM0tHRnF2aFFENUtHRGo4VzhkNllVT1pzNFhRY3RLSUc3ZG5wZ011QU54T2JsTURxOTY3TnlmdU1lVjg?oc=5",
+    "at": "2026-12-18T16:40"
    }
   ]
  },
@@ -1838,15 +1850,15 @@
   "close": 2285.0,
   "state": "traded",
   "type": "deal",
-  "score": 55,
+  "score": 62,
   "parts": {
    "price": 15,
    "volume": 10,
-   "buzz": 13,
+   "buzz": 20,
    "event": 17
   },
-  "news_n": 12,
-  "news_usual": 3.0,
+  "news_n": 11,
+  "news_usual": 0.5,
   "record": "",
   "links": [
    {
@@ -1938,7 +1950,7 @@
    "event": 15
   },
   "news_n": 5,
-  "news_usual": 3.5,
+  "news_usual": 3.7,
   "record": "",
   "links": [
    {
