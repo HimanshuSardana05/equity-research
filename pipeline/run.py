@@ -131,6 +131,12 @@ def main():
         print("movers:", build_movers(uni), flush=True)
     except Exception as e:
         print("movers failed:", repr(e), flush=True)
+    try:  # what unusual candles did at a level, and the possible reasons (needs the company files from build_all)
+        from reasons import build as build_reasons
+        minutes = {"daily": 8, "full": 10, "weekly": 5}.get(a.mode, 0)  # for searching headlines of older candles
+        print("reasons:", build_reasons(uni, look_back_s=minutes * 60), flush=True)
+    except Exception as e:
+        print("reasons failed:", repr(e), flush=True)
     if a.mode in ("daily", "weekly"):
         from verdict_log import record
         print("verdicts saved:", record(), flush=True)

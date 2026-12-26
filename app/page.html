@@ -198,6 +198,22 @@ nav.tabs{order:3;flex:1 1 100%}
 .scb i{position:absolute;top:0;bottom:0;border-radius:2px;background:var(--good)}.scb i.dn{background:var(--bad)}
 .rs{list-style:none;margin:0;padding:0}.rs li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}.rs a{color:var(--ink);text-decoration:none}.rs a:hover{color:var(--accent)}.rs .note{white-space:nowrap}
 @media (max-width:900px){.td-g{grid-template-columns:minmax(0,1fr)}}
+/* ---- charts and possible reasons ---- */
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:var(--s4);align-items:start}
+.cc-h{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 8px;align-items:center}.cc-h .sp-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cc-h small{display:block;color:var(--muted);font-size:12px;font-weight:400}
+.cc-e{margin:6px 0 10px;font-size:15px;line-height:1.4}.cc-e i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;background:var(--muted)}.cc-e i.up{background:var(--good)}.cc-e i.dn{background:var(--bad)}
+.cg .chart{height:270px;cursor:pointer}.cg .legend{margin-top:8px}.cg .legend i{height:8px}
+.ry{list-style:none;margin:0;padding:0}.ry li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;padding:6px 0;line-height:1.4}.ry li+li{border-top:1px solid var(--line)}
+.ry .k{color:var(--muted);font-size:12px;line-height:20px}.ry a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.ry a:hover{color:var(--accent)}.ry small{color:var(--muted);font-size:12px}
+.cg h4,.why h4{margin:12px 0 2px;font:600 13px/1.4 var(--f-body);color:var(--muted)}
+.g-chart{grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);align-items:start}@media (max-width:1000px){.g-chart{grid-template-columns:minmax(0,1fr)}}
+.mk{list-style:none;margin:0;padding:0}.mk>li{border-top:1px solid var(--line);padding:10px 0}.mk>li:first-child{border-top:0;padding-top:0}.mk>li.on{background:var(--soft);margin-inline:-8px;padding-inline:8px;border-radius:8px}
+.mk-b{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;border:0;background:none;padding:0;text-align:left;min-height:32px}.mk-b:hover{background:none}
+.mk-n{width:22px;height:22px;border-radius:50%;background:var(--mark);color:#fff;font:600 12px/22px var(--f-mono);text-align:center}.mk .cc-e{margin:2px 0 4px 32px;font-size:14px}.mk .ry,.mk li>p.muted{margin-left:32px!important}
+:root{--mark:#7a4b00}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--mark:#b98a2e}}:root[data-theme="dark"]{--mark:#b98a2e}
+.mk-cap{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--soft);font-size:13px;line-height:1.45}.mk-cap b{font-weight:600}.mk-cap a{color:var(--ink)}
+@media (max-width:760px) and (orientation:portrait){body.fs-on .hn-fab{bottom:calc(210px + env(safe-area-inset-bottom,0px))!important}}
+.card.fs .mk-cap{margin-top:0;padding:0 10px;border-block:5px solid var(--soft);flex:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 
 /* ---- phones ---- */
 @media (max-width:640px){
@@ -211,6 +227,7 @@ nav.tabs{order:3;flex:1 1 100%}
   main{padding-block:16px}
   h1{font-size:21px}
   .card{padding:12px}
+  #rng{gap:3px}#rng button{padding:5px 6px}
   .chart{height:260px}.chart.sm{height:210px}#ch-price{height:380px}
   .scatter{height:min(70vh,420px)}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -237,7 +254,7 @@ nav.tabs{order:3;flex:1 1 100%}
 </style>
 
 <header class="mast"><div class="wrap">
-  <a class="brand" href="#today"><img src="assets/logo-64.png" alt="" width="30" height="30"><span class="bn">Nifty 500 Research Desk<small id="asof">loading…</small></span></a>
+  <a class="brand" href="#charts"><img src="assets/logo-64.png" alt="" width="30" height="30"><span class="bn">Nifty 500 Research Desk<small id="asof">loading…</small></span></a>
   <nav class="tabs" id="tabs" aria-label="Main"></nav>
   <a id="selco" class="pill p-neutral" href="#company" hidden title="Selected company (kept across tabs)" style="text-decoration:none">Selected <b class="mono"></b></a>
   <div class="search"><input id="q" placeholder="Search company or symbol" autocomplete="off" aria-label="Search company"><div class="sugg" id="sugg" hidden></div></div>
@@ -247,7 +264,7 @@ nav.tabs{order:3;flex:1 1 100%}
 <main class="wrap" id="view"><div class="empty">Loading Nifty 500 data…</div></main>
 <footer class="wrap">Research tool for personal use. It is not investment advice. Data: NSE public archives and RSS feeds, Yahoo Finance, and your own Screener.in exports. Figures can be wrong or late; check filings before acting.</footer>
 
-<script src="assets/nav.js?v=1"></script>
+<script src="assets/nav.js?v=2"></script>
 <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
 "use strict";
@@ -354,7 +371,7 @@ function paintRanges({pc,pl,zl,W,list,IDX,at}){
 const WATCH_KEY="his.watch";
 const watchList=()=>{try{const x=JSON.parse(localStorage.getItem(WATCH_KEY)||"[]");return Array.isArray(x)?x:[]}catch(e){return[]}};
 const watchToggle=s=>{const w=watchList(),i=w.indexOf(s);if(i<0)w.push(s);else w.splice(i,1);try{localStorage.setItem(WATCH_KEY,JSON.stringify(w))}catch(e){}return i<0};
-const starBtn=(s,on)=>`<button class="star${on?" on":""}" data-star="${esc(s)}" aria-pressed="${on}" aria-label="${on?"Remove":"Save"} ${esc(s)}" title="${on?"Saved. Tap to remove":"Save to Today"}">${on?"★":"☆"}</button>`;
+const starBtn=(s,on)=>`<button class="star${on?" on":""}" data-star="${esc(s)}" aria-pressed="${on}" aria-label="${on?"Remove":"Save"} ${esc(s)}" title="${on?"Saved. Tap to remove":"Save this stock"}">${on?"★":"☆"}</button>`;
 const starSet=(b,on)=>{b.outerHTML=starBtn(b.dataset.star,on)};
 
 /* ---------- routing ---------- */
@@ -363,7 +380,7 @@ S.vs={};S.backTo=null;S.backDepth=0;S.cur=null;
 function viewSave(h){if(!h||h.startsWith("company"))return;const vals={};
   $("#view").querySelectorAll("input[id],select[id]").forEach(e=>{if(e.closest(".card.fs"))return;vals[e.id]=e.type==="checkbox"?e.checked:e.value});
   S.vs[h]={y:window.scrollY,vals}}
-function viewRestore(h){const st=S.vs[h];if(!st||decodeURIComponent(location.hash.slice(1)||"today")!==h)return;
+function viewRestore(h){const st=S.vs[h];if(!st||decodeURIComponent(location.hash.slice(1)||"charts")!==h)return;
   Object.entries(st.vals).forEach(([id,v])=>{const e=document.getElementById(id);if(!e)return;
     if(e.type==="checkbox"){if(e.checked!==v){e.checked=v;e.dispatchEvent(new Event("change",{bubbles:true}))}}
     else if(e.value!==v){e.value=v;e.dispatchEvent(new Event("input",{bubbles:true}));e.dispatchEvent(new Event("change",{bubbles:true}))}});
@@ -372,7 +389,7 @@ function backBtn(){if(!S.backTo||$("#backbtn"))return;const t=S.backTo,a=HisNav.
   const b=document.createElement("button");b.id="backbtn";b.className="backbtn";b.innerHTML="‹ Back to "+esc(a||"list");
   b.onclick=()=>{if(S.backDepth===1&&history.length>1)history.back();else location.hash=t};$("#view").prepend(b)}
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1))||"today";
+  const h=decodeURIComponent(location.hash.slice(1))||"charts";
   const prev=S.cur;if(prev&&prev!==h)viewSave(prev);S.cur=h;
   if(h.startsWith("company")){if(prev&&!prev.startsWith("company")){S.backTo=prev;S.backDepth=1}else if(prev!==h&&!S.navReplace)S.backDepth++}
   else{S.backTo=null;S.fsBack=S.keepFs=false;S.focusRange=null}
@@ -380,13 +397,14 @@ function route(){
   const done=routeView(h);Promise.resolve(done).then(()=>{if(h.startsWith("company"))backBtn();else viewRestore(h)});
 }
 function routeView(h){
-  HisNav.draw((h.match(/^[a-z]+/)||["today"])[0]);
+  HisNav.draw((h.match(/^[a-z]+/)||["charts"])[0]);
   clearCharts();
   if(h.startsWith("company-"))return viewCompany(dec(h.slice(8)));
   if(h==="company")return viewCompany(S.lastCompany||(S.summary.slice().sort((a,b)=>(b.mcap||0)-(a.mcap||0))[0]||{}).symbol);
   if(h.startsWith("sector-"))return viewSector(S.sectorKeys[+h.slice(7)]);
   if(h==="sector"){if(!S.lastSector&&S.lastCompany){const r=S.summary.find(x=>x.symbol===S.lastCompany);if(r)S.lastSector=r.industry}return viewSector(S.lastSector)}
   if(h==="factors")return viewFactors();
+  if(h==="charts")return viewCharts();
   if(h==="today")return viewToday();
   if(h==="setups")return viewSetups();
   if(h==="surprises")return viewSurprises();
@@ -400,7 +418,7 @@ function routeView(h){
   if(h==="method")return viewMethod();
   if(h==="notes")return window.HisNotes?HisNotes.renderList($("#view")):($("#view").innerHTML='<div class="empty">Notes did not load.</div>');
   if(h==="screen")return viewScreen();
-  return viewToday();
+  return viewCharts();
 }
 window.addEventListener("hashchange",route);
 document.addEventListener("click",e=>{const b=e.target.closest("[data-star]");if(b){e.preventDefault();e.stopPropagation();const s=b.dataset.star,on=watchToggle(s);
@@ -556,24 +574,26 @@ async function viewCompany(sym){
    <div class="row between" style="align-items:flex-end">
     <div><div class="row" style="gap:10px"><h1>${esc(c.name)}</h1><span class="mono muted">${esc(c.symbol)}</span>${starBtn(sym,watchList().includes(sym))}</div>
      <div class="row" style="margin-top:6px"><a href="#sector-${S.sectorKeys.indexOf(c.industry)}" class="pill p-neutral" style="text-decoration:none">${esc(c.industry)}</a>${verdictPill(vd.label)}${ccPill(cc.status,cc.years_checked)}<span class="pill p-neutral">Buffett ${c.buffett.filter(b=>b.pass).length}/${c.buffett.length}</span></div></div>
-    <div class="kpis" style="flex:1;max-width:760px">
+   </div>
+   ${c.split_pending?`<div class="note-warn">The price moved like a share split or bonus in the last 10 sessions and the history is not adjusted yet. PE, value and levels are not reliable until it is.</div>`:""}
+   <div class="grid g-chart">
+    <div class="card" id="j-chart"><div class="row between pc-head"><button class="fsx" id="fsx" aria-label="Exit full screen">✕ Exit</button><h3 class="pc-title">Price · support &amp; resistance</h3><select id="tf" aria-label="Time frame of each candle"${c.price.o&&c.price.o.some(x=>x!=null)?"":" hidden"}>${TFS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select><div class="row" id="rng">${["Auto","6M","1Y","3Y","5Y","10Y"].map(r=>`<button data-r="${r}" class="${r==="5Y"?"on":""}" title="${r==="Auto"?"The candles that matter: the levels in play and the recent move":r}">${r}</button>`).join("")}${["1D","5D","1M"].map(r=>`<button data-r="${r}" data-short hidden title="${{"1D":"Last session","5D":"Last 5 sessions","1M":"Last 21 sessions"}[r]}">${r}</button>`).join("")}<button data-r="Max" title="Everything stored">Max</button><button id="rpbtn" title="Bar replay" aria-label="Bar replay">⏯</button><button id="fsbtn" title="Full screen" aria-label="Full screen chart">⤢</button></div></div><div class="chart" id="ch-price"><div class="zlayer" id="zlayer"></div><div class="ztags" id="ztags"></div></div>
+     <div class="rp" id="rp" hidden><button id="rp-back" title="Back one bar" aria-label="Back one bar">◀︎</button><button id="rp-play" title="Play" aria-label="Play">▶︎</button><button id="rp-fwd" title="Forward one bar" aria-label="Forward one bar">▶︎|</button>
+      <select id="rp-speed" aria-label="Replay speed"><option value="1000">1 bar/s</option><option value="500" selected>2 bars/s</option><option value="200">5 bars/s</option><option value="100">10 bars/s</option></select>
+      <button id="rp-pick" title="Choose a new start">Start…</button><button id="rp-exit">Exit</button><span class="dt" id="rp-dt"></span><span class="hint" id="rp-hint"></span></div>
+     <div class="mk-cap" id="mk-cap" hidden></div><div class="row between pc-foot" style="margin-top:8px"><div class="legend" id="lg-lv"></div>
+      <select id="lvset" aria-label="Support and resistance settings"><option value="both">Zones: daily + 5-min</option><option value="daily">Zones: daily</option><option value="given">Zones: 5-minute</option><option value="off">Zones: off</option></select><label class="row" style="gap:4px"><input type="checkbox" id="lvrange"> ranges</label><label class="row" style="gap:4px"><input type="checkbox" id="lvpivot"> pivot lines</label><label class="row" style="gap:4px"><input type="checkbox" id="lvhist"> history</label><label class="row" style="gap:4px"><input type="checkbox" id="lvwhy"> reasons</label></div><div class="note" id="tf-note"></div><div class="note" id="rg-note" style="margin-top:6px"></div><div id="lv-list"></div></div>
+    <div class="card why" id="j-why"><h3>Possible reasons</h3><div id="mk-l"><p class="muted" style="margin:0">Loading…</p></div><h4>The business behind it</h4><ul class="ry">${bizFacts(c,sec).map(([k,t])=>`<li><span class="k">${k}</span><span>${t}</span></li>`).join("")}</ul></div>
+   </div>
+   <div class="card"><div class="kpis">
      <div class="kpi"><b>${rs(m.price)}</b><span>close ${esc(m.price_date||"")}</span></div>
      <div class="kpi"><b>${cr(m.mcap)}</b><span>market cap</span></div>
      <div class="kpi"><b>${sx(m.pe)}</b><span>PE · sector ${sx(sec.median_pe)}</span></div>
      <div class="kpi"><b>${pct(c.financial?m.roe:m.roce)}</b><span>${q} · sector ${pct(c.financial?sec.median_roe:sec.median_roce)}</span></div>
      <div class="kpi"><b style="color:${(m.ret_1y||0)>=0?"var(--good)":"var(--bad)"}">${pct(m.ret_1y)}</b><span>1y return</span></div>
-    </div>
-   </div>
-   ${c.split_pending?`<div class="note-warn">The price moved like a share split or bonus in the last 10 sessions and the history is not adjusted yet. PE, value and levels are not reliable until it is.</div>`:""}
-   <div class="jump" id="jump">${[["j-chart","Chart"],["j-value","Value"],["j-hist","Trends"],["j-quality","Quality"],["j-next","Results"],["j-years","Figures"]].map(([k,l])=>`<button data-j="${k}">${l}</button>`).join("")}</div>
-   ${yrs<10?`<div class="banner">${yrs} years of fundamentals available${scr?` (${scr} from your Screener export)`:""}. The 10-year Coffee Can test and long valuation history need more years: export this company from Screener.in and drop the file in <span class="mono">data/screener_exports/</span>.</div>`:""}
-   <div class="grid g2">
-    <div class="card" id="j-chart"><div class="row between pc-head"><button class="fsx" id="fsx" aria-label="Exit full screen">✕ Exit</button><h3 class="pc-title">Price · support &amp; resistance</h3><select id="tf" aria-label="Time frame of each candle"${c.price.o&&c.price.o.some(x=>x!=null)?"":" hidden"}>${TFS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select><div class="row" id="rng">${["Auto","6M","1Y","3Y","5Y","10Y"].map(r=>`<button data-r="${r}" class="${r==="5Y"?"on":""}" title="${r==="Auto"?"The candles that matter: the levels in play and the recent move":r}">${r}</button>`).join("")}${["1D","5D","1M"].map(r=>`<button data-r="${r}" data-short hidden title="${{"1D":"Last session","5D":"Last 5 sessions","1M":"Last 21 sessions"}[r]}">${r}</button>`).join("")}<button data-r="Max" title="Everything stored">Max</button><button id="rpbtn" title="Bar replay" aria-label="Bar replay">⏯</button><button id="fsbtn" title="Full screen" aria-label="Full screen chart">⤢</button></div></div><div class="chart" id="ch-price"><div class="zlayer" id="zlayer"></div><div class="ztags" id="ztags"></div></div>
-     <div class="rp" id="rp" hidden><button id="rp-back" title="Back one bar" aria-label="Back one bar">◀︎</button><button id="rp-play" title="Play" aria-label="Play">▶︎</button><button id="rp-fwd" title="Forward one bar" aria-label="Forward one bar">▶︎|</button>
-      <select id="rp-speed" aria-label="Replay speed"><option value="1000">1 bar/s</option><option value="500" selected>2 bars/s</option><option value="200">5 bars/s</option><option value="100">10 bars/s</option></select>
-      <button id="rp-pick" title="Choose a new start">Start…</button><button id="rp-exit">Exit</button><span class="dt" id="rp-dt"></span><span class="hint" id="rp-hint"></span></div>
-     <div class="row between pc-foot" style="margin-top:8px"><div class="legend" id="lg-lv"></div>
-      <select id="lvset" aria-label="Support and resistance settings"><option value="both">Zones: daily + 5-min</option><option value="daily">Zones: daily</option><option value="given">Zones: 5-minute</option><option value="off">Zones: off</option></select><label class="row" style="gap:4px"><input type="checkbox" id="lvrange"> ranges</label><label class="row" style="gap:4px"><input type="checkbox" id="lvpivot"> pivot lines</label><label class="row" style="gap:4px"><input type="checkbox" id="lvhist"> history</label></div><div class="note" id="tf-note"></div><div class="note" id="rg-note" style="margin-top:6px"></div><div id="lv-list"></div></div>
+   </div></div>
+   <div class="jump" id="jump">${[["j-chart","Chart"],["j-why","Reasons"],["j-value","Value"],["j-hist","Trends"],["j-quality","Quality"],["j-next","Results"],["j-years","Figures"]].map(([k,l])=>`<button data-j="${k}">${l}</button>`).join("")}</div>
+   ${yrs<10?`<p class="note" style="margin:0">${yrs} years of company figures${scr?` (${scr} from your Screener export)`:""}. The full 10-year Coffee Can test needs an export from Screener.in.</p>`:""}
     <div class="card" id="j-value"><h3>Why it looks ${esc((vd.label||"").replace("Looks ","").toLowerCase()||"this way")}</h3>
      ${vd.signals?`<p class="note" style="margin-top:0">Based on ${vd.signals} of 3 signals (reverse DCF, own history, peer-justified PE)${vd.signals<3?". Fewer signals means lower confidence":""}.</p>`:""}${(vd.parts||[]).length?`<div style="margin:0 0 12px">${vd.parts.map(p=>{const v=Math.max(-1,Math.min(1,p.s/2));return`<div style="margin:6px 0"><div class="row between"><span>${esc(p.name)} <span class="note">· ${(p.share*100).toFixed(0)}% weight</span></span><span class="note">${esc(p.detail)}</span></div><div class="bar" title="left = cheap, right = expensive"><i class="${v<0?"":"neg"}" style="left:${v<0?50+v*50:50}%;width:${Math.abs(v)*50}%"></i><i style="left:50%;width:1px;background:var(--muted)"></i></div></div>`}).join("")}<div class="row between note"><span>← cheap</span><span>expensive →</span></div></div>`:""}<ul class="reasons">${(vd.reasons||[]).map(r=>`<li>${esc(r)}</li>`).join("")||"<li class='muted'>No strong signal either way.</li>"}</ul>
      ${d.fair_value?`<div style="margin-top:var(--s4)"><h3 style="margin-bottom:8px">DCF value per share (FCFE, Damodaran-style)</h3>
@@ -581,7 +601,6 @@ async function viewCompany(sym){
       <p class="note" style="margin:8px 0 0">Price ${rs(m.price)} implies ${pct(d.implied_growth,1)} a year profit growth for ${d.years} years at ${pct(d.cost_of_equity,1)} cost of equity and ${pct(d.roe_used,0)} ROE. Expected growth is the median of: ${(d.growth_inputs||[]).map(g=>esc(g[0])+" "+pct(g[1],0)).join(", ")}.</p></div>`:""}
      ${c.peer&&c.peer.justified_pe?`<p class="note" style="margin-top:8px">Peer-justified PE given its ${q} and growth: <b class="mono">${sx(c.peer.justified_pe)}</b> vs actual ${sx(m.pe)}.</p>`:""}
     </div>
-   </div>
    <div class="grid g2e">
     <div class="card" id="j-hist"><div class="row between"><h3>Valuation history</h3><div class="row" id="vm">${[["pe","PE"],["pb","P/B"],["ev_ebitda","EV/EBITDA"],["ps","P/S"]].map(([k,l],i)=>`<button data-k="${k}" class="${i===(c.financial?1:0)?"on":""}">${l}</button>`).join("")}</div></div>
      <div class="chart sm" id="ch-val"></div><div class="legend" id="lg-val"></div></div>
@@ -676,9 +695,10 @@ async function viewCompany(sym){
     if(k!==key){const first=!key;key=k;if(!first)drawLevels()}requestAnimationFrame(watch)};requestAnimationFrame(watch)}
   pc.timeScale().subscribeVisibleLogicalRangeChange(redraw);
   try{new ResizeObserver(redraw).observe($("#ch-price"))}catch(e){}
-  {const K="his.levels",el={set:$("#lvset"),ranges:$("#lvrange"),pivots:$("#lvpivot")};const v=levelSettings();
+  {const K="his.levels",el={set:$("#lvset"),ranges:$("#lvrange"),pivots:$("#lvpivot"),why:$("#lvwhy")};const v=levelSettings();
+    el.why.checked=v.why!==false;
     el.set.value=v.set;el.ranges.checked=v.ranges;el.pivots.checked=v.pivots;$("#lvhist").onchange=redraw;
-    Object.values(el).forEach(x=>x.onchange=()=>{try{localStorage.setItem(K,JSON.stringify({set:el.set.value,ranges:el.ranges.checked,pivots:el.pivots.checked}))}catch(e){}redraw()})}
+    Object.values(el).forEach(x=>x.onchange=()=>{try{localStorage.setItem(K,JSON.stringify({set:el.set.value,ranges:el.ranges.checked,pivots:el.pivots.checked,why:el.why.checked}))}catch(e){}if(x===el.why)setMk(mkUpto);redraw()})}
   const ts=pc.timeScale(),rpEl=$("#rp");
   const rpLabel=()=>{const b=DATA[RP.idx];$("#rp-dt").textContent=b?`${KEY[RP.idx]} · ₹${nf(b.close,b.close<100?2:0)}`:"";};
   const rpStop=()=>{clearInterval(RP.timer);RP.timer=null;$("#rp-play").textContent="▶︎";$("#rp-play").title="Play"};
@@ -695,7 +715,22 @@ async function viewCompany(sym){
   $("#rp-play").onclick=()=>{if(RP.timer){rpStop();return}rpStart();if(RP.idx>=DATA.length-1)return;$("#rp-play").textContent="⏸";$("#rp-play").title="Pause";rpRun()};
   $("#rp-speed").onchange=()=>{if(RP.timer)rpRun()};
   const SU0=(c.setups||[]).slice().sort((a,b)=>a.date<b.date?-1:1);let SU=SU0;
-  const setMk=upto=>{try{pl.setMarkers((TF==="D"?SU:[]).filter(x=>!upto||x.date<=upto).map(x=>({time:x.date,position:x.dir>0?"belowBar":"aboveBar",color:x.dir>0?css("--good"):css("--bad"),shape:x.dir>0?"arrowUp":"arrowDown",text:innerWidth<700?"":PATSHORT[x.pattern]+(x.kind==="break"?" ↗":"")})))}catch(e){}};
+  let MK=[],mkUpto=null;  // unusual candles, newest first, numbered on the chart as in the list
+  const setMk=upto=>{mkUpto=upto;try{pl.setMarkers([...(TF==="D"?SU:[]).filter(x=>!upto||x.date<=upto).map(x=>({time:x.date,position:x.dir>0?"belowBar":"aboveBar",color:x.dir>0?css("--good"):css("--bad"),shape:x.dir>0?"arrowUp":"arrowDown",text:innerWidth<700?"":PATSHORT[x.pattern]+(x.kind==="break"?" ↗":"")})),
+    ...(TF==="D"&&$("#lvwhy").checked?MK:[]).filter(x=>x.no&&IDX[x.d]!=null&&(!upto||x.d<=upto)).map(x=>({time:x.d,position:x.r>0?"aboveBar":"belowBar",color:css("--mark"),shape:"circle",text:String(x.no)}))].sort((a,b)=>a.time<b.time?-1:a.time>b.time?1:0))}catch(e){}};
+  const mkPick=(m,move)=>{const cap=$("#mk-cap");if(!m||!cap)return;cap.hidden=false;cap.innerHTML=`<b>${m.no?m.no+". ":""}${esc(dayName(m.d))} <span class="${tone(m.r)}">${signed(m.r)}</span></b> ${m.ev?evText(m.ev)+". ":""}${whyLine(m)}`;
+    document.querySelectorAll("#mk-l li[data-d]").forEach(x=>x.classList.toggle("on",x.dataset.d===m.d));
+    if(!move)return;const i=IDX[m.d],r=pc.timeScale().getVisibleLogicalRange();if(TF==="D"&&i!=null&&r&&(i<r.from+2||i>r.to-2)){const w=Math.max(40,r.to-r.from),to=Math.min(DATA.length+3,i+w*0.4);pc.timeScale().setVisibleLogicalRange({from:to-w,to});$("#rng").querySelectorAll("button").forEach(x=>x.classList.remove("on"))}
+    if(innerWidth<=1000)$("#j-chart").scrollIntoView({behavior:"smooth",block:"start"})};
+  (async()=>{let D;try{D=await marksOf(sym)}catch(e){D=null}if(!zl.isConnected)return;const box=$("#mk-l"),all=((D&&D.marks)||[]).slice().reverse();
+    const hide=x=>{box.innerHTML=`<p class="muted" style="margin:0">${x}</p>`};if(!D)return hide("Reasons appear after the next data update.");if(!all.length)return hide("No candles to explain yet.");
+    MK=all.filter((m,i)=>m.u||i===0);let no=0;MK.forEach(m=>{if(m.u)m.no=++no});let more=false;
+    const draw=()=>{box.innerHTML=`<ol class="mk">${MK.slice(0,more?99:4).map(m=>`<li data-d="${m.d}"><button class="mk-b" data-m="${m.d}" title="Show this candle">${m.no?`<span class="mk-n">${m.no}</span>`:"<span></span>"}<span><b>${esc(dayName(m.d))}${m.d.slice(0,4)!==all[0].d.slice(0,4)?" "+m.d.slice(0,4):""}</b>${m===all[0]?' <span class="note">latest candle</span>':""}</span><b class="mono ${tone(m.r)}">${signed(m.r)}</b></button>${m.ev?`<p class="cc-e">${evDot(m.ev)}${evText(m.ev)}.</p>`:""}${whyList(m)}</li>`).join("")}</ol>${!more&&MK.length>4?`<button class="wide" id="mk-more">Show ${MK.length-4} more</button>`:""}<p class="note" style="margin:8px 0 0">Matched by date and wording. A headline may not be the real cause.</p>`;
+      const b=$("#mk-more");if(b)b.onclick=()=>{more=true;draw()}};
+    draw();box.onclick=e=>{const b=e.target.closest("[data-m]");if(b)mkPick(MK.find(m=>m.d===b.dataset.m),true)};
+    const f=S.focusMark&&S.focusMark.sym===sym?all.find(m=>m.d===S.focusMark.d):null;S.focusMark=null;
+    setMk(mkUpto);mkPick(f||all[0],false);
+    pc.subscribeClick(p=>{if(TF!=="D"||RP.picking||!p.time)return;const m=all.find(x=>x.d===p.time);if(m)mkPick(m,false)})})();
   setMk();
   suRules().then(R=>{if(!zl.isConnected)return;SU=SU0.filter(x=>x.zs==null||suPass(x,R));if(RP.idx==null)setMk();else setMk(KEY[RP.idx])});
   const fsCard=$("#ch-price").closest(".card");
@@ -1488,7 +1523,7 @@ function levelChart(el,c,mark,opt={}){
   pc.timeScale().applyOptions({fixRightEdge:false,rightOffset:4});pc.priceScale("right").applyOptions({scaleMargins:{top:0.12,bottom:0.08}});
   const pl=pc.addCandlestickSeries({...candleStyle(),autoscaleInfoProvider:orig=>{const r=orig();return r&&r.priceRange&&R?{...r,priceRange:{minValue:Math.min(r.priceRange.minValue,R.lo),maxValue:Math.max(r.priceRange.maxValue,R.hi)}}:r}});
   pl.setData(D);
-  if(mark&&IDX[mark.date]!=null)pl.setMarkers([{time:mark.date,position:mark.dir>=0?"belowBar":"aboveBar",color:css(mark.color||"--accent"),shape:mark.dir>=0?"arrowUp":"arrowDown",text:mark.text||"news"}]);
+  if(mark&&IDX[mark.date]!=null)pl.setMarkers([{time:mark.date,position:mark.dir>=0?"belowBar":"aboveBar",color:css(mark.color||"--accent"),shape:mark.dir>=0?"arrowUp":"arrowDown",text:mark.text??"news"}]);
   const on=x=>x.from<=asOf&&x.to>=asOf;
   const zStart=z=>{const m=z.kind==="set"?null:H.zones.find(h=>on(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&!h.m5===!z.m5&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:z.firstPivotTime};
   const wStart=w=>{const m=H.swings.find(h=>on(h)&&h.p===w.price&&h.side===(w.side==="high"?1:-1));return m?m.start:w.pivotTime};
@@ -1594,6 +1629,67 @@ function shortFrame(f,LV){
   const P={t,o:px(f.o),h:px(f.h),l:px(f.l),c:c.map(v=>v/100)},IDX=candleIndex(P);days.forEach(d=>IDX[d]=first[d]);
   return{P,IDX,DATA:candleData(P).map((d,i)=>({...d,time:x[i]})),KEY:t,days,first,LV:{as_of:t[n-1],daily:set("daily"),given:set("given"),ranges,pivot_lines:(LV.pivot_lines||[]).map(line).filter(Boolean)}}}
 
+/* ================= CHARTS: what price did at a level, and the possible reasons ================= */
+const LVN={zone:["resistance zone","support zone"],swing:["swing high","swing low"],range:["top of its range","bottom of its range"],rising:["top of its rising channel","bottom of its rising channel"],falling:["top of its falling channel","bottom of its falling channel"]};
+const evBand=e=>e.lo===e.hi?rs(e.lo):rs(e.lo)+"–"+nf(e.hi,e.hi<100?2:0);
+const evText=e=>{const n=(LVN[e.lv]||LVN.zone)[e.k==="up"||e.k==="rejected"?0:1],b=evBand(e);
+  return e.k==="up"?`Closed above the ${n}, ${b}`:e.k==="down"?`Closed below the ${n}, ${b}`:e.k==="held"?`Touched the ${n}, ${b}, and closed above it`:`Reached the ${n}, ${b}, and closed below it`};
+const evDot=e=>`<i class="${e.k==="up"||e.k==="held"?"up":"dn"}"></i>`;
+const WHYK={fraud:"Fraud or default",raid:"Legal or tax",accident:"Disruption",exit:"Leadership",deal:"Deal",policy:"Policy",capital:"Share sale",approval:"Approval",order:"Order",results:"Business",rating:"Analyst",other:"News"};
+const whyNone=m=>m.old?"Headlines from this date have not been searched yet.":Math.abs(m.z)<1?"A normal-sized move for this stock, so there may be no particular reason.":"No clear reason found in the headlines or filings.";
+const whyShared=w=>`The typical ${w.k==="sector"?`${esc(w.i)} stock`:"Nifty 500 stock"} ${w.r>0?"rose":"fell"} ${pct(Math.abs(w.r))} the same day`;
+const whyEps=w=>`Results on ${esc(dayName(w.at))}: EPS ₹${nf(w.eps,2)}${w.pct==null?"":Math.abs(w.pct)<0.5?", in line with estimates":`, ${nf(Math.abs(w.pct),Math.abs(w.pct)<10?1:0)}% ${w.pct>0?"above":"below"} estimates`}`;
+const whyHead=w=>safeUrl(w.url)?`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.t)}</a>`:esc(w.t);
+const whyList=(m,n=9)=>m.why.length?`<ul class="ry">${m.why.slice(0,n).map(w=>w.k==="results"?`<li><span class="k">Results</span><span>${whyEps(w)}</span></li>`:w.k==="market"||w.k==="sector"?`<li><span class="k">${w.k==="market"?"Market":"Sector"}</span><span>${whyShared(w)}</span></li>`
+  :`<li><span class="k">${w.k==="filing"?"Filing":WHYK[w.ty]||"News"}</span><span>${whyHead(w)} <small>${esc(w.src||"")}</small></span></li>`).join("")}</ul>`:`<p class="muted" style="margin:0 0 4px">${whyNone(m)}</p>`;
+const whyLine=m=>{const w=m.why[0];return!w?whyNone(m):"Possible reason: "+(w.k==="results"?whyEps(w):w.k==="market"||w.k==="sector"?whyShared(w)+".":whyHead(w))};
+async function marksOf(sym){const k="why:"+sym;if(!S.cache[k])S.cache[k]=getJSON("data/reasons/"+sym.replace(/&/g,"_")+".json");try{return await S.cache[k]}catch(e){delete S.cache[k];throw e}}
+// the business in a few lines: price against value, growth, returns, the last results and the next ones
+function bizFacts(c,sec){const m=c.metrics||{},a=(c.annual||[])[c.annual.length-1]||{},vd=c.verdict||{},e=c.estimates||{},out=[],g=x=>(x>0?"up ":"down ")+pct(Math.abs(x),0);
+  if(m.pe!=null)out.push(["Value",`PE ${sx(m.pe)}${sec.median_pe!=null?`, sector ${sx(sec.median_pe)}`:""}${vd.label&&vd.label!=="Insufficient data"?`. ${esc(vd.label)} on this app's model`:""}.`]);
+  if(a.rev_growth!=null||a.ni_growth!=null)out.push(["Growth",`FY${esc(String(a.fy).slice(2))}: ${[a.rev_growth!=null?"sales "+g(a.rev_growth):"",a.ni_growth!=null?"profit "+g(a.ni_growth):""].filter(Boolean).join(", ")}.`]);
+  const q=c.financial?["ROE",m.roe,sec.median_roe]:["ROCE",m.roce,sec.median_roce];if(q[1]!=null)out.push(["Quality",`${q[0]} ${pct(q[1],0)}${q[2]!=null?`, sector ${pct(q[2],0)}`:""}${m.de!=null&&!c.financial?`. Debt ${nf(m.de,1)}x equity`:""}.`]);
+  const r=(e.surprises||[]).filter(x=>x.reported!=null&&x.surprise_pct!=null).sort((x,y)=>x.date<y.date?1:-1)[0],ne=Array.isArray(e.next_earnings)?e.next_earnings[0]:e.next_earnings;
+  if(r||ne)out.push(["Results",[r?`EPS ${nf(Math.abs(r.surprise_pct),0)}% ${r.surprise_pct>=0?"above":"below"} estimates in ${new Date(r.date+"T00:00:00Z").toLocaleDateString("en-IN",{month:"short",year:"numeric",timeZone:"UTC"})}`:"",ne?`next expected ${esc(dayName(String(ne).slice(0,10)))}`:""].filter(Boolean).join(", ")+"."]);
+  return out.length?out:[["","No company figures yet."]]}
+const CH_KEY="his.charts";
+async function viewCharts(){
+  const v=$("#view");v.innerHTML='<div class="empty">Loading charts…</div>';let D;
+  try{D=await (S.chartFeed||(S.chartFeed=getJSON("data/charts.json")))}catch(e){S.chartFeed=null;if(S.cur==="charts")v.innerHTML='<div class="empty">These charts appear after the next data update. <a href="#ranges">See Ranges</a></div>';return}
+  if(S.cur!=="charts")return;
+  let C={days:"1",ev:"",who:"",why:""};try{C={...C,...JSON.parse(localStorage.getItem(CH_KEY)||"{}")}}catch(e){}
+  const past=await getJSON("data/research_live.json").then(L=>L.overall&&L.overall.all&&L.overall.all.n?{...L.overall.all,since:(L.period||[""])[0].slice(0,4)}:null).catch(()=>null);if(S.cur!=="charts")return;
+  const sel=(id,label,o,val)=>`<select id="${id}" aria-label="${label}">${o.map(([k,l])=>`<option value="${k}"${k===val?" selected":""}>${l}</option>`).join("")}</select>`,m0=D.market[D.as_of];
+  v.innerHTML=`<div class="td"><div class="td-h"><div><h1>Charts at a level</h1><p class="muted" id="ch-sub"></p></div>
+    <div class="seg" id="ch-days" role="group" aria-label="Period">${[["1","Latest day"],["5","5 days"]].map(([k,l])=>`<button data-x="${k}" class="${k===C.days?"on":""}" aria-pressed="${k===C.days}">${l}</button>`).join("")}</div></div>
+   <div class="row">${sel("ch-ev","What price did",[["","Everything"],["up","Closed above"],["down","Closed below"],["held","Held support"],["rejected","Turned back"],["rng","Range or channel"]],C.ev)}
+    ${sel("ch-who","Which stocks",[["","All 500"],["saved","Saved stocks"],["100","Largest 100"],["250","Largest 250"]],C.who)}
+    ${sel("ch-why","Reasons",[["","Any reason"],["co","Company news or results"],["none","No reason found"]],C.why)}</div>
+   <div class="cg" id="ch-l"></div><button class="wide" id="ch-more" hidden>Show more</button>
+   <p class="note" style="margin:0">Ordered by how unusual the candle is. ${past?`Buying or selling every candle setup at these levels averaged ${past.avg>0?"+":"−"}${nf(Math.abs(past.avg),2)}R a trade over ${nf(past.n,0)} trades since ${esc(past.since)}, so a level alone is not a reason to trade. `:""}Reasons are matched by date and wording, and may not be the real cause.${D.skipped.length?` Left out until a recent split is adjusted: ${D.skipped.map(esc).join(", ")}.`:""}</p></div>`;
+  let io=null,n=12,L=[];const save=()=>{try{localStorage.setItem(CH_KEY,JSON.stringify(C))}catch(e){}};
+  const draw=()=>{clearCharts();if(io)io.disconnect();const days=D.sessions.slice(0,+C.days),w=watchList(),seen=new Set(),co=x=>x.why.some(q=>["news","filing","results"].includes(q.k));
+    L=D.rows.filter(x=>days.includes(x.d)&&(!C.ev||(C.ev==="rng"?x.ev&&["range","rising","falling"].includes(x.ev.lv):x.ev&&x.ev.k===C.ev))&&(!C.who||(C.who==="saved"?w.includes(x.s):x.rank<=+C.who))&&(!C.why||(C.why==="co"?co(x):!x.why.length))).filter(x=>!seen.has(x.s)&&seen.add(x.s));
+    $("#ch-sub").textContent=`${L.length} stock${L.length===1?"":"s"}, ${C.days==="1"?dayName(D.as_of):dayName(days[days.length-1])+" to "+dayName(D.as_of)}. ${C.days==="1"?`The typical stock ${m0>0?"rose":"fell"} ${pct(Math.abs(m0))}.`:""}`;
+    $("#ch-l").innerHTML=L.slice(0,n).map((x,i)=>`<article class="card"><div class="cc-h"><a class="sp-nm" href="#company-${enc(x.s)}" data-i="${i}">${esc(x.n)}<small>${esc(x.s)} · ${esc(dayName(x.d))}${x.v>=1.5?` · ${nf(x.v,x.v<10?1:0)}x volume`:""}</small></a><b class="mono sp-mv ${tone(x.r)}">${signed(x.r)}</b>${starBtn(x.s,w.includes(x.s))}</div>
+      <p class="cc-e">${x.ev?evDot(x.ev)+evText(x.ev):"<i></i>Moved sharply between levels"}.</p>
+      <div class="chart cc-c" data-i="${i}"></div><div class="legend"></div>
+      <h4>Possible reasons</h4>${whyList(x,2)}<h4>The business</h4><ul class="ry biz"><li><span class="k">Loading…</span></li></ul></article>`).join("")||`<div class="empty">${C.who==="saved"&&!w.length?"Tap ☆ on any stock to save it, and it shows here when it reaches a level.":"No stock matches."}</div>`;
+    $("#ch-more").hidden=L.length<=n;
+    io=new IntersectionObserver(es=>es.forEach(async e=>{const el=e.target;el._on=e.isIntersecting;if(!el._on){dropChart(el);return}if(el._pc)return;const x=L[+el.dataset.i];
+      let c;try{c=await company(x.s)}catch(_){delete S.cache[x.s];if(el.isConnected)el.innerHTML='<div class="empty">Chart not available.</div>';return}
+      if(!el.isConnected||!el._on||el._pc)return;const N=candleData(c.price).length,IX=candleIndex(c.price),at=IX[(c.levels||{}).as_of];
+      const g=((c.levels||{}).ranges||[]).filter(o=>{const a=rangeAt(o,at,IX);return a&&(a.end==null||at-a.end<=5)}).map(o=>N-(IX[o.from]??N)+4);
+      el.nextElementSibling.innerHTML=levelChart(el,c,{date:x.d,dir:x.r>0?-1:1,text:"",color:"--mark"},{bars:Math.min(innerWidth<700?75:110,Math.max(innerWidth<700?45:60,...g))});
+      $(".biz",el.parentElement).innerHTML=bizFacts(c,S.sectors[c.industry]||{}).map(([k,t])=>`<li><span class="k">${k}</span><span>${t}</span></li>`).join("")}),{rootMargin:"400px"});
+    document.querySelectorAll(".cc-c").forEach(e=>io.observe(e))};
+  const open=x=>{S.focusMark={sym:x.s,d:x.d};goCompany(x.s)};
+  $("#ch-l").onclick=e=>{const b=e.target.closest(".cc-c,.sp-nm");if(!b)return;e.preventDefault();open(L[+b.dataset.i])};
+  $("#ch-days").onclick=e=>{const b=e.target.closest("button");if(!b)return;C.days=b.dataset.x;n=12;save();$("#ch-days").querySelectorAll("button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});draw()};
+  [["ch-ev","ev"],["ch-who","who"],["ch-why","why"]].forEach(([id,k])=>$("#"+id).onchange=e=>{C[k]=e.target.value;n=12;save();draw()});
+  $("#ch-more").onclick=()=>{n+=12;const y=scrollY;draw();scrollTo(0,y)};
+  draw()}
+
 /* ================= RANGES: stocks in a range or channel, or just out of one ================= */
 async function viewRanges(){
   const v=$("#view");v.innerHTML='<div class="empty">Loading ranges…</div>';let D;try{D=await getJSON("data/ranges.json")}catch(e){v.innerHTML='<div class="empty">Ranges are not available yet. They appear after the next update.</div>';return}
@@ -1684,6 +1780,9 @@ function viewMethod(){
   <li>Fundamentals: Yahoo Finance gives about 4 annual years and recent quarters, plus analyst estimates. For 10 to 12 years, export the company from Screener.in yourself and drop the file in <span class="mono">data/screener_exports/</span>. The app never scrapes Screener, because its terms don't allow it.</li>
   <li>Announcements: NSE's public RSS feeds, accumulated daily.</li>
   <li>Historical market cap uses today's share count on split-adjusted prices, so large buybacks or equity raises distort old multiples a little.</li></ul>
+  <h2>Possible reasons on the charts</h2>
+  <p>The last year's unusual candles are numbered: a move at least twice the stock's normal day on high volume, a very large move on any volume, or a clear reaction to results. Each one shows what it did at a zone, swing level, range or channel that was already there the day before.</p>
+  <p>Reasons are headlines and NSE filings that came out between the previous close and the end of that day, results with the gap to analyst estimates, and the sector or market when the typical stock moved the same way. They are matched by date and wording, so a headline may not be the real cause. Headlines for older candles are searched a few hundred to a few thousand a day, newest first.</p>
   <p class="note">Last updated ${esc(S.meta.updated||"")} · prices to ${esc(S.meta.price_date||"")}</p></div>`;
 }
 
@@ -1698,5 +1797,5 @@ function viewMethod(){
   }catch(e){$("#view").innerHTML='<div class="empty">Could not load data: '+esc(e.message)+'</div>'}
 })();
 </script>
-<script src="assets/ask-claude.js?v=3"></script>
+<script src="assets/ask-claude.js?v=4"></script>
 <script src="assets/notes.js?v=2"></script>

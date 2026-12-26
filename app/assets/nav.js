@@ -3,12 +3,12 @@
   "use strict";
   // [name, icon path, [[page, label], ...]]; the first page opens when the section is tapped
   const NAV = [
-    ["Today", "M4 5h16v15H4zM4 10h16M8 3v4M16 3v4", [["today", "Movers"], ["news", "Filings"]]],
-    ["Ideas", "M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z", [["setups", "Setups"], ["surprises", "Surprises"], ["ranges", "Ranges"], ["zones.html", "Zones"]]],
-    ["Company", "M7 4v4M7 16v4M5 8h4v8H5zM17 3v5M17 14v6M15 8h4v6h-4z", [["company", "Overview"], ["scrip", "News"], ["sector", "Peers"]]],
+    ["Charts", "M7 4v4M7 16v4M5 8h4v8H5zM17 3v5M17 14v6M15 8h4v6h-4z", [["charts", "At a level"], ["setups", "Setups"], ["surprises", "Surprises"], ["ranges", "Ranges"], ["zones.html", "Zones"]]],
+    ["Movers", "M4 17l6-6 4 4 6-8M15 7h5v5", [["today", "Movers"], ["news", "Filings"]]],
+    ["Company", "M5 21V4h9v17M14 9h5v12M3 21h18M8 8h3M8 12h3M8 16h3", [["company", "Chart"], ["scrip", "News"], ["sector", "Peers"]]],
     ["Screen", "M4 5h16l-6 8v6l-4 2v-8z", [["screen", "Screen"], ["factors", "Compare factors"]]],
     ["More", "M5 12h.01M12 12h.01M19 12h.01", [["notes", "Notes"], ["backtest", "Backtest"], ["research", "Research"], ["explore", "Explorer"], ["method", "Method"]]]];
-  const label = { ...Object.fromEntries(NAV.flatMap(g => g[2])), today: "Today" };
+  const label = { ...Object.fromEntries(NAV.flatMap(g => g[2])), charts: "Charts", company: "Company" };
   const st = document.createElement("style");
   st.textContent = `
 :root{--head:#0b1530}

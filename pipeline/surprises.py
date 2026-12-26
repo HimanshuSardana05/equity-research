@@ -142,9 +142,11 @@ def _norm(t: str) -> str:
     return re.sub(r"[^a-z0-9]", "", t.lower())
 
 
-def clean_news(sym: str, name: str, mcap: float | None = None) -> tuple[list[dict], str | None]:
-    """Real headlines about the company, with IST times, and the earliest time the stored file covers."""
-    items = (read_json(RAW / "news" / f"{sym.replace('&', '_')}.json", {}) or {}).get("items", [])
+def clean_news(sym: str, name: str, mcap: float | None = None, items: list[dict] | None = None) -> tuple[list[dict], str | None]:
+    """Real headlines about the company, with IST times, and the earliest time the stored file covers.
+    ``items`` replaces the stored file."""
+    if items is None:
+        items = (read_json(RAW / "news" / f"{sym.replace('&', '_')}.json", {}) or {}).get("items", [])
     names = re.compile(r"(?<![a-z0-9])(" + "|".join(re.escape(n) for n in _names({"name": name})) + r")(?![a-z0-9])", re.I)
     out, seen = [], set()
     for it in items:
