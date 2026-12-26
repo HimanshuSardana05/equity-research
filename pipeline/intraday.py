@@ -76,23 +76,29 @@ def update_intraday(symbols: list[str], batch=50, only_missing=False) -> int:
     return done
 
 
-def _candles(sym, prices: pd.DataFrame) -> pd.DataFrame:
+def split_adjusted(sym, prices: pd.DataFrame) -> pd.DataFrame:
     """Stored candles of sessions that also have a daily candle, on the daily prices' split adjustment."""
     d = load_intraday(sym)
     day = d.index.normalize()
     daily = prices["close"].reindex(day).to_numpy(float)
-    d, day, daily = d[daily > 0], day[daily > 0], daily[daily > 0]
+    d, day, daily = d[daily > 0].copy(), day[daily > 0], daily[daily > 0]
     if d.empty:
         return d
     ratio = daily / d["close"].groupby(day).transform("last").to_numpy(float)
     scale = np.where(abs(ratio - 1) > 0.15, ratio, 1.0)  # stored before a split or bonus: put on today's scale
+    for k in ("open", "high", "low", "close"):
+        d[k] = (d[k].fillna(d["close"]).to_numpy(float) * scale).round(2)
+    d["high"], d["low"] = d[["open", "high", "close"]].max(axis=1), d[["open", "low", "close"]].min(axis=1)
+    return d
+
+
+def _candles(sym, prices: pd.DataFrame) -> pd.DataFrame:
+    """The same candles in the columns the level indicator reads."""
+    d = split_adjusted(sym, prices)
     # Yahoo gives the 09:15 candle no volume although it traded: only a candle that never moved had no trades
     volume = d["volume"].where(d["high"] == d["low"], d["volume"].clip(lower=1))
-    out = pd.DataFrame({"time": d.index.strftime("%Y-%m-%d %H:%M"), "session": day.strftime("%Y-%m-%d"),
-                        "volume": volume.to_numpy(float)})
-    for k in ("high", "low", "close"):
-        out[k] = (d[k].to_numpy(float) * scale).round(2)
-    return out
+    return pd.DataFrame({"time": d.index.strftime("%Y-%m-%d %H:%M"), "session": d.index.strftime("%Y-%m-%d"),
+                         "volume": volume.to_numpy(float), **{k: d[k].to_numpy(float) for k in ("high", "low", "close")}})
 
 
 def zones_by_session(sym, prices: pd.DataFrame) -> dict:
