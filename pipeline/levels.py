@@ -150,7 +150,7 @@ def history_for(sym: str, prices: pd.DataFrame, sets=None, cache=None, hist_bars
         closes = [round(x, 2) for x in full["close"].tolist()]
         old = cache.get(key) if cache.get("v") == CACHE_VERSION else None
         known = {}
-        if old:
+        if old and old["t"]:  # a stock first seen with too few candles was stored empty
             # reuse bars whose history (dates and closes) is unchanged; a split re-adjustment changes closes
             idx = {t: i for i, t in enumerate(old["t"])}
             prev_close = dict(zip(old["t"], old["c"]))
