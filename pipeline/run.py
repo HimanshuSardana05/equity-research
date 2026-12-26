@@ -25,6 +25,7 @@ from screener_import import import_all
 from universe import refresh_universe
 
 T0 = time.time()
+MIN_STOCKS = 400  # fewer than this means a source failed: stop, so the site stays as it was
 RUN_MINUTES = 105  # the workflow allows 120
 
 
@@ -71,6 +72,8 @@ def main():
     a = ap.parse_args()
 
     uni = refresh_universe()
+    if len(uni) < MIN_STOCKS:
+        sys.exit(f"only {len(uni)} symbols in the Nifty 500 list: nothing published")
     if a.limit:
         uni = uni[:a.limit]
     syms = [u["symbol"] for u in uni]
@@ -111,6 +114,8 @@ def main():
     print("screener imports:", import_all(), flush=True)
     n = build_all(uni)
     print("built", n, "companies", flush=True)
+    if n < min(MIN_STOCKS, len(uni)):
+        sys.exit("too few companies built: nothing published")
     try:  # 5-minute, 15-minute and 1-hour candles for the Company chart
         from timeframes import build as build_timeframes
         print("short time frames:", build_timeframes(syms), flush=True)
