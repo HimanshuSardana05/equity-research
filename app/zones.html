@@ -188,7 +188,7 @@ async function select(sym,scroll){try{localStorage.setItem("his.sym",sym)}catch(
     </div>
     <div class="now" style="margin:12px 0">${nowText(D,D.c[D.c.length-1])}</div>
     <div class="chart" id="ch"><canvas class="ov" id="ov"></canvas></div>
-    <div class="legend" style="margin-top:8px"><span><i style="background:color-mix(in srgb,var(--muted) 22%,transparent)"></i>Zone</span><span><i style="background:var(--defl)"></i>Deflection reached opposite zone</span><span><i style="background:var(--mix)"></i>Deflection fell short</span><span><i style="background:var(--dir)"></i>Breakout (number = zones broken)</span></div>
+    <div class="legend" style="margin-top:8px"><span><i style="background:color-mix(in srgb,var(--muted) 22%,transparent)"></i>Zone</span><span><i style="background:var(--defl)"></i>Deflection reached opposite zone</span><span><i style="background:var(--mix)"></i>Deflection fell short</span><span><i style="background:var(--dir)"></i>Breakout (number = zones broken)</span>${(D.ranges||[]).length?`<span><i style="background:var(--accent);opacity:.4"></i>${rangeText(D)}</span>`:""}</div>
     <details style="margin-top:12px"><summary>Every zone test (${D.events.filter(e=>e.s>=D.year_start).length} in the last year)</summary><div class="tw" style="margin-top:6px"><table><thead><tr><th>Date</th><th>Zone</th><th>Tested as</th><th>Result</th><th class="n">Days in zone</th><th class="n">Move</th></tr></thead><tbody>${
       D.events.slice().reverse().filter(e=>e.s>=D.year_start).map(e=>`<tr data-i="${e.s}"><td class="mono">${D.t[e.s]}</td><td class="mono">${zr([e.lo,e.hi])}</td><td>${e.side>0?"Resistance":"Support"}</td><td>${e.out==="B"?`Broke ${e.side>0?"up":"down"}${e.leg>1?` · ${e.leg} zones`:""}`:e.out==="D"?(e.res==="reached"?`→ ${zr([e.tlo,e.thi])} in ${e.r-e.e}d`:e.res==="failed"?"Back to zone":e.res==="pending"?"On the way":"No zone beyond"):"In zone now"}</td><td class="n">${e.e-e.s+1}</td><td class="n">${e.res==="reached"?(e.move*100).toFixed(1)+"%":""}</td></tr>`).join("")}</tbody></table></div></details>`;
   draw(D,250);
@@ -196,6 +196,9 @@ async function select(sym,scroll){try{localStorage.setItem("his.sym",sym)}catch(
   det.querySelector("details tbody").onclick=e=>{const tr=e.target.closest("tr");if(tr)focusBar(D,+tr.dataset.i)};
   if(scroll)det.scrollIntoView({behavior:"smooth",block:"start"});
 }
+const RNAME={range:"Range",rising:"Rising channel",falling:"Falling channel"};
+function rangeText(D){const o=D.ranges.find(x=>x.live)||D.ranges.slice().sort((a,b)=>b.e-a.e)[0],m=o.slope*(o.e-o.id),b=k=>zr([o[k][0]+m,o[k][1]+m]);
+  return o.live?`${RNAME[o.kind]}, live: ${b("bottom")} to ${b("top")}`:`${RNAME[o.kind]}, ended ${esc(o.to)}`}
 function fit(D,n){const ts=S.chart.timeScale(),N=D.t.length;ts.setVisibleLogicalRange({from:n?N-n:0,to:N+3})}
 function focusBar(D,i){S.chart.timeScale().setVisibleLogicalRange({from:i-40,to:i+40});$("#ch").scrollIntoView({behavior:"smooth",block:"center"})}
 
@@ -219,7 +222,7 @@ function draw(D,n){
   mk.sort((a,b)=>a.time<b.time?-1:a.time>b.time?1:0);cs.setMarkers(mk);
   fit(D,n);
   const ov=$("#ov"),g=ov.getContext("2d"),ts=ch.timeScale();
-  const col={z:css("--muted"),d:css("--defl"),dir:css("--dir"),m:css("--mix")};
+  const col={z:css("--muted"),d:css("--defl"),dir:css("--dir"),m:css("--mix"),r:css("--accent")};
   const tc=i=>ts.logicalToCoordinate(i);
   const frame=()=>{
     const dpr=devicePixelRatio||1,W=el.clientWidth,H=el.clientHeight;
@@ -232,6 +235,11 @@ function draw(D,n){
     g.fillStyle=col.z;
     for(const[lo,hi,s,e]of D.zones){const x0=tc(s)-bw/2,x1=tc(e)+bw/2,y0=cs.priceToCoordinate(hi),y1=cs.priceToCoordinate(lo);
       if(x1<0||x0>pw||y0==null)continue;g.globalAlpha=.16;g.fillRect(x0,y0,x1-x0,Math.max(2,y1-y0))}
+    // ranges and channels
+    for(const o of D.ranges||[]){const x0=tc(o.s),x1=tc(o.e);if(x1<0||x0>pw)continue;
+      const Y=(p,i)=>cs.priceToCoordinate(p+o.slope*(i-o.id)),band=(lo,hi,a)=>{const y=[Y(hi,o.s),Y(hi,o.e),Y(lo,o.e),Y(lo,o.s)];if(y.some(v=>v==null))return;
+        g.globalAlpha=o.live?a:a*.55;g.fillStyle=col.r;g.beginPath();g.moveTo(x0,y[0]);g.lineTo(x1,y[1]);g.lineTo(x1,y[2]);g.lineTo(x0,y[3]);g.fill()};
+      band(o.bottom[0],o.top[1],.05);band(...o.top,.3);band(...o.bottom,.3)}
     // time spent in the zone, and the zone-to-zone path
     for(const e of D.events){
       const x0=tc(e.s)-bw/2,x1=tc(e.e)+bw/2;if(x1<0||x0>pw)continue;
