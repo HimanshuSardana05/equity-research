@@ -4,9 +4,12 @@ import unittest
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
 import ranges  # noqa: E402
+import timeframes  # noqa: E402
+from level_indicator import LevelIndicator  # noqa: E402
 from pivot_lines import Replay  # noqa: E402
 
 PIVOTS = [(1, 200), (-1, 150), (1, 190), (-1, 170), (1, 205), (-1, 162), (1, 215)]
@@ -69,6 +72,33 @@ class Ranges(unittest.TestCase):
         self.assertTrue(cut)
         self.assertEqual([(o["kind"], o["start"], o["id"]) for o in cut],
                          [(o["kind"], o["start"], o["id"]) for o in full if o["id"] < 600])
+
+
+class TimeFrames(unittest.TestCase):
+    def setUp(self):
+        rng = np.random.default_rng(5)
+        days = pd.bdate_range("2026-01-01", periods=14)
+        idx = pd.DatetimeIndex([d + pd.Timedelta(minutes=555 + 5 * i) for d in days for i in range(75)])
+        close = np.round(300 + np.cumsum(rng.normal(0, 0.4, len(idx))), 1)
+        self.d = pd.DataFrame({"open": close, "high": close + 0.3, "low": close - 0.3, "close": close}, index=idx)
+
+    def test_candles_are_counted_from_the_open(self):
+        for minutes, per_day, last in ((15, 25, "15:15"), (60, 7, "15:15")):
+            r = timeframes.resample(self.d, minutes)
+            self.assertEqual(len(r), 14 * per_day)
+            self.assertEqual((r.index[0].strftime("%H:%M"), r.index[per_day - 1].strftime("%H:%M")), ("09:15", last))
+            self.assertEqual(r["high"].iloc[0], self.d["high"].iloc[:minutes // 5].max())
+            self.assertEqual(r["close"].iloc[per_day - 1], self.d["close"].iloc[74])
+
+    def test_swings_match_the_indicator_at_every_candle(self):
+        for d in (self.d, timeframes.resample(self.d, 15), timeframes.resample(self.d, 60)):
+            day = d.index.strftime("%Y-%m-%d")
+            c = pd.DataFrame({"time": range(len(d)), "session": day, **{k: d[k].to_numpy() for k in ("high", "low", "close")}})
+            fast = timeframes.swings_by_candle(*(d[k].to_numpy() for k in ("high", "low", "close")), day.to_numpy())
+            for t in range(2, len(d), 7):
+                want = LevelIndicator().swingLevels(c.iloc[:t + 1])
+                want = [[r.price, 1 if r.side == "high" else -1, r.confirmed, r.broken, r.pivotTime, r.holdBars] for r in want.itertuples()]
+                self.assertEqual(sorted(want), sorted(fast[t]))
 
 
 if __name__ == "__main__":

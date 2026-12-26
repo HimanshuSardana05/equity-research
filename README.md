@@ -27,6 +27,7 @@ undervalued and says why. Research tooling only; this is not investment advice.
 | Daily zones (tagged R and S) | Daily candles, 250 sessions. Setups, Surprises, Backtest, Research and Zones all use these, because 5-minute history is too short to test on | `pipeline/levels.py` |
 | Swing levels | Daily candles | `pipeline/level_indicator.py` |
 | Ranges and channels | Daily candles, from the first one stored | `pipeline/ranges.py` |
+| 1-hour, 15-minute and 5-minute charts (Company page) | Swing levels and ranges come from the chart's own candles, built from the stored 5-minute ones up to the last close; zones and pivot lines are the daily chart's | `pipeline/timeframes.py` |
 | Pivot lines | Daily candles over the whole history with 2 either side, standing in for 15-minute candles with 48 either side | `pipeline/pivot_lines.py` |
 
 Check the detectors with `python -m unittest discover tests`.

@@ -111,6 +111,11 @@ def main():
     print("screener imports:", import_all(), flush=True)
     n = build_all(uni)
     print("built", n, "companies", flush=True)
+    try:  # 5-minute, 15-minute and 1-hour candles for the Company chart
+        from timeframes import build as build_timeframes
+        print("short time frames:", build_timeframes(syms), flush=True)
+    except Exception as e:
+        print("short time frames failed:", repr(e), flush=True)
     try:  # zone-to-zone (deflecting vs directional) page
         from zones import build as build_zones
         build_zones(uni)
