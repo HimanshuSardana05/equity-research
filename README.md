@@ -23,8 +23,8 @@ undervalued and says why. Research tooling only; this is not investment advice.
 
 | Level | Read from | Code |
 |---|---|---|
-| Support and resistance zones (default) | 5-minute candles, up to 100 sessions. Yahoo serves only the last 60 days, so `data/cache/intraday` collects them and the window fills up over the first two months | `pipeline/intraday.py`, `pipeline/level_indicator.py` |
-| Daily zones | Daily candles, 250 sessions. Setups, Surprises, Backtest, Research and Zones all use these, because 5-minute history is too short to test on | `pipeline/levels.py` |
+| 5-minute zones (drawn lighter, tagged 5m) | 5-minute candles, up to 100 sessions. Yahoo serves only the last 60 days, so `data/cache/intraday` collects them and the window fills up over the first two months | `pipeline/intraday.py`, `pipeline/level_indicator.py` |
+| Daily zones (tagged R and S) | Daily candles, 250 sessions. Setups, Surprises, Backtest, Research and Zones all use these, because 5-minute history is too short to test on | `pipeline/levels.py` |
 | Swing levels | Daily candles | `pipeline/level_indicator.py` |
 | Ranges and channels | Daily candles, from the first one stored | `pipeline/ranges.py` |
 | Pivot lines | Daily candles over the whole history with 2 either side, standing in for 15-minute candles with 48 either side | `pipeline/pivot_lines.py` |

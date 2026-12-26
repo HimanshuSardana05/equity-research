@@ -84,6 +84,7 @@ h3{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
 .z-res{background:color-mix(in srgb,var(--bad) 10%,transparent);border-color:color-mix(in srgb,var(--bad) 70%,transparent)}.z-res span{background:var(--bad)}
 .z-sup{background:color-mix(in srgb,var(--good) 10%,transparent);border-color:color-mix(in srgb,var(--good) 70%,transparent)}.z-sup span{background:var(--good)}
 .z-in{background:color-mix(in srgb,var(--warn) 12%,transparent);border-color:color-mix(in srgb,var(--warn) 70%,transparent)}.z-in span{background:var(--warn)}
+:root{--m5:#8a3ffc}.zone.m5{background:color-mix(in srgb,var(--m5) 22%,transparent);border-color:var(--m5);border-block-style:dotted}
 .z-set{background:color-mix(in srgb,var(--warn) 8%,transparent);border-color:color-mix(in srgb,var(--warn) 70%,transparent);border-block-style:dashed}
 .zh{position:absolute;pointer-events:none}
 .zh.res{background:color-mix(in srgb,var(--bad) 16%,transparent);border-block:1px solid color-mix(in srgb,var(--bad) 45%,transparent)}
@@ -279,7 +280,7 @@ function candleIndex(P){const m={};let k=0;for(let i=0;i<P.t.length;i++)if(P.c[i
 const candleStyle=()=>({upColor:css("--up"),downColor:css("--down"),borderVisible:true,borderUpColor:css("--up"),borderDownColor:css("--down"),wickUpColor:css("--up"),wickDownColor:css("--down")});
 function levelChains(H,IDX){H=H||{zones:[],swings:[]};
     const zs=(H.zones||[]).slice().sort((a,b)=>a.from<b.from?-1:1),open=[];
-    zs.forEach(z=>{const i=IDX[z.from];const p=open.find(o=>o.side===z.side&&IDX[o.to]+1===i&&o.lo<=z.hi&&o.hi>=z.lo&&!o.next);if(p){p.next=z;z.start=p.start}else z.start=z.from;open.push(z)});
+    zs.forEach(z=>{const i=IDX[z.from];const p=open.find(o=>o.side===z.side&&!o.m5===!z.m5&&IDX[o.to]+1===i&&o.lo<=z.hi&&o.hi>=z.lo&&!o.next);if(p){p.next=z;z.start=p.start}else z.start=z.from;open.push(z)});
     const ws=(H.swings||[]).slice().sort((a,b)=>a.from<b.from?-1:1),ow=[];
     ws.forEach(w=>{const i=IDX[w.from];const p=ow.find(o=>o.side===w.side&&o.p===w.p&&IDX[o.to]+1===i&&!o.next);if(p){p.next=w;w.start=p.start}else w.start=w.from;ow.push(w)});
     return{zones:zs,swings:ws}}
@@ -292,16 +293,16 @@ function levelRange(zs,swings,last){const near=[...zs.flatMap(z=>[z.low,z.high])
   return near.length?{lo:Math.min(...near),hi:Math.max(...near)}:null}
 // draws zones, swing lines, tags and axis labels; returns the price axis width
 function paintLevels({pc,pl,host,zl,tl,zs,swings,last,zStart,wStart,IDX,plines}){
-    let nr=0,ns=0;zs.slice().sort((a,b)=>Math.abs(a.mid-last)-Math.abs(b.mid-last)).forEach(z=>{z.tag=z.kind==="res"?"R"+(++nr):z.kind==="sup"?"S"+(++ns):z.kind==="set"?"Setup":"Z"});
+    let nr=0,ns=0;zs.slice().sort((a,b)=>Math.abs(a.mid-last)-Math.abs(b.mid-last)).forEach(z=>{z.tag=z.m5?"5m":z.kind==="res"?"R"+(++nr):z.kind==="sup"?"S"+(++ns):z.kind==="set"?"Setup":"Z"});
     swings.forEach(w=>plines.push(pl.createPriceLine({price:w.price,color:w.side==="high"?css("--bad"):css("--good"),lineWidth:2,lineStyle:w.broken?2:0,lineVisible:false,axisLabelVisible:true,title:""})));
-    zs.forEach(z=>plines.push(pl.createPriceLine({price:z.mid,color:z.kind==="res"?css("--bad"):z.kind==="sup"?css("--good"):css("--warn"),lineWidth:1,lineStyle:3,lineVisible:false,axisLabelVisible:true,title:""})));
+    zs.filter(z=>!z.m5).forEach(z=>plines.push(pl.createPriceLine({price:z.mid,color:z.kind==="res"?css("--bad"):z.kind==="sup"?css("--good"):css("--warn"),lineWidth:1,lineStyle:3,lineVisible:false,axisLabelVisible:true,title:""})));
     const W=pc.priceScale("right").width(),tags=[];
     zs.forEach(z=>{const y1=pl.priceToCoordinate(z.high),y2=pl.priceToCoordinate(z.low);if(y1==null||y2==null)return;
       const top=Math.min(y1,y2),h=Math.max(4,Math.abs(y2-y1));
-      const el=document.createElement("div");el.className="zone z-"+z.kind;el.style.top=top+"px";el.style.height=h+"px";el.style.right=W+"px";let x0=0;{const i0=IDX[zStart(z)];const x=i0==null?null:pc.timeScale().logicalToCoordinate(i0);if(x!=null&&x>0)x0=x}el.style.left=x0+"px";
+      const el=document.createElement("div");el.className="zone z-"+z.kind+(z.m5?" m5":"");el.style.top=top+"px";el.style.height=h+"px";el.style.right=W+"px";let x0=0;{const i0=IDX[zStart(z)];const x=i0==null?null:pc.timeScale().logicalToCoordinate(i0);if(x!=null&&x>0)x0=x}el.style.left=x0+"px";
       // tag sits at the zone's left end; for a level that only just appeared, it goes just left of the zone so it does not cover the latest candles
-      const Wd=host.clientWidth-W;tags.push({t:z.tag,col:z.kind==="res"?"--bad":z.kind==="sup"?"--good":"--warn",x:x0,y:top+h/2,out:x0>Wd-70,k:0});zl.appendChild(el)});
-    {const ts=pc.timeScale(),Wd=host.clientWidth-W;swings.forEach(w=>{const y=pl.priceToCoordinate(w.price);if(y==null)return;const i0=IDX[wStart(w)];
+      const Wd=host.clientWidth-W;tags.push({t:z.tag,col:z.m5?"--m5":z.kind==="res"?"--bad":z.kind==="sup"?"--good":"--warn",x:x0,y:top+h/2,out:x0>Wd-70,k:0});zl.appendChild(el)});
+    {const ts=pc.timeScale(),Wd=host.clientWidth-W;swings.forEach(w=>{const y=pl.priceToCoordinate(w.price);if(y==null||y>host.clientHeight-ts.height())return;const i0=IDX[wStart(w)];
       let l=i0==null?0:ts.logicalToCoordinate(i0);if(l==null||l<0)l=0;if(l>=Wd)return;const el=document.createElement("div");el.className="sw cur"+(w.broken?" b":"");
       el.style.cssText=`left:${l}px;width:${Wd-l}px;top:${y-1}px;border-color:var(${w.side==="high"?"--bad":"--good"})`;
       tags.push({t:w.side==="high"?"SH":"SL",col:w.side==="high"?"--bad":"--good",x:l,y,out:l>Wd-70,k:1});zl.appendChild(el)})}
@@ -472,7 +473,7 @@ async function viewCompany(sym){
       <select id="rp-speed" aria-label="Replay speed"><option value="1000">1 bar/s</option><option value="500" selected>2 bars/s</option><option value="200">5 bars/s</option><option value="100">10 bars/s</option></select>
       <button id="rp-pick" title="Choose a new start">Start…</button><button id="rp-exit">Exit</button><span class="dt" id="rp-dt"></span><span class="hint" id="rp-hint"></span></div>
      <div class="row between pc-foot" style="margin-top:8px"><div class="legend" id="lg-lv"></div>
-      <select id="lvset" aria-label="Support and resistance settings"><option value="given">Zones: 5-minute</option><option value="daily">Zones: daily</option><option value="off">Zones: off</option></select><label class="row" style="gap:4px"><input type="checkbox" id="lvrange"> ranges</label><label class="row" style="gap:4px"><input type="checkbox" id="lvpivot"> pivot lines</label><label class="row" style="gap:4px"><input type="checkbox" id="lvhist"> history</label></div><div class="note" id="rg-note" style="margin-top:6px"></div><div id="lv-list"></div></div>
+      <select id="lvset" aria-label="Support and resistance settings"><option value="both">Zones: daily + 5-min</option><option value="daily">Zones: daily</option><option value="given">Zones: 5-minute</option><option value="off">Zones: off</option></select><label class="row" style="gap:4px"><input type="checkbox" id="lvrange"> ranges</label><label class="row" style="gap:4px"><input type="checkbox" id="lvpivot"> pivot lines</label><label class="row" style="gap:4px"><input type="checkbox" id="lvhist"> history</label></div><div class="note" id="rg-note" style="margin-top:6px"></div><div id="lv-list"></div></div>
     <div class="card"><h3>Why it looks ${esc((vd.label||"").replace("Looks ","").toLowerCase()||"this way")}</h3>
      ${vd.signals?`<p class="note" style="margin-top:0">Based on ${vd.signals} of 3 signals (reverse DCF, own history, peer-justified PE)${vd.signals<3?". Fewer signals means lower confidence":""}.</p>`:""}${(vd.parts||[]).length?`<div style="margin:0 0 12px">${vd.parts.map(p=>{const v=Math.max(-1,Math.min(1,p.s/2));return`<div style="margin:6px 0"><div class="row between"><span>${esc(p.name)} <span class="note">· ${(p.share*100).toFixed(0)}% weight</span></span><span class="note">${esc(p.detail)}</span></div><div class="bar" title="left = cheap, right = expensive"><i class="${v<0?"":"neg"}" style="left:${v<0?50+v*50:50}%;width:${Math.abs(v)*50}%"></i><i style="left:50%;width:1px;background:var(--muted)"></i></div></div>`}).join("")}<div class="row between note"><span>← cheap</span><span>expensive →</span></div></div>`:""}<ul class="reasons">${(vd.reasons||[]).map(r=>`<li>${esc(r)}</li>`).join("")||"<li class='muted'>No strong signal either way.</li>"}</ul>
      ${d.fair_value?`<div style="margin-top:var(--s4)"><h3 style="margin-bottom:8px">DCF value per share (FCFE, Damodaran-style)</h3>
@@ -519,16 +520,16 @@ async function viewCompany(sym){
   const zl=$("#zlayer"),LV=c.levels||{},CH={};
   // link day-to-day pieces of the same level (same side, overlapping, on consecutive candles) so each level
   // can be drawn only from the day it appeared to the day it was dropped or broken
-  const chains=(set,L)=>{const k=set+(L&&L.daily?"+daily":"");return CH[k]||(CH[k]=levelChains((L||LV[set]||{}).history,IDX))};
+  const chains=(set,L)=>{if(set==="both")L=levelSet(LV,"both");const k=set+(L&&L.daily?"+daily":"");return CH[k]||(CH[k]=levelChains((L||LV[set]||{}).history,IDX))};
   const drawLevels=()=>{if(!zl.isConnected)return;
     const set=$("#lvset").value;plines.forEach(x=>pl.removePriceLine(x));plines=[];zl.innerHTML="";$("#ztags").innerHTML="";
     const L0=levelSet(LV,set),showR=$("#lvrange").checked,showP=$("#lvpivot").checked;
     const replay=RP.on&&RP.idx!=null&&RP.idx<DATA.length-1,asOf=replay?DATA[RP.idx].time:LV.as_of;
     const H=replay?chains(set):chains(set,L0),act=x=>x.from<=asOf&&x.to>=asOf;
-    const zStart=z=>{const m=(H.zones||[]).find(h=>act(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:(z.since||z.firstPivotTime)};
+    const zStart=z=>{const m=(H.zones||[]).find(h=>act(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&!h.m5===!z.m5&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:(z.since||z.firstPivotTime)};
     const wStart=w=>{const m=(H.swings||[]).find(h=>act(h)&&h.p===w.price&&h.side===(w.side==="high"?1:-1));return m?m.start:(w.since||w.pivotTime)};
     const L=replay?{history:H,
-      zones:(H.zones||[]).filter(act).map(z=>({low:z.lo,high:z.hi,mid:(z.lo+z.hi)/2,touches:z.n,score:+(1-Math.exp(-z.n/7.163)).toFixed(2),side:z.side>0?"above":z.side<0?"below":"inside",firstPivotTime:z.from,lastPivotTime:"",since:z.from})),
+      zones:(H.zones||[]).filter(act).map(z=>({low:z.lo,high:z.hi,mid:(z.lo+z.hi)/2,touches:z.n,score:+(1-Math.exp(-z.n/7.163)).toFixed(2),side:z.side>0?"above":z.side<0?"below":"inside",firstPivotTime:z.from,lastPivotTime:"",since:z.from,m5:z.m5})),
       swings:(H.swings||[]).filter(act).map(w=>({price:w.p,side:w.side>0?"high":"low",broken:w.b,pivotTime:"",holdBars:null,since:w.from}))}:L0;
     const last=replay?DATA[RP.idx].close:P.c[P.c.length-1];const dist=p=>last?((p/last-1)*100):null;
     const zs=(L.zones||[]).map(z=>({...z,kind:z.side==="above"?"res":z.side==="below"?"sup":"in"}));
@@ -558,9 +559,9 @@ async function viewCompany(sym){
       const b=$("#rg-show");if(b)b.onclick=()=>{const n=IDX[o.from],m=IDX[o.to];$("#rng").querySelectorAll("button").forEach(x=>x.classList.remove("on"));pc.timeScale().setVisibleLogicalRange({from:n-10,to:Math.min(DATA.length+3,m+20)});redraw()}}
     else $("#rg-note").innerHTML="";
     const nz=zs.length,nw=(L.swings||[]).length;
-    $("#lg-lv").innerHTML=nz||nw||rngs.length||pv.length?`<span><i style="background:var(--bad)"></i>resistance</span><span><i style="background:var(--good)"></i>support</span>${rngs.length?`<span><i style="background:var(--accent)"></i>RT, RB: range or channel top, bottom</span>`:""}${pv.length?`<span><i style="background:var(--muted)"></i>PL: pivot line</span>`:""}<span>as of ${esc(asOf||"")}${replay?" (replay)":""}</span>`
+    $("#lg-lv").innerHTML=nz||nw||rngs.length||pv.length?`<span><i style="background:var(--bad)"></i>resistance</span><span><i style="background:var(--good)"></i>support</span>${zs.some(z=>z.m5)?`<span><i style="background:var(--m5)"></i>5m: 5-minute zone</span>`:""}${rngs.length?`<span><i style="background:var(--accent)"></i>RT, RB: range or channel top, bottom</span>`:""}${pv.length?`<span><i style="background:var(--muted)"></i>PL: pivot line</span>`:""}<span>as of ${esc(asOf||"")}${replay?" (replay)":""}</span>`
       :set==="off"&&!showR&&!showP?"":`<span>Nothing in play near this price.</span>`;
-    const rows=[...zs.map(z=>({tag:z.tag,col:z.kind==="res"?"--bad":z.kind==="sup"?"--good":"--warn",what:(z.kind==="res"?"Resistance":z.kind==="sup"?"Support":"Price in zone"),lvl:`${nf(z.low,z.low<100?2:0)}–${nf(z.high,z.high<100?2:0)}`,d:dist(z.mid),info:`${z.touches} touches · score ${z.score}`+(z.lastPivotTime?` · last ${esc(z.lastPivotTime)}`:` · shown since ${esc(z.since||"")}`)})),
+    const rows=[...zs.map(z=>({tag:z.tag,col:z.m5?"--m5":z.kind==="res"?"--bad":z.kind==="sup"?"--good":"--warn",what:(z.kind==="res"?"Resistance":z.kind==="sup"?"Support":"Price in zone")+(z.m5?" (5-minute)":""),lvl:`${nf(z.low,z.low<100?2:0)}–${nf(z.high,z.high<100?2:0)}`,d:dist(z.mid),info:`${z.touches} touches · score ${z.score}`+(z.lastPivotTime?` · last ${esc(z.lastPivotTime)}`:` · shown since ${esc(z.since||"")}`)})),
       ...(L.swings||[]).map(w=>({tag:w.side==="high"?"SH":"SL",col:w.side==="high"?"--bad":"--good",what:(w.side==="high"?"Swing high":"Swing low")+(w.broken?" (broken)":""),lvl:nf(w.price,w.price<100?2:0),d:dist(w.price),info:w.holdBars==null?`shown since ${esc(w.since||"")}`:`${esc(w.pivotTime||"")} · held ${w.holdBars} days`})),
       ...rngs.filter(({a})=>a.end==null||at-a.end<=20).flatMap(({o,a})=>{const f=(x,y)=>nf(x+a.move,last<100?2:0)+"–"+nf(y+a.move,last<100?2:0),st=a.st,cl=DATA[a.end??at].close,
         what=a.end==null?RNAME[o.kind]:`${RNAME[o.kind]} (${o.why==="expiry"?"expired":cl>st[2]+a.move?"broke up":"broke down"} ${esc(o.to)})`,inf=`since ${esc(o.from)} · found ${esc(o.found)}`;
@@ -574,7 +575,7 @@ async function viewCompany(sym){
     if(k!==key){const first=!key;key=k;if(!first)drawLevels()}requestAnimationFrame(watch)};requestAnimationFrame(watch)}
   pc.timeScale().subscribeVisibleLogicalRangeChange(redraw);
   try{new ResizeObserver(redraw).observe($("#ch-price"))}catch(e){}
-  {const K="his.lv",el={set:$("#lvset"),ranges:$("#lvrange"),pivots:$("#lvpivot")};const v=levelSettings();
+  {const K="his.levels",el={set:$("#lvset"),ranges:$("#lvrange"),pivots:$("#lvpivot")};const v=levelSettings();
     el.set.value=v.set;el.ranges.checked=v.ranges;el.pivots.checked=v.pivots;$("#lvhist").onchange=redraw;
     Object.values(el).forEach(x=>x.onchange=()=>{try{localStorage.setItem(K,JSON.stringify({set:el.set.value,ranges:el.ranges.checked,pivots:el.pivots.checked}))}catch(e){}redraw()})}
   const ts=pc.timeScale(),rpEl=$("#rp");
@@ -1372,7 +1373,7 @@ function levelChart(el,c,mark,opt={}){
   pl.setData(D);
   if(mark&&IDX[mark.date]!=null)pl.setMarkers([{time:mark.date,position:mark.dir>=0?"belowBar":"aboveBar",color:css(mark.color||"--accent"),shape:mark.dir>=0?"arrowUp":"arrowDown",text:mark.text||"news"}]);
   const on=x=>x.from<=asOf&&x.to>=asOf;
-  const zStart=z=>{const m=z.kind==="set"?null:H.zones.find(h=>on(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:z.firstPivotTime};
+  const zStart=z=>{const m=z.kind==="set"?null:H.zones.find(h=>on(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&!h.m5===!z.m5&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:z.firstPivotTime};
   const wStart=w=>{const m=H.swings.find(h=>on(h)&&h.p===w.price&&h.side===(w.side==="high"?1:-1));return m?m.start:w.pivotTime};
   // in the short view a level starts at the turn that formed it, so one confirmed only today is still wide enough to see
   const t0=(f,p)=>opt.bars&&p&&(!f||p<f)?p:f;
@@ -1448,10 +1449,13 @@ async function viewSurprises(){
 }
 
 // the levels of one set; with no 5-minute zone near the price, the daily zones stand in
-function levelSet(LV,set){const L=LV[set]||{zones:[],swings:[]},d=LV.daily||{};if(set!=="given"||(L.zones||[]).length||!(d.zones||[]).length)return L;
+// "both": the daily zones and swing levels, plus the 5-minute zones (m5) that do not sit on a daily one
+function levelSet(LV,set){if(set==="both"){const d=LV.daily||{},g=LV.given||{},m5=z=>({...z,m5:true}),dz=d.zones||[],dh=d.history||{};
+    return{...d,zones:[...dz,...(g.zones||[]).filter(z=>!dz.some(q=>q.low<=z.high&&q.high>=z.low)).map(m5)],swings:d.swings||[],history:{zones:[...(dh.zones||[]),...((g.history||{}).zones||[]).map(m5)],swings:dh.swings||[]}}}
+  const L=LV[set]||{zones:[],swings:[]},d=LV.daily||{};if(set!=="given"||(L.zones||[]).length||!(d.zones||[]).length)return L;
   return{...L,zones:d.zones,history:{zones:(d.history||{}).zones||[],swings:(L.history||{}).swings||[]},daily:true}}
 // what the Company chart is set to show, kept on this device
-function levelSettings(){let v={set:"given",ranges:true,pivots:true};try{v={...v,...JSON.parse(localStorage.getItem("his.lv")||"{}")}}catch(e){}return v}
+function levelSettings(){let v={set:"both",ranges:true,pivots:true};try{const g=k=>JSON.parse(localStorage.getItem(k)||"{}"),o=g("his.lv");delete o.set;v={...v,...o,...g("his.levels")}}catch(e){}return v}
 
 /* ================= RANGES: stocks in a range or channel, or just out of one ================= */
 async function viewRanges(){
@@ -1475,7 +1479,7 @@ async function viewRanges(){
       <p class="note" style="margin:8px 0 0">${x.to?"When it ended: top":"Top"} ₹${f(x,x.top[0])}–${f(x,x.top[1])}${x.to?"":gap(x,x.top)}, bottom ₹${f(x,x.bottom[0])}–${f(x,x.bottom[1])}${x.to?"":gap(x,x.bottom)}. Since ${esc(dayName(x.from))}${x.from.slice(0,4)!==(D.as_of||"").slice(0,4)?" "+x.from.slice(0,4):""}.</p></article>`).join("")||'<div class="empty">No stock matches right now.</div>';
     io=new IntersectionObserver(es=>es.forEach(async e=>{const el=e.target;if(!e.isIntersecting){dropChart(el);return}if(el._pc)return;const x=L[+el.dataset.i];
       let c;try{c=await company(x.symbol)}catch(_){el.innerHTML='<div class="empty">Chart not available.</div>';return}
-      if(!el.isConnected||el._pc)return;const n=candleData(c.price).length-(candleIndex(c.price)[x.from]??0);$(".rg-lv",el.parentElement).innerHTML=levelChart(el,c,null,{bars:Math.max(40,n+10),range:x,set:LS.set==="off"?"given":LS.set,pivots:LS.pivots})}),{rootMargin:"300px"});
+      if(!el.isConnected||el._pc)return;const n=candleData(c.price).length-(candleIndex(c.price)[x.from]??0);$(".rg-lv",el.parentElement).innerHTML=levelChart(el,c,null,{bars:Math.max(40,n+10),range:x,set:LS.set==="off"?"both":LS.set,pivots:LS.pivots})}),{rootMargin:"300px"});
     document.querySelectorAll(".rg-c").forEach(e=>io.observe(e));
     document.querySelectorAll(".rg-c,.rg-fs").forEach(e=>e.onclick=()=>{const i=+e.dataset.i,x=L[i];S.setupNav={list:L.map(y=>({sym:y.symbol,range:y,dir:y.to?(y.out==="up"?1:-1):0,label:y.to?"Broke "+y.out:RNAME[y.kind]})),i};
       S.focusRange=x;S.keepFs=S.fsBack=true;goCompany(x.symbol)})};
