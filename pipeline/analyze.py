@@ -532,6 +532,29 @@ def verdict(c: dict, sec: dict, reg: dict) -> dict:
     return {"label": label, "score": score, "reasons": reasons, "signals": len(parts), "parts": parts}
 
 
+def range_list(companies: dict, ended_within=20) -> dict:
+    """Stocks in a range or channel at the last candle, or that left one in the last ``ended_within`` candles."""
+    rows, latest = [], max((c["price"]["t"][-1] for c in companies.values() if c["price"]["t"]), default=None)
+    for sym, c in companies.items():
+        t = c["price"]["t"]
+        if not t or t[-1] != latest:
+            continue
+        idx, close = {d: i for i, d in enumerate(t)}, c["price"]["c"][-1]
+        for o in c["levels"].get("ranges", []):
+            end = idx[o["to"]] if o["to"] else len(t) - 1
+            if len(t) - 1 - end > ended_within:
+                continue
+            step = o["steps"][-1]
+            move = o["slope"] * (end - idx[o["found"]])
+            b = [round(x + move, 2) for x in step[1:]]
+            price = c["price"]["c"][end]
+            out = None if o["why"] != "break" else "up" if price > b[1] else "down"
+            rows.append({"symbol": sym, "name": c["name"], "kind": o["kind"], "from": o["from"], "found": o["found"], "to": o["to"],
+                         "out": out, "top": b[:2], "bottom": b[2:], "close": close,
+                         "pos": round((price - b[2]) / (b[1] - b[2]), 3)})
+    return {"as_of": latest, "rows": rows}
+
+
 def build_all(universe: list[dict]):
     events_by_sym = defaultdict(list)
     for kind in ("announcements", "results", "board_meetings"):
@@ -625,6 +648,7 @@ def build_all(universe: list[dict]):
             "next_earnings": (c["estimates"].get("next_earnings") or [None])[0] if isinstance(c["estimates"].get("next_earnings"), list) else c["estimates"].get("next_earnings"),
         })
     write_json(SITE_DATA / "summary.json", summary)
+    write_json(SITE_DATA / "ranges.json", range_list(companies))
     # ----- setups: candle patterns at levels, across the universe, with a backtest
     all_setups, recent = [], []
     dates = sorted({s["date"] for c in companies.values() for s in c.get("setups", [])})
