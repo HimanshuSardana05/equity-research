@@ -534,8 +534,9 @@ async function viewCompany(sym){
       if(JSON.stringify(nv)!==JSON.stringify(LVR)){LVR=nv;pc.priceScale("right").applyOptions({autoScale:true})}}
     const W=paintLevels({pc,pl,host:$("#ch-price"),zl,tl:$("#ztags"),zs,swings:L.swings||[],last,zStart,wStart,IDX,plines});
     const at=IDX[asOf],past=$("#lvhist").checked;
-    // ranges and channels: the live ones and any that ended in the last 20 candles; all of them with history on
-    const rngs=showR&&at!=null?(LV.ranges||[]).map(o=>({o,a:rangeAt(o,at,IDX)})).filter(({a})=>a&&(past||a.end==null||at-a.end<=20)):[];
+    // ranges and channels: the live ones, any that ended in the last 20 candles, and always the latest; all of them with history on
+    let rngs=showR&&at!=null?(LV.ranges||[]).map(o=>({o,a:rangeAt(o,at,IDX)})).filter(({a})=>a):[];
+    {const le=Math.max(...rngs.map(({a})=>a.end??at));if(!past)rngs=rngs.filter(({a})=>a.end==null||at-a.end<=20||a.end===le)}
     if(rngs.length)paintRanges({pc,pl,zl,W,list:rngs.map(x=>x.o),IDX,at});
     const pv=showP?(LV.pivot_lines||[]).filter(act):[];
     pv.forEach(x=>plines.push(pl.createPriceLine({price:x.p,color:css("--muted"),lineWidth:1,lineStyle:1,axisLabelVisible:false,title:""})));
@@ -550,9 +551,9 @@ async function viewCompany(sym){
         const el=document.createElement("div");el.className="sw"+(w.b?" b":"");const l=Math.max(0,x1-bs/2),r=Math.min(Wd,x2+bs/2);
         el.style.cssText=`left:${l}px;width:${Math.max(2,r-l)}px;top:${y-1}px;border-color:var(${w.side>0?"--bad":"--good"})`;frag.appendChild(el)});
       zl.insertBefore(frag,zl.firstChild)}
-    if(showR&&!rngs.some(({a})=>a.end==null)&&!replay&&at!=null){const o=(LV.ranges||[]).filter(x=>x.to).sort((a,b)=>a.to<b.to?1:-1)[0],shown=o&&rngs.some(x=>x.o===o);
+    if(showR&&!rngs.some(({a})=>a.end==null)&&!replay&&at!=null){const o=(LV.ranges||[]).filter(x=>x.to).sort((a,b)=>a.to<b.to?1:-1)[0],shown=o&&IDX[o.to]>pc.timeScale().getVisibleLogicalRange()?.from+5;
       $("#rg-note").innerHTML=o?`Not in a range or channel now. The last was a ${RNAME[o.kind].toLowerCase()} that ended on ${esc(o.to)}.${shown?"":` <button id="rg-show">Show it</button>`}`:"No range or channel found in the last three years.";
-      const b=$("#rg-show");if(b)b.onclick=()=>{$("#lvhist").checked=true;const n=IDX[o.from],m=IDX[o.to];$("#rng").querySelectorAll("button").forEach(x=>x.classList.remove("on"));pc.timeScale().setVisibleLogicalRange({from:n-10,to:Math.min(DATA.length+3,m+20)});redraw()}}
+      const b=$("#rg-show");if(b)b.onclick=()=>{const n=IDX[o.from],m=IDX[o.to];$("#rng").querySelectorAll("button").forEach(x=>x.classList.remove("on"));pc.timeScale().setVisibleLogicalRange({from:n-10,to:Math.min(DATA.length+3,m+20)});redraw()}}
     else $("#rg-note").innerHTML="";
     const nz=zs.length,nw=(L.swings||[]).length;
     $("#lg-lv").innerHTML=nz||nw||rngs.length||pv.length?`<span><i style="background:var(--bad)"></i>resistance</span><span><i style="background:var(--good)"></i>support</span>${rngs.length?`<span><i style="background:var(--accent)"></i>RT, RB: range or channel top, bottom</span>`:""}${pv.length?`<span><i style="background:var(--muted)"></i>PL: pivot line</span>`:""}<span>as of ${esc(asOf||"")}${replay?" (replay)":""}</span>`

@@ -26,7 +26,7 @@ from statistics import median
 import numpy as np
 
 from common import ROOT, SITE_DATA, write_json
-from levels import DailyLevelIndicator, _candles, _without_bar
+from levels import DailyLevelIndicator, _candles, _without_bar, structures_for
 from prices import provisional_date
 
 BARS = 520            # candles analysed (about two years); stats use the last year and both years
@@ -299,6 +299,18 @@ def segments(maps, dates):
     return [[s["lo"], s["hi"], s["s"], s["e"], s["n"]] for s in segs]
 
 
+def ranges_on(p, ranges, n):
+    """The live range or channel, those that ended in the last 20 candles, and always the latest one, for the chart:
+    kind, slope and its bands at candle ``id``, with start, end and id as candle positions in the last ``n``."""
+    days = p.index.strftime("%Y-%m-%d").tolist()
+    pos = {d: i - (len(days) - n) for i, d in enumerate(days)}
+    out = [{"kind": o["kind"], "slope": o["slope"], "s": pos[o["from"]], "id": pos[o["found"]],
+            "e": pos[o["to"]] if o["to"] else n - 1, "live": not o["to"], "to": o["to"],
+            "top": o["steps"][-1][1:3], "bottom": o["steps"][-1][3:]} for o in ranges]
+    last = max((o["e"] for o in out), default=None)
+    return [o for o in out if o["live"] or n - 1 - o["e"] <= 20 or o["e"] == last]
+
+
 def analyse(sym):
     from prices import load_prices
     p = load_prices(sym)
@@ -330,6 +342,11 @@ def analyse(sym):
               "zones": segments(maps, dates), "events": ev,
               "legs": [{"d": g["d"], "n": g["n"], "s": g["s"], "e": g["e"]} for g in legs],
               "y1": s1, "y2": s2, "now": st, "year_start": max(0, n - YEAR)}
+    try:
+        q = p.dropna(subset=["open", "high", "low", "close"])
+        detail["ranges"] = ranges_on(q, structures_for(sym, p)["ranges"], n)
+    except Exception as e:  # the zones are the point of this page
+        print("zones ranges fail", sym, repr(e)[:200], flush=True)
     write_json(OUT / f"{sym.replace('&', '_')}.json", detail)
     return sym, {"y1": s1, "y2": s2, "now": st, "close": round(float(c[-1]), 2)}
 
