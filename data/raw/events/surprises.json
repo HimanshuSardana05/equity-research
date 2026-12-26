@@ -5,8 +5,8 @@
   "industry": "Chemicals",
   "date": "2026-12-24",
   "ret": 0.1489,
-  "market": -0.0081,
-  "z": 7.2385,
+  "market": -0.008,
+  "z": 7.2321,
   "volx": 157.6577,
   "close": 662.4,
   "state": "traded",
@@ -54,8 +54,8 @@
   "industry": "Services",
   "date": "2026-12-24",
   "ret": 0.0625,
-  "market": -0.0081,
-  "z": 3.7864,
+  "market": -0.008,
+  "z": 3.779,
   "volx": 160.2408,
   "close": 51.33,
   "state": "traded",
@@ -98,13 +98,62 @@
   ]
  },
  {
+  "symbol": "BOSCHLTD",
+  "name": "Bosch Ltd.",
+  "industry": "Automobile and Auto Components",
+  "date": "2026-12-24",
+  "ret": -0.1131,
+  "market": -0.008,
+  "z": -3.2268,
+  "volx": 5.4375,
+  "close": 2900.0,
+  "state": "traded",
+  "type": "capital",
+  "score": 53,
+  "parts": {
+   "price": 22,
+   "volume": 16,
+   "buzz": 3,
+   "event": 12
+  },
+  "news_n": 11,
+  "news_usual": 8.4,
+  "record": "biggest one-day fall since 23 Mar 2020",
+  "links": [
+   {
+    "t": "Bosch crashes 12% after hitting record high yesterday following split, bonus issue; why is the auto stock...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYXlJWWJOYS1scTh2Y2VBWE1JT25TYktoZ0NSOEx0TmMxMDVnT1o0blhJMjlmU2R0bUlxSUUtS2JnNGUxM1p1U3EzNURIRVo5aDNOcXFhWllFWTRsckFUQi04U2FTWXVjVm04azhmaXJWdWFCLV9oMTFaWk1UaExBSnVxazgyNXZxSEpDQVFnektjeldTWlRJNmlIamI1dGxJa3dTN2EtOGdhc0ZzeUV5b2ktN2xYb2lMUWZPN193ZXdKQ2pjRTNCZ1RMd01TUXluXzdqbEhTaUEtdnFKeWxXWHJJa0xfS3cweHo2aExZb2JxSDFYZ1h5MmVzOWdjMnNsczJFZjdxVkHSAY4CQVVfeXFMT0ctcEtlRG9wd3RQY2N3akVTUDZmMDBfMEt2WlctOTQxbVJYUlN5ZGtCVzl0RFpRQ3VCM2ZCN182SXlSNzQwdDVyMTMwMXJWbUlscGNUYWpCMnVwVmhoTkc5eEQ1aWtiRDJSajRkVUI2WjNuRjg4Zk1kV3FrNDNpbWxNYkt5VkdtOG1hTHZEemVXamVzTXVzbnJGd2ZuaU1Sci1jcjAxRVI2cFNSekc5OEdCRGRPUVoyZDJ1N2FJQS1Bc3FTR01jYkhSV3lpc1V4VTZvQUhMVFJrV052dTBveGo3d2plMmZJeTc0VERZcEZhdFhTWGNhVmtCbTZKeHNWMnoxUXJOVUg1czlKY193?oc=5",
+    "at": "2026-12-24T13:54"
+   },
+   {
+    "t": "Bosch shares tumble 8% as investors book profits after stock split, bonus-led rally",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcHhKc0dBTXduOFRXN2lfYzh2bGJiRW1YMkJlMk54NFhoRkdaSjlTNm9xX1J3cTR2XzFGMm55OHItY2MzWTVQeERVRGdvLVpVdVlmeHlDcUFaX3ZOX2RIbmNKekhTa0h0Mm56TU9GaE4wMmxGU2xXUTJpWS1xTW5aQl9HdlUwMmFQQzRUX2VaSWFQbHFIRzVYTjhNRENOX1BWb3l2dUxsRDFLZ1d1eXJqZFRuZ1NGWmw3ZGhLNE1SaHBTUm9DOFZ3emJ6ZkJSWDNtemtnLUs0MzBWNEVFZXN4VXBfbGZvQy16VWxZ0gHwAUFVX3lxTE5mRVlVSWNPMW1uWE1qaWZ2NGUyWk5EdU1RVTN5LUdickE1OE9wdW9ZcnAtWXVOSnVqZzJHTW9zU29ocVhyR0ZVaTdHTG1YaTNEWXJMZkd5WW1ZMjU1bmhlYzI4amZXR2JjdW5TNExkdExlb0g2WGhtdDdQV1A3VVJNSkxJVDJsdkN4X1NTNjJwbFBKOUpGeThTMlpuREFlc3FzTzRYS1J5WTBBcU56TzZ5aDFBSUFYUGpaUVJvYXR4TnJNa3M3TlA5QjBBTlNRZmxtdmtScFJJaG1XNHBIZE5VWE1LUXZmVzZnbGN0U2duVw?oc=5",
+    "at": "2026-12-24T10:38"
+   },
+   {
+    "t": "Indian Auto Stocks Extend Losses as Bosch Plunges 8.72% and Global Interest Rate Concerns Hit Market Sentiment",
+    "src": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVUI0cmdLMnM5QkFCVGNkQjZmQ2ZEOHJRZ0E5QURJSlcySHl6dEltWTktSHFtQllNdlVNRzlsaGVGSm1QNElXOUxjclV3U2UtT2U3TW1ETFVYWndmckl6UkVfeVVOd0RNSTg4bFZSRmVfR3dtc3liZjhfOHhtSXZlaUl3WFg5T3NTUEowbGdGOVVwYVdieUROMnlmZ2x2dHBNUWszS01fV1NVLUZmWjVKSUpleHZzSjJWOXh1U0YxdjNtVkYxdjA3djFHSGxVT1Q0enV1T3dMV2NrZlhVbTB6Ng?oc=5",
+    "at": "2026-12-24T15:59"
+   },
+   {
+    "t": "Bosch share price slips 11% on huge volume after 34% rally in one month",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanUyUmgzcmJDQTN1MlRhNG9KLWp6SHA1UlFCMXBYV1BlNklaUnIyamQ3ZkQ3NzVuc1FJSnEwQVlGeEYyUnZYRXdIb0JuQVBISXRhREJ5MmZaM0UzSEhJeVpwRlVMRDh4bHg4VjNZZXhSVWI1TW1rNlhNR3lBbHBja1hTc0QwbjRfZkNuSmxxRXdnT1kzVTF3aUJncjdkUkRFUXMtN0ZDVWpaNVQxS2JfOUp0eVR3MnRSdmdxa1B2a1FZLURWbUJqZTBLS3BvTlJIRFJ0a0ZB0gHbAUFVX3lxTE5ieDdFNGdFY180ZzhFWS1iTmRrNXVSVUlWWEJJRHpHTHZjMHFLaFo3bHIwR2FkSmF2OHYxNklYZkV3ZHd3R0Yzc1lRMGIySkdwNzh2czJwbmJjSVpVWHR3R284ZHJ3WEZLUnhvNGRZRG9EQ1VFQ2FXUzNTQ2dqRXRUNXV1Sm5USTJtUlRzMEpQeVR4SGNqbHpWcmRNeEJIcXg5X19lOVhrUDVJU1l4RGdoYUJPbzlJR01Sd1BNQkJoVFFadTc1X1NCYXBTWkEzLW9jYVQ2aVMybE1zSQ?oc=5",
+    "at": "2026-12-24T13:53"
+   }
+  ]
+ },
+ {
   "symbol": "SJVN",
   "name": "SJVN Ltd.",
   "industry": "Power",
   "date": "2026-12-24",
   "ret": -0.0803,
-  "market": -0.0081,
-  "z": -2.0607,
+  "market": -0.008,
+  "z": -2.0647,
   "volx": 14.7182,
   "close": 62.2,
   "state": "traded",
@@ -152,8 +201,8 @@
   "industry": "Automobile and Auto Components",
   "date": "2026-12-23",
   "ret": 0.1999,
-  "market": 0.0033,
-  "z": 12.1742,
+  "market": 0.0039,
+  "z": 12.1406,
   "volx": 71.5906,
   "close": 492.45,
   "state": "traded",
@@ -201,8 +250,8 @@
   "industry": "Automobile and Auto Components",
   "date": "2026-12-23",
   "ret": 0.148,
-  "market": 0.0033,
-  "z": 6.6504,
+  "market": 0.0039,
+  "z": 6.6254,
   "volx": 64.6543,
   "close": 1029.4,
   "state": "traded",
@@ -245,20 +294,69 @@
   ]
  },
  {
+  "symbol": "BOSCHLTD",
+  "name": "Bosch Ltd.",
+  "industry": "Automobile and Auto Components",
+  "date": "2026-12-23",
+  "ret": 0.1948,
+  "market": 0.0039,
+  "z": 9.0325,
+  "volx": 6.0622,
+  "close": 3270.0,
+  "state": "traded",
+  "type": "capital",
+  "score": 89,
+  "parts": {
+   "price": 40,
+   "volume": 17,
+   "buzz": 20,
+   "event": 12
+  },
+  "news_n": 24,
+  "news_usual": 1.9,
+  "record": "biggest one-day gain since 28 Jul 2005",
+  "links": [
+   {
+    "t": "Bosch shares rally up to 19% to hit record high after 1:5 stock split, 3:1 bonus issue",
+    "src": "Fortune India",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1NPNG5QdDFwNHVVN18ybkp1d29oYUMwRHZxdnl3ZEhPRFUyYmlVbHBUeWVtY0pjdVFmYl9ncEd4cDJpc1J4Wi1iOFFxcWw3OFh4ZU1PNl9LcDdoUGVXUlViN1hsSWlzWGZQQ1JQX19nVmtyYUgtSmNWX3o5MGk4aWQ3MmlVdjJETWVOaTQ1b2drcGt5bklPOU5RVV8xRjZJNGtVdE5CalBJY1lrLWNMenoyWGxsQUs3UlpxZTFKR2tiWjFY0gHSAUFVX3lxTE54Skh3WGY5TDNlZUFSXzNNekNadjFyWG9qLWJZcUVWdmJfTzYtdU9RZy10cU9qTDVBczdEanAwVTN3cG9nZ1dKa0dsUTU1UXJSTGxRcjA4TE90Y3RfMThlMWtoSXZNQXZaSU9nV1VIRUtKREhMcUp1VXdSZXFqVkZvNnFtekh4aTdlUXR2MDdwaEJCTExMbmgyV2tsc1JiY09fUDZoMU1TMW9IbzFqNjVmZXRHYXhDeW8xWE9zMWVqVHNfbEI4ZEJMR2pOVWJTaV9qQQ?oc=5",
+    "at": "2026-12-23T15:47"
+   },
+   {
+    "t": "Bosch shares rally 12% after stock split, bonus issue come into effect for appliance maker",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUzNxVnFsSldNMnltSTFJNGxVaTlkeFlBb19qQjJwUDhiUGRobjQ3YlhlSy1zeHBvQU5TakJNMWFFM25DdEkweEJSY2RnVmZuVXpLTTZVMkZ5bzlZdFJRanRxU1E1Ym1QU2d2LTJVNjlNYUUza0h3Rmw0aEh2NmF1ejZ1OWdCa3R2dGdhQV9adWhnUVFmWkthQVhUdkJsU0xEYnVTcmFldFNVRTZaMHd4eTZRcG1EUVF0UzF0SGNPNElxcS1CQlNJYXVwLV9vRnRaY1pQLThYRFNFSVIyWlFvWkJ2RHd4alpFQ0FXUjUzdjN3LTlo0gH6AUFVX3lxTE1MajJxRmdNaTNjNkh1S251WmRDMFlXZ3hfX1BTY0ZPSFo1VWhwN3hOMDQ4bDdnWFNPTDJRa3FzRVNGVzc4aFlrckV6T3Jjbmg5Vm9CTDNaMDZLV2pFV3hHbUdPbzJGOUh3a1FMS3MtdVVaTmdSYXRQUHVMaDl3UEJvR2NPOC1sQWlIeHl5T21ZWTExaFhXRkpfTG43N0JCY3JDMHRBY0NLamRURHBGbFZEUDZhcDZpeXBGYWdhb0VEb0tuY0xsVi1Ha21zcEdJWFUtX1lnbGw1a3BFWDdOTmhkd3dtQlVUVG9yb25VYVJ2M19EV28ybmRyaEE?oc=5",
+    "at": "2026-12-23T12:50"
+   },
+   {
+    "t": "Bosch Share Price Hits 52-Week High After Split and Bonus Issue",
+    "src": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVncxWExxVDRYOHIteHhNMWxpR3VWYkhUREQ0VzZDNHN0TGZnZHQwcTFWeUNPaGZ1aXdaS1ZoSVRUemdLZnFRMEUzVURNeEE3UERtSlZHT3M4aDE0dWZOZkZLTjlrdFlnZVNPLUtfeHF3WjgxWG0weTFWM3kxYy1od3NiQm1jN1l2Z0NXZ1NLTFB5ZWpycUdjMFpTUENINmZJZ2EweTlmN0Z2ZVFSOWZnNzdId256cHlx?oc=5",
+    "at": "2026-12-23T13:05"
+   },
+   {
+    "t": "Bosch Shares Surge 12% on Stock Split and Bonus Ex-Date",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2NtR2wxaUJBWUpwWkI5Mko5VlhzMk14TFRqQnU3NE56QjNkOEY2YVZVYm5oUHBwNUxnNWNzRGlKWWdrUVdMYjJuS1BxMWVfTWhEU2p4N0ZmajF5REliekRoQ29OVjd4eWp0RmVsdDBBcFNGUnVwa3RMTnItZG5wZkd2QmhGbjgxYmVPdA?oc=5",
+    "at": "2026-12-23T11:36"
+   }
+  ]
+ },
+ {
   "symbol": "IREDA",
   "name": "Indian Renewable Energy Development Agency Ltd.",
   "industry": "Financial Services",
   "date": "2026-12-23",
   "ret": 0.0634,
-  "market": 0.0033,
-  "z": 2.462,
+  "market": 0.0039,
+  "z": 2.4398,
   "volx": 18.6098,
   "close": 116.74,
   "state": "traded",
   "type": "policy",
-  "score": 70,
+  "score": 69,
   "parts": {
-   "price": 15,
+   "price": 14,
    "volume": 20,
    "buzz": 20,
    "event": 15
@@ -299,8 +397,8 @@
   "industry": "Financial Services",
   "date": "2026-12-23",
   "ret": 0.1342,
-  "market": 0.0033,
-  "z": 4.3815,
+  "market": 0.0039,
+  "z": 4.3634,
   "volx": 16.2006,
   "close": 225.76,
   "state": "traded",
@@ -342,8 +440,8 @@
   "industry": "Services",
   "date": "2026-12-23",
   "ret": -0.0616,
-  "market": 0.0033,
-  "z": -2.0649,
+  "market": 0.0039,
+  "z": -2.0821,
   "volx": 10.7604,
   "close": 218.51,
   "state": "traded",
@@ -380,7 +478,7 @@
   "date": "2026-12-22",
   "ret": 0.1998,
   "market": -0.0086,
-  "z": 9.4068,
+  "z": 9.4056,
   "volx": 115.6325,
   "close": 63.82,
   "state": "traded",
@@ -429,7 +527,7 @@
   "date": "2026-12-22",
   "ret": 0.1287,
   "market": -0.0086,
-  "z": 5.2175,
+  "z": 5.2166,
   "volx": 74.6063,
   "close": 232.86,
   "state": "traded",
@@ -472,7 +570,7 @@
   "date": "2026-12-22",
   "ret": -0.1649,
   "market": -0.0086,
-  "z": -7.3593,
+  "z": -7.3605,
   "volx": 5.1567,
   "close": 199.04,
   "state": "traded",
@@ -521,7 +619,7 @@
   "date": "2026-12-22",
   "ret": 0.0421,
   "market": -0.0086,
-  "z": 2.907,
+  "z": 2.9055,
   "volx": 43.1,
   "close": 29.43,
   "state": "traded",
@@ -570,7 +668,7 @@
   "date": "2026-12-22",
   "ret": 0.063,
   "market": -0.0086,
-  "z": 2.7085,
+  "z": 2.7075,
   "volx": 2.9959,
   "close": 2860.0,
   "state": "traded",
@@ -619,7 +717,7 @@
   "date": "2026-12-22",
   "ret": -0.0626,
   "market": -0.0086,
-  "z": -2.8513,
+  "z": -2.8527,
   "volx": 1.854,
   "close": 1350.5,
   "state": "traded",
@@ -661,8 +759,8 @@
   "industry": "Automobile and Auto Components",
   "date": "2026-12-21",
   "ret": 0.1546,
-  "market": -0.0102,
-  "z": 7.3515,
+  "market": -0.0101,
+  "z": 7.3485,
   "volx": 64.1879,
   "close": 279.67,
   "state": "traded",
@@ -710,8 +808,8 @@
   "industry": "Information Technology",
   "date": "2026-12-21",
   "ret": 0.0944,
-  "market": -0.0102,
-  "z": 4.2474,
+  "market": -0.0101,
+  "z": 4.2446,
   "volx": 27.873,
   "close": 1581.3,
   "state": "traded",
@@ -759,8 +857,8 @@
   "industry": "Financial Services",
   "date": "2026-12-21",
   "ret": -0.124,
-  "market": -0.0102,
-  "z": -3.9974,
+  "market": -0.0101,
+  "z": -3.9998,
   "volx": 8.263,
   "close": 458.3,
   "state": "traded",
@@ -802,8 +900,8 @@
   "industry": "Healthcare",
   "date": "2026-12-21",
   "ret": -0.0654,
-  "market": -0.0102,
-  "z": -3.1709,
+  "market": -0.0101,
+  "z": -3.1748,
   "volx": 18.1668,
   "close": 1977.5,
   "state": "traded",
@@ -857,8 +955,8 @@
   "industry": "Chemicals",
   "date": "2026-12-21",
   "ret": 0.0497,
-  "market": -0.0102,
-  "z": 3.2229,
+  "market": -0.0101,
+  "z": 3.2192,
   "volx": 5.7189,
   "close": 4181.2,
   "state": "traded",
@@ -900,8 +998,8 @@
   "industry": "Capital Goods",
   "date": "2026-12-21",
   "ret": 0.0361,
-  "market": -0.0102,
-  "z": 2.8161,
+  "market": -0.0101,
+  "z": 2.812,
   "volx": 5.6495,
   "close": 5762.5,
   "state": "traded",
@@ -949,8 +1047,8 @@
   "industry": "Oil Gas & Consumable Fuels",
   "date": "2026-12-21",
   "ret": -0.0768,
-  "market": -0.0102,
-  "z": -2.5377,
+  "market": -0.0101,
+  "z": -2.5402,
   "volx": 6.1896,
   "close": 24.63,
   "state": "traded",
@@ -992,8 +1090,8 @@
   "industry": "Metals & Mining",
   "date": "2026-12-21",
   "ret": -0.0503,
-  "market": -0.0102,
-  "z": -2.0817,
+  "market": -0.0101,
+  "z": -2.0852,
   "volx": 55.2005,
   "close": 2265.8,
   "state": "traded",
@@ -1041,8 +1139,8 @@
   "industry": "Capital Goods",
   "date": "2026-12-21",
   "ret": 0.0533,
-  "market": -0.0102,
-  "z": 2.4109,
+  "market": -0.0101,
+  "z": 2.4084,
   "volx": 5.973,
   "close": 2864.8,
   "state": "traded",
@@ -1085,62 +1183,13 @@
   ]
  },
  {
-  "symbol": "LGEINDIA",
-  "name": "LG Electronics India Ltd.",
-  "industry": "Consumer Durables",
-  "date": "2026-12-21",
-  "ret": -0.0678,
-  "market": -0.0102,
-  "z": -3.4878,
-  "volx": 5.5728,
-  "close": 1664.6,
-  "state": "traded",
-  "type": "other",
-  "score": 61,
-  "parts": {
-   "price": 25,
-   "volume": 17,
-   "buzz": 14,
-   "event": 5
-  },
-  "news_n": 9,
-  "news_usual": 2.1,
-  "record": "biggest one-day fall in its price history",
-  "links": [
-   {
-    "t": "LG Electronics India shares see biggest fall since IPO, tumble over 8% on Monday. Here's why",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOalg2M0d0ZXgzZ1FTVENOQTVXWi1xMHRTQ01SeXkycDU1TGFrYU0xNFoxc3lMX3FWY2xNeERoallMOEZabmZUQWRLQVloRE5zdjU1cWwtZk9KVUpERVZMaGJEU2Z6d0FBSDdOWVB1Ymd2dGdjZTUzMlpxbTFBQ3J4dFFnc3ZKdDVHYTZacjkwY051dm85cGl2LWF1MEZDTlg2bF94NWdWSHoyMW91ZTlEMi0tVFhUUXNkVTZZcHJSQ1Q0ejdaWVBIUXQzWVBxY1lta01UU2RZaXNHbkstaWhTd1N3WkVrZjdRcWdmUVdYLS16eGpF0gH6AUFVX3lxTE4zRERaRlkzeGljZmNVT0RVTmJMcXVCaEtTQzlKUlBWanR5THFTUUcxd2JhT2RpS2NvTTNoSXF2VjVNV1pyUTNramloVng2c3c0YmlUY3lFamlCUm5rU2xqUUMzbjdUcXpHazhxcHp3VVhWbmFVYzE3alBQMUQxcFR0Xzd6UlVNOTFwU1hBeG5sM3A4ZFo4UTlQR21KX3ZOZmo1T0tBbkU2UThXUk5LRXZYVTJmQ3RMRy1Md2FwU1JNRmI1RVdsdDRua3JXNmhVaXY1eV9udVJJWTBvR1U2Mzdfa1hyUnM1ZDdqWDJYTVFqOXRmNE5CZWk1SVE?oc=5",
-    "at": "2026-12-21T14:44"
-   },
-   {
-    "t": "LG Electronics India shares tumble nearly 8% as copper costs",
-    "src": "NewsBytes",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUMzcDVySXpEYkZkNlJHYmhKdk0xQWxMTUpPbS0teFhYZUllU2VuQWlpZk1SSXBZeGxrS1dOSE5FdFJ2ak5JX0cxVmh0NnZJWWR0OWFhR0dhSUxxdGJ2djdRam5VeG1lcENrT3VDWUJUZHJwN2sxWklYa2V3QzNNbE1qTWY0UzJMc0RxdlYxejVvaTNTbUR4aUR0RXNZd2UyeWVlV3VkNFpnYU0?oc=5",
-    "at": "2026-12-21T12:54"
-   },
-   {
-    "t": "LG Electronics India shares fall 8% in biggest 1 day decline | Copper prices rose 1.9% in London on Monday | Inshorts",
-    "src": "Inshorts",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGVSSlNTakR2eWx3aURSLUZiMFVoRFF1LXJpUmtiRjFILXluZkVwcHlZc3Q3RUpiQXhTRVJBLUpfV3F5WlY0YTl6Q0ZwYUZuTG5oZG1lUl8tSnVCdkRIem1ydFo1UDBkcGJ1RjRjb3VVcjBxWDJBYjJYY2k3aWVSd0VpTV8yTEVveHNadE85eWUxckZSams0QzI4ZW9NTEpKeFpGdUJn0gGrAUFVX3lxTE1MMUhtd3haYXU5bXZPMkg4STg5c1NHdV9OaHEzaUxSQ0piQjlHZmtHNWxjVjk3OUFnWXU1dC1HV05hZTNtS0MteEsxQkk0dUk0Zlo5OHhSSmJpZXUwd0s4andKR0pYZms4alhFcVFiUGJCUjRPbXRob016LVBLUUVLYzJmOUNybHR3b3FPV2l4SDFyVS1uTzVFWWJVdFd2ZkxNd0VjSlJURGdhRQ?oc=5",
-    "at": "2026-12-21T15:22"
-   },
-   {
-    "t": "LG Electronics India crashes nearly 8% in biggest-ever single-day fall; what's behind the sell-off?",
-    "src": "Zee Business",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0ZqNUd1bUc3MHdDVml1aHVWMDRBSklhRDQ4VU9aaURjMTU3bW5kdEtnaDdqbjF6U3F0RUMzSVRpUjF3S29kc3gtYlk4a01RR0ZRZVpZam9HZ0lzeFVxUUdlRTFBb2d5Y0N5Sk9zUExPR0JhR0g2YTMzVmtPSTljd0l2T0tyZlN4ZVVleExFX001UEJkbnl1LTV3M1FDaGZwMlY5emdtMmNheVdPZU5KUlR2QUpuTGt1ZjhGRmpsWW9vSVdwcHBIZmc4eDMweVdsM1gzZ1V1ODdkZw?oc=5",
-    "at": "2026-12-21T14:14"
-   }
-  ]
- },
- {
   "symbol": "TEJASNET",
   "name": "Tejas Networks Ltd.",
   "industry": "Telecommunication",
   "date": "2026-12-21",
   "ret": 0.0565,
-  "market": -0.0102,
-  "z": 2.6486,
+  "market": -0.0101,
+  "z": 2.6459,
   "volx": 14.5066,
   "close": 409.5,
   "state": "traded",
@@ -1188,8 +1237,8 @@
   "industry": "Financial Services",
   "date": "2026-12-21",
   "ret": -0.0753,
-  "market": -0.0102,
-  "z": -3.4437,
+  "market": -0.0101,
+  "z": -3.4473,
   "volx": 2.9719,
   "close": 238.33,
   "state": "traded",
@@ -1232,13 +1281,117 @@
   ]
  },
  {
+  "symbol": "LUPIN",
+  "name": "Lupin Ltd.",
+  "industry": "Healthcare",
+  "date": "2026-12-21",
+  "ret": -0.0509,
+  "market": -0.0101,
+  "z": -2.8146,
+  "volx": 1.8036,
+  "close": 2168.7,
+  "state": "traded",
+  "type": "deal",
+  "score": 60,
+  "parts": {
+   "price": 18,
+   "volume": 6,
+   "buzz": 20,
+   "event": 17
+  },
+  "news_n": 23,
+  "news_usual": 3.0,
+  "record": "biggest one-day fall since 11 May 2026",
+  "links": [
+   {
+    "t": "Lupin shares fall over 2% as pharma major set to exit Brazilian subsidiary for $40 million",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOEVMRVhMWlk2QVA0TEhVU3pxSl9VMHR5Y2drbGdUbFVRTjl5ZENwUC1hYUI3S1RqbW1ES25nYWg0QTJvMnVxTDFLTFdZVG84Vl8xTVdFcmVXc0dXVDlwekxKQ1pUT0RfcUV6WldFS0hOcWN1NkM0RHVEZUtwUmdDdEd5cG4zV0dWVjBOQ2pfQkxieGlNLVhPeVhqelpMTUdtUlZsekQ4MjVIcHhqWkYzRzN5MmdGVmVKUVo2YlpJWTVma2pWZzloWk1WWXIzb3FDa2hRWlJkN1ZVMEE5dTJ0RGJLS2xPTmlxSF8w0gHwAUFVX3lxTE5mNUxmV1Rfb0g5NzYydTRJQzRtaWpKRHdIRWhPT2tIbV9NZzlONmh3c3ZTSVJSUzRrWmljWXBiQ3I4UEo3VWJsUzFnbDIzelZIVDd0eG1CR3B1aUdqZVVOWV9NUVR5Q21tQkk5UzlkcnZfRlduV0toQWdTc1RzZy16WlpsbzZvVW5BN1pEM0FMeTM1OEZleWY2a2NReC05Z2lrRTBQU2F4c2htdW1WcHQ3RS1aUVRRLU1qYXNXb2pPUXRrTkFmbXhiN1VHekpfSzY1YnpNUTZjUlNNRjE2ZEtXT2RwaG5TanZudFA0RzloQg?oc=5",
+    "at": "2026-12-21T09:27"
+   },
+   {
+    "t": "Delhi High Court Refers Himalaya–Lupin Trademark Dispute Over Similar ‘Liv’ Product Packaging to Mediation",
+    "src": "The Bar Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGNtU1kxTGo5Y1hSOVZIMHQ4RGFQdGZBOXctaEczajNaN2lqaHN0aXVkVGJCaGtPek5CV3M2eGxCamFMQ3h2U0FidDJDNnNkNmZ6aFFDdlpYdzJGbl9zZFdCb09aMGc0RW5VdEpHS2NNTTN5cTg0M21Ed0Z2UldaX3lDYkdmazFMaWZNbzhYaw?oc=5",
+    "at": "2026-12-21T11:48"
+   },
+   {
+    "t": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
+    "src": "Voice of Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5",
+    "at": "2026-12-21T19:07"
+   },
+   {
+    "t": "Lupin to divest entire stake in Brazilian arm Medquímica to Biolab & Co for $40 million",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk5ZTzVhbG05RGhCMFF1Tjh0eDNGQkJqTFZQalBmR1FIRFhHd25xTWRzTFAxNmFvSEpyRUp2ZTJ1ZjRJRWNEeFI2RHFNTWlreUJ5aHY1VHB5aXdPd3pFbTF0Qkg1emhyeC1NZlE2V1dxeUFrQVo5MU5sV1ZmZVdsanBtdWM4U1hDM3hQeWRVSExDdGxaZXo2R19ueWdSeVIzdVlPUHBmZWJnRHBkdDJwRTJWS2F1Y2tvTXZmaER2SGZGY19sUlkxeDB3dE82ZmFRSE13SjFSQjlObURzdlltMTFB0gHnAUFVX3lxTE0tVy1wNUtqbmdTeG5EamZuZ2lXck5VWW5aczJUV3Z0cGRzTFR4cWg4amxlNzJ5c3pVQXFPY3Y3dEpuWUt1Wmo2VGo5a3ROem9kQmd6XzU0YkxPaWJCVC1JUUdRRDhlSjFpRy1WcnNialhONmJGWVJva0Y3THNLSlFFdnhwcTk0akdqT2xkelQyOHF1QWlRd0pPQ0pZek00ZWJvVHdjdWVFbVRXNHFRVldaYkRDc29XWVd2V0lKZFJzYkRvQW5rT2VmcUxEbFlLX2s1Q2tWaXlaSkZvZHZzMVVVcjlROHJ5Zw?oc=5",
+    "at": "2026-12-18T16:04"
+   },
+   {
+    "t": "Sale or disposal of unit(s)/division(s)/subsidiary",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1988_WebXMLFile_20261218_154756879.xml",
+    "at": "2026-12-18T15:47"
+   }
+  ]
+ },
+ {
+  "symbol": "LGEINDIA",
+  "name": "LG Electronics India Ltd.",
+  "industry": "Consumer Durables",
+  "date": "2026-12-21",
+  "ret": -0.0678,
+  "market": -0.0101,
+  "z": -3.4919,
+  "volx": 5.5728,
+  "close": 1664.6,
+  "state": "traded",
+  "type": "other",
+  "score": 59,
+  "parts": {
+   "price": 25,
+   "volume": 17,
+   "buzz": 12,
+   "event": 5
+  },
+  "news_n": 9,
+  "news_usual": 2.5,
+  "record": "biggest one-day fall in its price history",
+  "links": [
+   {
+    "t": "LG Electronics India shares see biggest fall since IPO, tumble over 8% on Monday. Here's why",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOalg2M0d0ZXgzZ1FTVENOQTVXWi1xMHRTQ01SeXkycDU1TGFrYU0xNFoxc3lMX3FWY2xNeERoallMOEZabmZUQWRLQVloRE5zdjU1cWwtZk9KVUpERVZMaGJEU2Z6d0FBSDdOWVB1Ymd2dGdjZTUzMlpxbTFBQ3J4dFFnc3ZKdDVHYTZacjkwY051dm85cGl2LWF1MEZDTlg2bF94NWdWSHoyMW91ZTlEMi0tVFhUUXNkVTZZcHJSQ1Q0ejdaWVBIUXQzWVBxY1lta01UU2RZaXNHbkstaWhTd1N3WkVrZjdRcWdmUVdYLS16eGpF0gH6AUFVX3lxTE4zRERaRlkzeGljZmNVT0RVTmJMcXVCaEtTQzlKUlBWanR5THFTUUcxd2JhT2RpS2NvTTNoSXF2VjVNV1pyUTNramloVng2c3c0YmlUY3lFamlCUm5rU2xqUUMzbjdUcXpHazhxcHp3VVhWbmFVYzE3alBQMUQxcFR0Xzd6UlVNOTFwU1hBeG5sM3A4ZFo4UTlQR21KX3ZOZmo1T0tBbkU2UThXUk5LRXZYVTJmQ3RMRy1Md2FwU1JNRmI1RVdsdDRua3JXNmhVaXY1eV9udVJJWTBvR1U2Mzdfa1hyUnM1ZDdqWDJYTVFqOXRmNE5CZWk1SVE?oc=5",
+    "at": "2026-12-21T14:44"
+   },
+   {
+    "t": "LG Electronics India shares tumble nearly 8% as copper costs",
+    "src": "NewsBytes",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUMzcDVySXpEYkZkNlJHYmhKdk0xQWxMTUpPbS0teFhYZUllU2VuQWlpZk1SSXBZeGxrS1dOSE5FdFJ2ak5JX0cxVmh0NnZJWWR0OWFhR0dhSUxxdGJ2djdRam5VeG1lcENrT3VDWUJUZHJwN2sxWklYa2V3QzNNbE1qTWY0UzJMc0RxdlYxejVvaTNTbUR4aUR0RXNZd2UyeWVlV3VkNFpnYU0?oc=5",
+    "at": "2026-12-21T12:54"
+   },
+   {
+    "t": "LG Electronics India shares fall 8% in biggest 1 day decline | Copper prices rose 1.9% in London on Monday | Inshorts",
+    "src": "Inshorts",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGVSSlNTakR2eWx3aURSLUZiMFVoRFF1LXJpUmtiRjFILXluZkVwcHlZc3Q3RUpiQXhTRVJBLUpfV3F5WlY0YTl6Q0ZwYUZuTG5oZG1lUl8tSnVCdkRIem1ydFo1UDBkcGJ1RjRjb3VVcjBxWDJBYjJYY2k3aWVSd0VpTV8yTEVveHNadE85eWUxckZSams0QzI4ZW9NTEpKeFpGdUJn0gGrAUFVX3lxTE1MMUhtd3haYXU5bXZPMkg4STg5c1NHdV9OaHEzaUxSQ0piQjlHZmtHNWxjVjk3OUFnWXU1dC1HV05hZTNtS0MteEsxQkk0dUk0Zlo5OHhSSmJpZXUwd0s4andKR0pYZms4alhFcVFiUGJCUjRPbXRob016LVBLUUVLYzJmOUNybHR3b3FPV2l4SDFyVS1uTzVFWWJVdFd2ZkxNd0VjSlJURGdhRQ?oc=5",
+    "at": "2026-12-21T15:22"
+   },
+   {
+    "t": "LG Electronics India crashes nearly 8% in biggest-ever single-day fall; what's behind the sell-off?",
+    "src": "Zee Business",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0ZqNUd1bUc3MHdDVml1aHVWMDRBSklhRDQ4VU9aaURjMTU3bW5kdEtnaDdqbjF6U3F0RUMzSVRpUjF3S29kc3gtYlk4a01RR0ZRZVpZam9HZ0lzeFVxUUdlRTFBb2d5Y0N5Sk9zUExPR0JhR0g2YTMzVmtPSTljd0l2T0tyZlN4ZVVleExFX001UEJkbnl1LTV3M1FDaGZwMlY5emdtMmNheVdPZU5KUlR2QUpuTGt1ZjhGRmpsWW9vSVdwcHBIZmc4eDMweVdsM1gzZ1V1ODdkZw?oc=5",
+    "at": "2026-12-21T14:14"
+   }
+  ]
+ },
+ {
   "symbol": "MAHABANK",
   "name": "Bank of Maharashtra",
   "industry": "Financial Services",
   "date": "2026-12-21",
   "ret": -0.0655,
-  "market": -0.0102,
-  "z": -2.0793,
+  "market": -0.0101,
+  "z": -2.0819,
   "volx": 2.2781,
   "close": 87.84,
   "state": "traded",
@@ -1250,7 +1403,7 @@
    "buzz": 20,
    "event": 20
   },
-  "news_n": 33,
+  "news_n": 32,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1286,8 +1439,8 @@
   "industry": "Capital Goods",
   "date": "2026-12-21",
   "ret": -0.0562,
-  "market": -0.0102,
-  "z": -2.0791,
+  "market": -0.0101,
+  "z": -2.0821,
   "volx": 8.7244,
   "close": 2000.0,
   "state": "traded",
@@ -1330,68 +1483,13 @@
   ]
  },
  {
-  "symbol": "LUPIN",
-  "name": "Lupin Ltd.",
-  "industry": "Healthcare",
-  "date": "2026-12-21",
-  "ret": -0.0509,
-  "market": -0.0102,
-  "z": -2.8099,
-  "volx": 1.8036,
-  "close": 2168.7,
-  "state": "traded",
-  "type": "deal",
-  "score": 55,
-  "parts": {
-   "price": 18,
-   "volume": 6,
-   "buzz": 15,
-   "event": 17
-  },
-  "news_n": 23,
-  "news_usual": 5.0,
-  "record": "biggest one-day fall since 11 May 2026",
-  "links": [
-   {
-    "t": "Lupin shares fall over 2% as pharma major set to exit Brazilian subsidiary for $40 million",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOEVMRVhMWlk2QVA0TEhVU3pxSl9VMHR5Y2drbGdUbFVRTjl5ZENwUC1hYUI3S1RqbW1ES25nYWg0QTJvMnVxTDFLTFdZVG84Vl8xTVdFcmVXc0dXVDlwekxKQ1pUT0RfcUV6WldFS0hOcWN1NkM0RHVEZUtwUmdDdEd5cG4zV0dWVjBOQ2pfQkxieGlNLVhPeVhqelpMTUdtUlZsekQ4MjVIcHhqWkYzRzN5MmdGVmVKUVo2YlpJWTVma2pWZzloWk1WWXIzb3FDa2hRWlJkN1ZVMEE5dTJ0RGJLS2xPTmlxSF8w0gHwAUFVX3lxTE5mNUxmV1Rfb0g5NzYydTRJQzRtaWpKRHdIRWhPT2tIbV9NZzlONmh3c3ZTSVJSUzRrWmljWXBiQ3I4UEo3VWJsUzFnbDIzelZIVDd0eG1CR3B1aUdqZVVOWV9NUVR5Q21tQkk5UzlkcnZfRlduV0toQWdTc1RzZy16WlpsbzZvVW5BN1pEM0FMeTM1OEZleWY2a2NReC05Z2lrRTBQU2F4c2htdW1WcHQ3RS1aUVRRLU1qYXNXb2pPUXRrTkFmbXhiN1VHekpfSzY1YnpNUTZjUlNNRjE2ZEtXT2RwaG5TanZudFA0RzloQg?oc=5",
-    "at": "2026-12-21T09:27"
-   },
-   {
-    "t": "Delhi High Court Refers Himalaya–Lupin Trademark Dispute Over Similar ‘Liv’ Product Packaging to Mediation",
-    "src": "The Bar Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGNtU1kxTGo5Y1hSOVZIMHQ4RGFQdGZBOXctaEczajNaN2lqaHN0aXVkVGJCaGtPek5CV3M2eGxCamFMQ3h2U0FidDJDNnNkNmZ6aFFDdlpYdzJGbl9zZFdCb09aMGc0RW5VdEpHS2NNTTN5cTg0M21Ed0Z2UldaX3lDYkdmazFMaWZNbzhYaw?oc=5",
-    "at": "2026-12-21T11:48"
-   },
-   {
-    "t": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
-    "src": "Voice of Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5",
-    "at": "2026-12-21T19:07"
-   },
-   {
-    "t": "Lupin to divest entire stake in Brazilian arm Medquímica to Biolab & Co for $40 million",
-    "src": "CNBC TV18",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk5ZTzVhbG05RGhCMFF1Tjh0eDNGQkJqTFZQalBmR1FIRFhHd25xTWRzTFAxNmFvSEpyRUp2ZTJ1ZjRJRWNEeFI2RHFNTWlreUJ5aHY1VHB5aXdPd3pFbTF0Qkg1emhyeC1NZlE2V1dxeUFrQVo5MU5sV1ZmZVdsanBtdWM4U1hDM3hQeWRVSExDdGxaZXo2R19ueWdSeVIzdVlPUHBmZWJnRHBkdDJwRTJWS2F1Y2tvTXZmaER2SGZGY19sUlkxeDB3dE82ZmFRSE13SjFSQjlObURzdlltMTFB0gHnAUFVX3lxTE0tVy1wNUtqbmdTeG5EamZuZ2lXck5VWW5aczJUV3Z0cGRzTFR4cWg4amxlNzJ5c3pVQXFPY3Y3dEpuWUt1Wmo2VGo5a3ROem9kQmd6XzU0YkxPaWJCVC1JUUdRRDhlSjFpRy1WcnNialhONmJGWVJva0Y3THNLSlFFdnhwcTk0akdqT2xkelQyOHF1QWlRd0pPQ0pZek00ZWJvVHdjdWVFbVRXNHFRVldaYkRDc29XWVd2V0lKZFJzYkRvQW5rT2VmcUxEbFlLX2s1Q2tWaXlaSkZvZHZzMVVVcjlROHJ5Zw?oc=5",
-    "at": "2026-12-18T16:04"
-   },
-   {
-    "t": "Sale or disposal of unit(s)/division(s)/subsidiary",
-    "src": "NSE filing",
-    "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1988_WebXMLFile_20261218_154756879.xml",
-    "at": "2026-12-18T15:47"
-   }
-  ]
- },
- {
   "symbol": "CROMPTON",
   "name": "Crompton Greaves Consumer Electricals Ltd.",
   "industry": "Consumer Durables",
   "date": "2026-12-21",
   "ret": 0.0422,
-  "market": -0.0102,
-  "z": 2.0059,
+  "market": -0.0101,
+  "z": 2.0033,
   "volx": 4.5587,
   "close": 226.5,
   "state": "traded",
@@ -1439,8 +1537,8 @@
   "industry": "Healthcare",
   "date": "2026-12-21",
   "ret": -0.0424,
-  "market": -0.0102,
-  "z": -2.0573,
+  "market": -0.0101,
+  "z": -2.0616,
   "volx": 3.6143,
   "close": 1327.0,
   "state": "traded",
@@ -1488,8 +1586,8 @@
   "industry": "Financial Services",
   "date": "2026-12-21",
   "ret": -0.0766,
-  "market": -0.0102,
-  "z": -2.2778,
+  "market": -0.0101,
+  "z": -2.2802,
   "volx": 4.1766,
   "close": 193.0,
   "state": "traded",
@@ -1857,7 +1955,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 11,
+  "news_n": 9,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1880,10 +1978,10 @@
     "at": "2026-12-18T12:33"
    },
    {
-    "t": "Lupin, Ather Energy, Data Patterns: Top stocks to trade — Check key levels, targets & stop loss",
-    "src": "Business Today",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSUd1Y2pEX3IyY1ZmalJ1bTJpcGJHdm5YMDhTWjFMcHR1SExuNFE0b2JtN0t6UVlPa3pMOVZMY0V2eWlFRFpnQ0M4WnFsUWJqODJPX2xYeG9CNElCblMxS2wxVXM0bkFNQ0Z1NGVqei1ZdmN2YWFZLXFmbDQ2Nmc2bnpGS1ZsLUNJVUtDeVZqQzNMLXJpSkJEcEpnQWZNZFRuTHk5LVlwLXlSWmlhZGhTZmZmSFNOdjNzdkhFcjFMMXdIWHBXRjlzMHJFQzVhWDhVOGNQNVJSRF9fb2pzbmhIamNpLTYxN3hDb1N5VmJVUElZa1JMYkc00gH8AUFVX3lxTE1XUjJEaTNfZHBJVW1zNkEtMi11aGVtUExycUR3Z0dfMUZFWTNfTlk4azdrMUJJZ0RSNUpPVWhLcHAxOTVjWmNfcG1uNmJaV01rdm9XZElma1VDcDRWd1p4REFqcXlRTmxuc0JIcDFXN21XODVDQl9OSGtVaVRfSGNEQUJkbnZfOHE4M1JMY1JCS2NaaFpwNHM5alJWYjRuUnloSmVmakhPbVFuNHh6OThqNnhpZ0swYU81aS1SVDJsazR3ODJJaFNINUxkRk9uVFBuMkxhUjVLU080anhWVllfcEdUVWpwX2xOZ0I3YW5CaVoxOWl4QTdnQk1qQQ?oc=5",
-    "at": "2026-12-18T07:51"
+    "t": "LUPIN Outlook for the Week (December 28, 2026 – January 01, 2027)",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vTlNLX2E5N0ZCOW5VVzhDUzd5VHd4MjV2dndWWWh2aVlBVEY2c1IzMjRiLXVjQVpvZ3VBZlRrQXJXVmNSMHVTcXdhQjVLTXpLTFYxOVItY19JTW5Idk1lNDhfSUhpV1k?oc=5",
+    "at": "2026-12-18T13:30"
    },
    {
     "t": "Sale or disposal of unit(s)/division(s)/subsidiary",
