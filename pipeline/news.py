@@ -92,21 +92,31 @@ def _key(t: str) -> str:
     return re.sub(r"[^a-z0-9]", "", t.lower())[:70]
 
 
-def fetch_one(u: dict, session: requests.Session) -> int:
+def search(u: dict, when: str, session: requests.Session) -> tuple[str, str | None]:
+    """One Google News search for a company; ``when`` is its date filter. Returns the query and the feed, None if it failed."""
     sn, sym = short_name(u["name"]), u["symbol"]
     who = f'"{sn}"' if sym.lower() == sn.lower() or not sym.isalpha() or len(sym) < 3 else f'("{sn}" OR "{sym}")'
-    q = f'{who} (shares OR stock OR NSE OR BSE OR results OR company) when:30d'
+    q = f"{who} (shares OR stock OR NSE OR BSE OR results OR company) {when}"
     url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-IN&gl=IN&ceid=IN:en"
-    xml = None
     for attempt in range(3):
         try:
             r = session.get(url, headers=UA, timeout=20)
             if r.status_code == 200:
-                xml = r.text
-                break
+                return q, r.text
             time.sleep(2 + attempt * 4 + random.random())
         except Exception:
             time.sleep(2 + attempt * 4)
+    return q, None
+
+
+def fetch_between(u: dict, start: datetime, end: datetime, session: requests.Session) -> list[dict] | None:
+    """Headlines from ``start`` up to the day before ``end``, for a candle older than the stored news. None if it failed."""
+    _, xml = search(u, f"after:{start:%Y-%m-%d} before:{end:%Y-%m-%d}", session)
+    return None if xml is None else parse(xml, u)
+
+
+def fetch_one(u: dict, session: requests.Session) -> int:
+    q, xml = search(u, "when:30d", session)
     if xml is None:
         return -1
     path = NEWS / (u["symbol"].replace("&", "_") + ".json")

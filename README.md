@@ -6,11 +6,12 @@ undervalued and says why. Research tooling only; this is not investment advice.
 
 ## What's in it
 
-The pages sit in five sections: Today, Ideas, Company, Screen and More (`app/assets/nav.js`). On a phone the sections are at the bottom.
+The pages sit in five sections: Charts, Movers, Company, Screen and More (`app/assets/nav.js`). On a phone the sections are at the bottom.
 
 | Page | What it answers |
 |---|---|
-| Today: Movers | Main gainers, losers and volume of the day, week (5 sessions) and month (21 sessions), each with the headline that best fits the move; market breadth, sectors, saved stocks and results expected soon (pipeline/movers.py) |
+| Charts: At a level | The landing page. Stocks whose latest candles broke, held or turned back at a zone, swing level, range or channel, with the chart, possible reasons (news, filings, results, sector, market) and the company's key figures (pipeline/reasons.py) |
+| Movers: Movers | Main gainers, losers and volume of the day, week (5 sessions) and month (21 sessions), each with the headline that best fits the move; market breadth, sectors, saved stocks and results expected soon (pipeline/movers.py) |
 | Setups | Recent candle patterns at support or resistance and the evidence behind each. Every card shows the last 30 candles with zones and levels; the Chart / Text switch brings back the written reasons |
 | Surprises | Stocks to watch because unexpected news and an unusual move arrived together, each with its headlines and a chart with support and resistance (pipeline/surprises.py) |
 | Ranges | Stocks moving inside a range or channel now, or that broke out of one in the last 20 sessions, each with its chart (pipeline/ranges.py) |
@@ -18,7 +19,7 @@ The pages sit in five sections: Today, Ideas, Company, Screen and More (`app/ass
 | Company | Price chart, valuation history (PE, P/B, EV/EBITDA, P/S) against its own median and the sector median, fundamentals by year, reverse DCF, fair-value range, Coffee Can grid, Buffett checks, where the return came from, how it differs from peers, results expectations, filings |
 | Sector peers | Sector median valuation through time, what the market rewards in the sector, peer fundamentals by year, a peer table with quality-justified PE |
 | Factor vs factor | Scatter any two measures across the universe or one sector, coloured by valuation verdict |
-| Today: Filings | NSE filings for Nifty 500 companies, accumulated daily. Routine compliance notices are hidden until asked for |
+| Movers: Filings | NSE filings for Nifty 500 companies, accumulated daily. Routine compliance notices are hidden until asked for |
 | Method | The valuation logic and its assumptions |
 | Zones (zones.html) | Zone-to-zone behaviour: for any stock, each deflection, whether it reached the opposite zone, time spent in zones and zones broken per breakout; plus a deflecting vs directional screener (pipeline/zones.py) |
 
