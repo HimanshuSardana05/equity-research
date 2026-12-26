@@ -18,9 +18,9 @@ import numpy as np
 import pandas as pd
 
 from common import CONFIG, FUND, SITE_DATA, is_financial, now_iso, read_json, write_json
-from events import load_events
+from events import is_routine, load_events
 from fundamentals import fiscal_years
-from prices import load_prices
+from prices import load_prices, unadjusted_split
 from levels import compute_levels_full, precompute, history_for
 from setups import find_setups, baseline, summarize, load_rules, PATTERNS
 from alerts import build_alerts
@@ -407,6 +407,7 @@ def build_company(u: dict, events_by_sym: dict) -> dict | None:
 
     company = {
         "symbol": sym, "name": u["name"], "industry": u["industry"], "isin": u["isin"],
+        "split_pending": unadjusted_split(prices),
         "financial": fin, "yahoo_sector": info.get("sector"), "yahoo_industry": info.get("industry"),
         "about": (info.get("longBusinessSummary") or "")[:900], "website": info.get("website"),
         "metrics": m, "history_stats": hist,
@@ -463,6 +464,9 @@ def verdict(c: dict, sec: dict, reg: dict) -> dict:
       Peers     (weight 0.35): PE premium over the sector's quality/growth-justified PE.
     A guard-rail then applies: a price far outside even the bull/bear DCF value can't be called "fair".
     """
+    if c.get("split_pending"):
+        return {"label": "Insufficient data", "score": None, "parts": [], "reasons": [
+            "The price moved like a share split or bonus in the last 10 sessions and the history is not adjusted yet, so PE, value and levels are not reliable."]}
     m, dcf = c["metrics"], c.get("dcf") or {}
     reasons, parts = [], []
     pe, spe, price = m.get("pe"), sec.get("median_pe"), m.get("price")
@@ -726,7 +730,12 @@ def build_all(universe: list[dict]):
     for sym, evs in events_by_sym.items():
         feed.extend(evs)
     feed.sort(key=lambda e: e["date"], reverse=True)
-    write_json(SITE_DATA / "events.json", feed[:400])
+    for e in feed:
+        if is_routine(e):
+            e["routine"] = True
+    # routine notices would otherwise fill the list, so they get their own, smaller share
+    keep = [e for e in feed if not e.get("routine")][:400] + [e for e in feed if e.get("routine")][:150]
+    write_json(SITE_DATA / "events.json", sorted(keep, key=lambda e: e["date"], reverse=True))
     write_json(SITE_DATA / "meta.json", {"updated": now_iso(), "companies": len(companies), "config": CONFIG,
                                          "price_date": max((s["price_date"] or "" for s in summary), default=None)})
     return len(companies)

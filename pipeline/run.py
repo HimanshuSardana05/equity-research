@@ -126,6 +126,14 @@ def main():
         print("surprises:", build_surprises(uni), flush=True)
     except Exception as e:
         print("surprises failed:", repr(e), flush=True)
+    try:  # movers of the day, week and month for the Today page (needs summary.json from build_all)
+        from movers import build as build_movers
+        print("movers:", build_movers(uni), flush=True)
+    except Exception as e:
+        print("movers failed:", repr(e), flush=True)
+    if a.mode in ("daily", "weekly"):
+        from verdict_log import record
+        print("verdicts saved:", record(), flush=True)
 
 
 if __name__ == "__main__":

@@ -9,12 +9,12 @@
   --bg:#f5f7fa; --panel:#ffffff; --ink:#14202e; --muted:#5b6b7d; --line:#dfe5ec; --soft:#eef2f7;
   --accent:#1d5fd1; --accent-ink:#ffffff;
   --good:#127a4b; --good-bg:#e3f4ec; --up:#0f9d58; --down:#d93025; --bad:#b4372d; --bad-bg:#fbe9e7; --warn:#9a6400; --warn-bg:#fdf1db;
-  --chart-grid:#edf1f5;
+  --chart-grid:#edf1f5; --shadow:0 1px 2px rgba(16,32,56,.05),0 4px 14px rgba(16,32,56,.05);
   --f-display:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
   --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px;
-  --r:8px;
+  --r:12px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0e141c; --panel:#151d28; --ink:#e4eaf2; --muted:#93a3b6; --line:#253142; --soft:#1b2533;
@@ -167,6 +167,38 @@ nav.tabs{order:3;flex:1 1 100%}
 .sp-nm{font-family:var(--f-display);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}.sp-nm:hover{color:var(--accent)}.sp-mv{font-size:20px;white-space:nowrap}
 .sp-h{margin:0 0 8px;line-height:1.4}.sp-h a{color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}.sp-h a:hover{color:var(--accent);text-decoration:underline}.sp-w{margin:0 0 10px}
 .sp .legend i{height:8px}#sp-x a,.sp .note a{color:var(--accent)}
+.card{box-shadow:var(--shadow)}
+.star{border:0;background:none;color:var(--muted);font-size:20px;line-height:1;min-width:40px;min-height:40px;padding:0;border-radius:50%}.star.on{color:#e0a100}
+.jump{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:-2px;padding:2px}.jump::-webkit-scrollbar{display:none}
+.jump button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:7px 14px;white-space:nowrap;text-decoration:none;font-weight:500;font-size:13px}
+[id^="j-"]{scroll-margin-top:118px}
+.note-warn{background:var(--warn-bg);color:var(--warn);border-radius:var(--r);padding:10px 14px}
+/* ---- today ---- */
+.up{color:var(--good)}.dn{color:var(--bad)}
+.td{display:grid;gap:var(--s4)}.td>*,.td-g>*,.td-s>*{min-width:0}
+.td-h{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);flex-wrap:wrap}.td-h p{margin:2px 0 0}
+.seg{display:inline-flex;background:var(--soft);border-radius:10px;padding:3px;gap:2px}.seg button{border:0;background:none;color:var(--muted);font-weight:600;padding:7px 16px;border-radius:8px}
+.seg button.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 3px rgba(16,32,56,.16)}
+.bb{height:10px;border-radius:5px;background:var(--bad);overflow:hidden}.bb i{display:block;height:100%;background:var(--good);border-right:2px solid var(--panel)}
+.bb-l{display:flex;justify-content:space-between;margin-top:6px;font-size:13px}
+.td-b dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s3);margin:var(--s3) 0 0}.td-b dt{font-size:12px;color:var(--muted)}.td-b dd{margin:0;font:500 18px/1.3 var(--f-mono)}
+.td-g{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:var(--s4);align-items:start}.td-s{display:grid;gap:var(--s4)}
+.td-c{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px}.td-c select{min-width:0;flex:0 1 auto;border-radius:10px}
+.mvs{list-style:none;margin:0;padding:0}.mv{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:4px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.mv:last-child{border-bottom:0}
+.mv-a{display:grid;grid-template-columns:minmax(0,1fr) 64px 72px;gap:12px;align-items:center;color:var(--ink);text-decoration:none;min-height:40px}.mv-a:hover b{color:var(--accent)}
+.mv-n b{display:block;font-weight:600;font-size:15px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mv-n small{color:var(--muted);font-size:12px}.mv-n{min-width:0}
+.mv-p{font:600 16px/1 var(--f-mono);text-align:right}
+.spark{width:64px;height:24px;overflow:visible}.spark polyline{fill:none;stroke:var(--muted);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mv-w{grid-column:1/-1;margin:4px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}.mv-w a{color:var(--muted);text-decoration:none}.mv-w a:hover{color:var(--accent);text-decoration:underline}.mv-w small{opacity:.85}
+.tg{font-size:11px;font-weight:600;margin-right:8px}.tg.up{color:var(--good)}.tg.dn{color:var(--bad)}
+.mvs.sm .mv-a{grid-template-columns:minmax(0,1fr) 64px}.mvs.sm .spark{display:none}
+.wide{width:100%;margin-top:8px;padding:10px;font-weight:600}
+.sc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 54px;gap:8px;align-items:center;width:100%;border:0;background:none;text-align:left;padding:6px 4px;font-size:13px}.sc.on{background:var(--soft);color:var(--ink)}
+.sc>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sc b{font:500 12px/1 var(--f-mono);text-align:right}.scb{position:relative;height:8px;background:linear-gradient(var(--line),var(--line)) center/1px 100% no-repeat}
+.scb i{position:absolute;top:0;bottom:0;border-radius:2px;background:var(--good)}.scb i.dn{background:var(--bad)}
+.rs{list-style:none;margin:0;padding:0}.rs li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}.rs a{color:var(--ink);text-decoration:none}.rs a:hover{color:var(--accent)}.rs .note{white-space:nowrap}
+@media (max-width:900px){.td-g{grid-template-columns:minmax(0,1fr)}}
+
 /* ---- phones ---- */
 @media (max-width:640px){
   .mast .wrap{gap:8px;padding-block:8px}
@@ -195,35 +227,27 @@ nav.tabs{order:3;flex:1 1 100%}
   .fv b{font-size:14px}
   input,select{font-size:16px} /* stops iOS zooming into fields */
 }
+@media (max-width:760px){
+  .td-h .seg{width:100%}.td-h .seg button{flex:1}
+  .td-b dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .td-c .seg{width:100%}.td-c .seg button{flex:1;padding:9px 6px}.td-c select{flex:1 1 40%}
+  .mv-a{grid-template-columns:minmax(0,1fr) 40px 64px;gap:8px}.spark{width:40px}.mv .star{min-width:34px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
 <header class="mast"><div class="wrap">
-  <a class="brand" href="#screen"><img src="assets/logo-64.png" alt="" width="30" height="30"><span>Nifty 500 Research Desk<small id="asof">loading…</small></span></a>
-  <nav class="tabs" id="tabs">
-    <a href="#setups" data-v="setups">Setups</a>
-    <a href="#surprises" data-v="surprises">Surprises</a>
-    <a href="#ranges" data-v="ranges">Ranges</a>
-    <a href="#backtest" data-v="backtest">Backtest</a>
-    <a href="#research" data-v="research">Research</a>
-    <a href="#explore" data-v="explore">Explorer</a>
-    <a href="zones.html">Zones</a>
-    <a href="#screen" data-v="screen">Screen</a>
-    <a href="#company" data-v="company">Company</a>
-    <a href="#scrip" data-v="scrip">News</a>
-    <a href="#sector" data-v="sector">Sector peers</a>
-    <a href="#factors" data-v="factors">Factor vs factor</a>
-    <a href="#news" data-v="news">Announcements</a>
-    <a href="#notes" data-v="notes">Notes</a>
-    <a href="#method" data-v="method">Method</a>
-  </nav>
+  <a class="brand" href="#today"><img src="assets/logo-64.png" alt="" width="30" height="30"><span class="bn">Nifty 500 Research Desk<small id="asof">loading…</small></span></a>
+  <nav class="tabs" id="tabs" aria-label="Main"></nav>
   <a id="selco" class="pill p-neutral" href="#company" hidden title="Selected company (kept across tabs)" style="text-decoration:none">Selected <b class="mono"></b></a>
   <div class="search"><input id="q" placeholder="Search company or symbol" autocomplete="off" aria-label="Search company"><div class="sugg" id="sugg" hidden></div></div>
-</div></header>
+</div>
+<nav class="subtabs wrap" id="subtabs" aria-label="Pages in this section"></nav></header>
 
 <main class="wrap" id="view"><div class="empty">Loading Nifty 500 data…</div></main>
 <footer class="wrap">Research tool for personal use. It is not investment advice. Data: NSE public archives and RSS feeds, Yahoo Finance, and your own Screener.in exports. Figures can be wrong or late; check filings before acting.</footer>
 
+<script src="assets/nav.js?v=1"></script>
 <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
 "use strict";
@@ -326,23 +350,29 @@ function paintRanges({pc,pl,zl,W,list,IDX,at}){
     h+="</g>"});
   if(h)zl.insertAdjacentHTML("afterbegin",`<svg class="rngs"><svg width="${Math.max(0,w)}" height="${Math.max(0,zl.clientHeight-ts.height())}">${h}</svg></svg>`)}
 
+/* ---------- saved stocks, kept on this device ---------- */
+const WATCH_KEY="his.watch";
+const watchList=()=>{try{const x=JSON.parse(localStorage.getItem(WATCH_KEY)||"[]");return Array.isArray(x)?x:[]}catch(e){return[]}};
+const watchToggle=s=>{const w=watchList(),i=w.indexOf(s);if(i<0)w.push(s);else w.splice(i,1);try{localStorage.setItem(WATCH_KEY,JSON.stringify(w))}catch(e){}return i<0};
+const starBtn=(s,on)=>`<button class="star${on?" on":""}" data-star="${esc(s)}" aria-pressed="${on}" aria-label="${on?"Remove":"Save"} ${esc(s)}" title="${on?"Saved. Tap to remove":"Save to Today"}">${on?"★":"☆"}</button>`;
+const starSet=(b,on)=>{b.outerHTML=starBtn(b.dataset.star,on)};
+
 /* ---------- routing ---------- */
-let current="screen";
 /* Back to the list you came from, with its filters and scroll position */
 S.vs={};S.backTo=null;S.backDepth=0;S.cur=null;
 function viewSave(h){if(!h||h.startsWith("company"))return;const vals={};
   $("#view").querySelectorAll("input[id],select[id]").forEach(e=>{if(e.closest(".card.fs"))return;vals[e.id]=e.type==="checkbox"?e.checked:e.value});
   S.vs[h]={y:window.scrollY,vals}}
-function viewRestore(h){const st=S.vs[h];if(!st||decodeURIComponent(location.hash.slice(1)||"setups")!==h)return;
+function viewRestore(h){const st=S.vs[h];if(!st||decodeURIComponent(location.hash.slice(1)||"today")!==h)return;
   Object.entries(st.vals).forEach(([id,v])=>{const e=document.getElementById(id);if(!e)return;
     if(e.type==="checkbox"){if(e.checked!==v){e.checked=v;e.dispatchEvent(new Event("change",{bubbles:true}))}}
     else if(e.value!==v){e.value=v;e.dispatchEvent(new Event("input",{bubbles:true}));e.dispatchEvent(new Event("change",{bubbles:true}))}});
   let n=0;const sc=()=>{window.scrollTo(0,st.y);if(Math.abs(window.scrollY-st.y)>4&&n++<20)setTimeout(sc,100)};requestAnimationFrame(sc)}
-function backBtn(){if(!S.backTo||$("#backbtn"))return;const t=S.backTo,a=document.querySelector(`#tabs a[data-v="${t.split("-")[0]}"]`);
-  const b=document.createElement("button");b.id="backbtn";b.className="backbtn";b.innerHTML="‹ Back to "+esc(a?a.textContent:"list");
+function backBtn(){if(!S.backTo||$("#backbtn"))return;const t=S.backTo,a=HisNav.label[t.split("-")[0]];
+  const b=document.createElement("button");b.id="backbtn";b.className="backbtn";b.innerHTML="‹ Back to "+esc(a||"list");
   b.onclick=()=>{if(S.backDepth===1&&history.length>1)history.back();else location.hash=t};$("#view").prepend(b)}
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1))||"setups";
+  const h=decodeURIComponent(location.hash.slice(1))||"today";
   const prev=S.cur;if(prev&&prev!==h)viewSave(prev);S.cur=h;
   if(h.startsWith("company")){if(prev&&!prev.startsWith("company")){S.backTo=prev;S.backDepth=1}else if(prev!==h&&!S.navReplace)S.backDepth++}
   else{S.backTo=null;S.fsBack=S.keepFs=false;S.focusRange=null}
@@ -350,13 +380,14 @@ function route(){
   const done=routeView(h);Promise.resolve(done).then(()=>{if(h.startsWith("company"))backBtn();else viewRestore(h)});
 }
 function routeView(h){
-  document.querySelectorAll("#tabs a").forEach(a=>a.classList.toggle("on",h===a.dataset.v||h.startsWith(a.dataset.v+"-")));
+  HisNav.draw((h.match(/^[a-z]+/)||["today"])[0]);
   clearCharts();
   if(h.startsWith("company-"))return viewCompany(dec(h.slice(8)));
   if(h==="company")return viewCompany(S.lastCompany||(S.summary.slice().sort((a,b)=>(b.mcap||0)-(a.mcap||0))[0]||{}).symbol);
   if(h.startsWith("sector-"))return viewSector(S.sectorKeys[+h.slice(7)]);
   if(h==="sector"){if(!S.lastSector&&S.lastCompany){const r=S.summary.find(x=>x.symbol===S.lastCompany);if(r)S.lastSector=r.industry}return viewSector(S.lastSector)}
   if(h==="factors")return viewFactors();
+  if(h==="today")return viewToday();
   if(h==="setups")return viewSetups();
   if(h==="surprises")return viewSurprises();
   if(h==="ranges")return viewRanges();
@@ -368,9 +399,13 @@ function routeView(h){
   if(h==="scrip")return viewScrip(S.lastCompany||(S.summary.slice().sort((a,b)=>(b.mcap||0)-(a.mcap||0))[0]||{}).symbol);
   if(h==="method")return viewMethod();
   if(h==="notes")return window.HisNotes?HisNotes.renderList($("#view")):($("#view").innerHTML='<div class="empty">Notes did not load.</div>');
-  return viewScreen();
+  if(h==="screen")return viewScreen();
+  return viewToday();
 }
 window.addEventListener("hashchange",route);
+document.addEventListener("click",e=>{const b=e.target.closest("[data-star]");if(b){e.preventDefault();e.stopPropagation();const s=b.dataset.star,on=watchToggle(s);
+    document.querySelectorAll("[data-star]").forEach(x=>{if(x.dataset.star===s)starSet(x,on)});document.dispatchEvent(new CustomEvent("his:watch"));return}
+  const j=e.target.closest("[data-j]");if(j){const el=document.getElementById(j.dataset.j);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})}},true);
 const go=h=>{if(location.hash==="#"+h)route();else location.hash=h};
 const goCompany=s=>go("company-"+enc(s));
 
@@ -397,6 +432,69 @@ function table(el,cols,rows,{sort="mcap",dir=-1,onRow}={}){
   };render();
 }
 const nameCell=x=>`<div class="nm">${esc(x.name)}</div><div class="sy">${esc(x.symbol)}</div>`;
+
+/* ================= TODAY: main movers of the day, week and month ================= */
+const TD_KEY="his.today",TD_DEF={win:"d",dir:"up",size:500,ind:""};
+const TD_WIN={d:["Day","today","1 day"],w:["Week","over 5 sessions","5 sessions"],m:["Month","over 21 sessions","21 sessions"]};
+const tdLoad=()=>{try{return{...TD_DEF,...JSON.parse(localStorage.getItem(TD_KEY)||"{}")}}catch(e){return{...TD_DEF}}};
+const signed=(x,d=1)=>x==null||!isFinite(x)?"–":(x>0?"+":"")+(x*100).toFixed(d)+"%";
+const tone=x=>x>0?"up":x<0?"dn":"";
+function spark(v){if(!v||v.length<2)return"";const lo=Math.min(...v),hi=Math.max(...v),k=hi>lo?hi-lo:1;
+  return`<svg class="spark" viewBox="0 0 64 24" preserveAspectRatio="none" aria-hidden="true"><polyline points="${v.map((y,i)=>`${(i/(v.length-1)*62+1).toFixed(1)},${(22-(y-lo)/k*20).toFixed(1)}`).join(" ")}"/></svg>`}
+function moverRow(x,k,news,saved){const n=news[x.s]&&news[x.s][k],url=n&&safeUrl(n.url)?n.url:null,vol=x["v"+k],
+    tag=x.hi?'<span class="tg up">52-week high</span>':x.lo?'<span class="tg dn">52-week low</span>':"";
+  return`<li class="mv"><a class="mv-a" href="#company-${enc(x.s)}"><span class="mv-n"><b>${esc(x.n)}</b><small>${esc(x.s)} · ₹${nf(x.c,x.c<100?2:0)}${vol?` · ${nf(vol,vol<10?1:0)}x vol`:""}</small></span>${spark(x.sp)}<span class="mv-p ${tone(x[k])}">${signed(x[k])}</span></a>${starBtn(x.s,saved.includes(x.s))}
+   ${n||tag?`<p class="mv-w">${tag}${n?(url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n.t)}</a>`:esc(n.t))+` <small>${esc(n.src||"")}${k==="d"?"":", "+esc(dayName(n.at))}</small>`:""}</p>`:""}</li>`}
+async function viewToday(){
+  const v=$("#view");v.innerHTML='<div class="empty">Loading the movers…</div>';
+  let D;try{D=await (S.movers||(S.movers=getJSON("data/movers.json")))}catch(e){S.movers=null;
+    if(S.cur==="today")v.innerHTML='<div class="empty">The movers appear after the next data update. <a href="#surprises">See Surprises</a></div>';return}
+  if(S.cur!=="today")return;
+  const C=tdLoad(),save=()=>{try{localStorage.setItem(TD_KEY,JSON.stringify(C))}catch(e){}},by={};D.rows.forEach(r=>by[r.s]=r);
+  const sectors=[...new Set(D.rows.map(r=>r.i))].sort();if(C.ind&&!sectors.includes(C.ind))C.ind="";
+  const seg=(id,label,opts,val)=>`<div class="seg" id="${id}" role="group" aria-label="${label}">${opts.map(([k,l])=>`<button data-x="${k}" class="${k===val?"on":""}" aria-pressed="${k===val}">${l}</button>`).join("")}</div>`;
+  v.innerHTML=`<div class="td">
+   <div class="td-h"><div><h1>Main movers</h1><p class="muted" id="td-sub"></p></div>${seg("td-win","Period",Object.entries(TD_WIN).map(([k,x])=>[k,x[0]]),C.win)}</div>
+   <section class="card td-b" id="td-b" aria-label="Market breadth"></section>
+   <div class="td-g">
+    <section class="card td-m"><div class="td-c">${seg("td-dir","List",[["up","Gainers"],["down","Losers"],["vol","Volume"]],C.dir)}
+      <select id="td-size" aria-label="Company size">${[[500,"All 500"],[250,"Largest 250"],[100,"Largest 100"]].map(([k,l])=>`<option value="${k}"${k===C.size?" selected":""}>${l}</option>`).join("")}</select>
+      <select id="td-ind" aria-label="Sector"><option value="">All sectors</option>${sectors.map(i=>`<option${i===C.ind?" selected":""}>${esc(i)}</option>`).join("")}</select></div>
+     <ol class="mvs" id="td-l"></ol><button id="td-more" class="wide" hidden>Show more</button></section>
+    <div class="td-s">
+     <section class="card"><h3>Saved stocks</h3><div id="td-w"></div></section>
+     <section class="card"><h3>Sectors <span class="note" id="td-sn"></span></h3><div id="td-i"></div></section>
+     <section class="card"><h3>Results expected soon</h3><div id="td-r"></div></section>
+    </div></div></div>`;
+  let more=false;
+  const saved=()=>{const w=watchList(),k=C.win;
+    $("#td-w").innerHTML=w.length?`<ol class="mvs sm">${w.map(s=>by[s]).filter(Boolean).sort((a,b)=>(b[k]??-9)-(a[k]??-9)).map(x=>moverRow(x,k,D.news,w)).join("")}</ol>${w.some(s=>!by[s])?`<p class="note">No current price move for ${w.filter(s=>!by[s]).map(esc).join(", ")}.</p>`:""}`
+      :'<p class="muted" style="margin:0">Tap ☆ on any stock to keep it here.</p>'};
+  const draw=()=>{const k=C.win,B=D.breadth[k],tot=B.up+B.down||1;
+    $("#td-sub").textContent=k==="d"?dayName(D.as_of):`${dayName(D.from[k]||D.as_of)} to ${dayName(D.as_of)}`;
+    $("#td-b").innerHTML=`<div class="bb" role="img" aria-label="${B.up} stocks rose and ${B.down} fell"><i style="width:${B.up/tot*100}%"></i></div>
+     <div class="bb-l"><b class="up">${B.up} rose</b><b class="dn">${B.down} fell</b></div>
+     <dl><div><dt>Typical stock</dt><dd class="${tone(B.median)}">${signed(B.median)}</dd></div><div><dt>Above 200-day average</dt><dd>${Math.round(D.above200[0]/(D.above200[1]||1)*100)}%</dd></div><div><dt>52-week highs</dt><dd>${D.highs}</dd></div><div><dt>52-week lows</dt><dd>${D.lows}</dd></div></dl>`;
+    const pool=D.rows.filter(x=>x[k]!=null&&x.rank<=C.size&&(!C.ind||x.i===C.ind));
+    const L=C.dir==="vol"?pool.filter(x=>x["v"+k]).sort((a,b)=>b["v"+k]-a["v"+k]):C.dir==="up"?pool.filter(x=>x[k]>0).sort((a,b)=>b[k]-a[k]):pool.filter(x=>x[k]<0).sort((a,b)=>a[k]-b[k]);
+    const w=watchList(),n=more?40:10;$("#td-l").innerHTML=L.slice(0,n).map(x=>moverRow(x,k,D.news,w)).join("")||'<li class="empty">No stocks match.</li>';
+    $("#td-more").hidden=more||L.length<=n;
+    const sc=D.sectors.filter(x=>x[k]!=null).sort((a,b)=>b[k]-a[k]),mx=Math.max(...sc.map(x=>Math.abs(x[k])),.001);
+    $("#td-sn").textContent="typical stock, "+TD_WIN[k][2];
+    $("#td-i").innerHTML=sc.map(x=>`<button class="sc${x.i===C.ind?" on":""}" data-i="${esc(x.i)}" aria-pressed="${x.i===C.ind}"><span>${esc(x.i)}</span><span class="scb"><i class="${tone(x[k])}" style="${x[k]<0?"right":"left"}:50%;width:${Math.abs(x[k])/mx*50}%"></i></span><b class="${tone(x[k])}">${signed(x[k])}</b></button>`).join("");
+    saved()};
+  const today=new Date(Date.now()+19800e3).toISOString().slice(0,10),end=new Date(Date.now()+19800e3+21*864e5).toISOString().slice(0,10);
+  const res=S.summary.filter(r=>r.next_earnings&&r.next_earnings>=today&&r.next_earnings<=end).sort((a,b)=>a.next_earnings<b.next_earnings?-1:a.next_earnings>b.next_earnings?1:(b.mcap||0)-(a.mcap||0));
+  $("#td-r").innerHTML=res.length?`<ul class="rs">${res.slice(0,8).map(r=>`<li><a href="#company-${enc(r.symbol)}">${esc(r.name.replace(/ (Ltd|Limited)\.?$/,""))}</a><span class="mono note">${esc(dayName(r.next_earnings))}</span></li>`).join("")}</ul><p class="note" style="margin:8px 0 0">Next 3 weeks${res.length>8?`, first 8 of ${res.length}`:""}. Yahoo's expected dates, which can change.</p>`:'<p class="muted" style="margin:0">None in the next 3 weeks.</p>';
+  const pick=(id,key)=>{$("#"+id).onclick=e=>{const b=e.target.closest("button");if(!b)return;C[key]=b.dataset.x;more=false;save();$("#"+id).querySelectorAll("button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});draw()}};
+  pick("td-win","win");pick("td-dir","dir");
+  $("#td-size").onchange=e=>{C.size=+e.target.value;more=false;save();draw()};$("#td-ind").onchange=e=>{C.ind=e.target.value;more=false;save();draw()};
+  $("#td-i").onclick=e=>{const b=e.target.closest("[data-i]");if(!b)return;C.ind=C.ind===b.dataset.i?"":b.dataset.i;$("#td-ind").value=C.ind;more=false;save();draw()};
+  $("#td-more").onclick=()=>{more=true;draw()};
+  S.onWatch=()=>{if(S.cur==="today"&&$("#td-w"))saved()};
+  draw();
+}
+document.addEventListener("his:watch",()=>S.onWatch&&S.onWatch());
 
 /* ================= SCREEN ================= */
 function viewScreen(){
@@ -456,7 +554,7 @@ async function viewCompany(sym){
   v.innerHTML=`
   <div class="grid" style="gap:var(--s4)">
    <div class="row between" style="align-items:flex-end">
-    <div><div class="row" style="gap:10px"><h1>${esc(c.name)}</h1><span class="mono muted">${esc(c.symbol)}</span></div>
+    <div><div class="row" style="gap:10px"><h1>${esc(c.name)}</h1><span class="mono muted">${esc(c.symbol)}</span>${starBtn(sym,watchList().includes(sym))}</div>
      <div class="row" style="margin-top:6px"><a href="#sector-${S.sectorKeys.indexOf(c.industry)}" class="pill p-neutral" style="text-decoration:none">${esc(c.industry)}</a>${verdictPill(vd.label)}${ccPill(cc.status,cc.years_checked)}<span class="pill p-neutral">Buffett ${c.buffett.filter(b=>b.pass).length}/${c.buffett.length}</span></div></div>
     <div class="kpis" style="flex:1;max-width:760px">
      <div class="kpi"><b>${rs(m.price)}</b><span>close ${esc(m.price_date||"")}</span></div>
@@ -466,15 +564,17 @@ async function viewCompany(sym){
      <div class="kpi"><b style="color:${(m.ret_1y||0)>=0?"var(--good)":"var(--bad)"}">${pct(m.ret_1y)}</b><span>1y return</span></div>
     </div>
    </div>
+   ${c.split_pending?`<div class="note-warn">The price moved like a share split or bonus in the last 10 sessions and the history is not adjusted yet. PE, value and levels are not reliable until it is.</div>`:""}
+   <div class="jump" id="jump">${[["j-chart","Chart"],["j-value","Value"],["j-hist","Trends"],["j-quality","Quality"],["j-next","Results"],["j-years","Figures"]].map(([k,l])=>`<button data-j="${k}">${l}</button>`).join("")}</div>
    ${yrs<10?`<div class="banner">${yrs} years of fundamentals available${scr?` (${scr} from your Screener export)`:""}. The 10-year Coffee Can test and long valuation history need more years: export this company from Screener.in and drop the file in <span class="mono">data/screener_exports/</span>.</div>`:""}
    <div class="grid g2">
-    <div class="card"><div class="row between pc-head"><button class="fsx" id="fsx" aria-label="Exit full screen">✕ Exit</button><h3 class="pc-title">Price · support &amp; resistance</h3><select id="tf" aria-label="Time frame of each candle"${c.price.o&&c.price.o.some(x=>x!=null)?"":" hidden"}>${TFS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select><div class="row" id="rng">${["Auto","6M","1Y","3Y","5Y","10Y"].map(r=>`<button data-r="${r}" class="${r==="5Y"?"on":""}" title="${r==="Auto"?"The candles that matter: the levels in play and the recent move":r}">${r}</button>`).join("")}${["1D","5D","1M"].map(r=>`<button data-r="${r}" data-short hidden title="${{"1D":"Last session","5D":"Last 5 sessions","1M":"Last 21 sessions"}[r]}">${r}</button>`).join("")}<button data-r="Max" title="Everything stored">Max</button><button id="rpbtn" title="Bar replay" aria-label="Bar replay">⏯</button><button id="fsbtn" title="Full screen" aria-label="Full screen chart">⤢</button></div></div><div class="chart" id="ch-price"><div class="zlayer" id="zlayer"></div><div class="ztags" id="ztags"></div></div>
+    <div class="card" id="j-chart"><div class="row between pc-head"><button class="fsx" id="fsx" aria-label="Exit full screen">✕ Exit</button><h3 class="pc-title">Price · support &amp; resistance</h3><select id="tf" aria-label="Time frame of each candle"${c.price.o&&c.price.o.some(x=>x!=null)?"":" hidden"}>${TFS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select><div class="row" id="rng">${["Auto","6M","1Y","3Y","5Y","10Y"].map(r=>`<button data-r="${r}" class="${r==="5Y"?"on":""}" title="${r==="Auto"?"The candles that matter: the levels in play and the recent move":r}">${r}</button>`).join("")}${["1D","5D","1M"].map(r=>`<button data-r="${r}" data-short hidden title="${{"1D":"Last session","5D":"Last 5 sessions","1M":"Last 21 sessions"}[r]}">${r}</button>`).join("")}<button data-r="Max" title="Everything stored">Max</button><button id="rpbtn" title="Bar replay" aria-label="Bar replay">⏯</button><button id="fsbtn" title="Full screen" aria-label="Full screen chart">⤢</button></div></div><div class="chart" id="ch-price"><div class="zlayer" id="zlayer"></div><div class="ztags" id="ztags"></div></div>
      <div class="rp" id="rp" hidden><button id="rp-back" title="Back one bar" aria-label="Back one bar">◀︎</button><button id="rp-play" title="Play" aria-label="Play">▶︎</button><button id="rp-fwd" title="Forward one bar" aria-label="Forward one bar">▶︎|</button>
       <select id="rp-speed" aria-label="Replay speed"><option value="1000">1 bar/s</option><option value="500" selected>2 bars/s</option><option value="200">5 bars/s</option><option value="100">10 bars/s</option></select>
       <button id="rp-pick" title="Choose a new start">Start…</button><button id="rp-exit">Exit</button><span class="dt" id="rp-dt"></span><span class="hint" id="rp-hint"></span></div>
      <div class="row between pc-foot" style="margin-top:8px"><div class="legend" id="lg-lv"></div>
       <select id="lvset" aria-label="Support and resistance settings"><option value="both">Zones: daily + 5-min</option><option value="daily">Zones: daily</option><option value="given">Zones: 5-minute</option><option value="off">Zones: off</option></select><label class="row" style="gap:4px"><input type="checkbox" id="lvrange"> ranges</label><label class="row" style="gap:4px"><input type="checkbox" id="lvpivot"> pivot lines</label><label class="row" style="gap:4px"><input type="checkbox" id="lvhist"> history</label></div><div class="note" id="tf-note"></div><div class="note" id="rg-note" style="margin-top:6px"></div><div id="lv-list"></div></div>
-    <div class="card"><h3>Why it looks ${esc((vd.label||"").replace("Looks ","").toLowerCase()||"this way")}</h3>
+    <div class="card" id="j-value"><h3>Why it looks ${esc((vd.label||"").replace("Looks ","").toLowerCase()||"this way")}</h3>
      ${vd.signals?`<p class="note" style="margin-top:0">Based on ${vd.signals} of 3 signals (reverse DCF, own history, peer-justified PE)${vd.signals<3?". Fewer signals means lower confidence":""}.</p>`:""}${(vd.parts||[]).length?`<div style="margin:0 0 12px">${vd.parts.map(p=>{const v=Math.max(-1,Math.min(1,p.s/2));return`<div style="margin:6px 0"><div class="row between"><span>${esc(p.name)} <span class="note">· ${(p.share*100).toFixed(0)}% weight</span></span><span class="note">${esc(p.detail)}</span></div><div class="bar" title="left = cheap, right = expensive"><i class="${v<0?"":"neg"}" style="left:${v<0?50+v*50:50}%;width:${Math.abs(v)*50}%"></i><i style="left:50%;width:1px;background:var(--muted)"></i></div></div>`}).join("")}<div class="row between note"><span>← cheap</span><span>expensive →</span></div></div>`:""}<ul class="reasons">${(vd.reasons||[]).map(r=>`<li>${esc(r)}</li>`).join("")||"<li class='muted'>No strong signal either way.</li>"}</ul>
      ${d.fair_value?`<div style="margin-top:var(--s4)"><h3 style="margin-bottom:8px">DCF value per share (FCFE, Damodaran-style)</h3>
       <div class="fv"><div><span class="note">Bear (g ${pct(d.expected_growth-0.04,0)})</span><b>${rs(d.fair_value.bear)}</b></div><div><span class="note">Base (g ${pct(d.expected_growth,0)})</span><b>${rs(d.fair_value.base)}</b></div><div><span class="note">Bull (g ${pct(d.expected_growth+0.04,0)})</span><b>${rs(d.fair_value.bull)}</b></div></div>
@@ -483,21 +583,21 @@ async function viewCompany(sym){
     </div>
    </div>
    <div class="grid g2e">
-    <div class="card"><div class="row between"><h3>Valuation history</h3><div class="row" id="vm">${[["pe","PE"],["pb","P/B"],["ev_ebitda","EV/EBITDA"],["ps","P/S"]].map(([k,l],i)=>`<button data-k="${k}" class="${i===(c.financial?1:0)?"on":""}">${l}</button>`).join("")}</div></div>
+    <div class="card" id="j-hist"><div class="row between"><h3>Valuation history</h3><div class="row" id="vm">${[["pe","PE"],["pb","P/B"],["ev_ebitda","EV/EBITDA"],["ps","P/S"]].map(([k,l],i)=>`<button data-k="${k}" class="${i===(c.financial?1:0)?"on":""}">${l}</button>`).join("")}</div></div>
      <div class="chart sm" id="ch-val"></div><div class="legend" id="lg-val"></div></div>
     <div class="card"><div class="row between"><h3>Fundamentals by year</h3><select id="fm" aria-label="Fundamental metric">${[["revenue","Revenue"],["net_income","Net profit"],["ebitda","EBITDA"],["fcf","Free cash flow"],["roce","ROCE"],["roe","ROE"],["opm","Operating margin"],["npm","Net margin"],["de","Debt / Equity"],["eps","EPS"]].filter(([k])=>c.annual.some(a=>a[k]!=null)).map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select></div>
      <div class="chart sm" id="ch-fund"></div><div class="legend"><span><i style="background:${PAL[0]}"></i>${esc(c.symbol)}</span><span class="note">Bars are fiscal years. Dashed line is the sector median today.</span></div></div>
    </div>
    <div class="grid g3">
-    <div class="card"><h3>Coffee Can test</h3>${coffeeGrid(cc)}<p class="note">Saurabh Mukherjea's rule: revenue growth above 10% and ${cc.metric} above 15% in every one of the last 10 years. ${esc(cc.note||"")}</p></div>
+    <div class="card" id="j-quality"><h3>Coffee Can test</h3>${coffeeGrid(cc)}<p class="note">Saurabh Mukherjea's rule: revenue growth above 10% and ${cc.metric} above 15% in every one of the last 10 years. ${esc(cc.note||"")}</p></div>
     <div class="card"><h3>Buffett-style quality</h3>${c.buffett.map(b=>`<div class="check"><span>${esc(b.name)}<br><span class="note">${esc(b.value)}</span></span><span class="pill ${b.pass?"p-good":"p-bad"}">${b.pass?"Yes":"No"}</span></div>`).join("")||"<p class='muted'>Not enough data.</p>"}</div>
     <div class="card"><h3>Where the return came from</h3>${decomp(c.decomposition)}</div>
    </div>
    <div class="grid g2e">
     <div class="card"><h3>What this company does differently from its sector</h3>${peerDiff(c)}</div>
-    <div class="card"><h3>Results expectations</h3>${estimates(c)}</div>
+    <div class="card" id="j-next"><h3>Results expectations</h3>${estimates(c)}</div>
    </div>
-   <div class="card"><h3>Annual figures (₹ crore)</h3><div id="annual-t"></div><p class="note">Source per year: ${Object.entries(c.sources||{}).map(([y,s])=>y+" "+s).join(" · ")}</p></div>
+   <div class="card" id="j-years"><h3>Annual figures (₹ crore)</h3><div id="annual-t"></div><p class="note">Source per year: ${Object.entries(c.sources||{}).map(([y,s])=>y+" "+s).join(" · ")}</p></div>
    <div class="grid g2e">
     <div class="card"><h3>Announcements</h3>${feedHtml(c.events.slice(0,15),false)||"<p class='muted'>No announcements collected yet. The daily run keeps adding them.</p>"}</div>
     <div class="card"><h3>About</h3><p class="prose" style="margin:0">${esc(c.about||"")}</p>${c.website?`<p><a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.website)}</a></p>`:""}</div>
@@ -862,13 +962,14 @@ async function viewSetups(){
   let D;try{D=await setupsData()}catch(e){v.innerHTML='<div class="empty">Setups appear after the next daily build.</div>';return}
   const [L,ZA,LS]=await Promise.all([getJSON("data/research_live.json").catch(()=>null),getJSON("data/zones/_all.json").catch(()=>null),liveSignals().catch(()=>null)]);
   let R=await suRules();
-  if((location.hash.slice(1)||"setups")!=="setups")return;
+  if(location.hash.slice(1)!=="setups")return;
   const C=callLoad(),P=D.patterns||PATNAME,dates=[...new Set(D.recent.map(r=>r.date))].sort().reverse();
   const ZM={};(ZA&&ZA.rows||[]).forEach(r=>ZM[r.sym]=r);
   const LM={};(L&&L.predictions||[]).forEach(p=>LM[p.symbol+"|"+p.date+"|"+p.pattern]=p);const ZL=(L&&L.zones)||[];
   const SM={};(LS||[]).forEach(x=>{(SM[x.c.sym+"|"+x.c.date+"|"+x.c.pattern]=SM[x.c.sym+"|"+x.c.date+"|"+x.c.pattern]||[]).push(x)});
   const r2=x=>x==null||!isFinite(x)?"–":(x>0?"+":"")+nf(x,2),pc=x=>x==null?"–":Math.round(x*100)+"%",px=x=>x==null?"–":"₹"+nf(x,x<100?2:0);
   const opt=(a,val)=>a.map(([x,l])=>`<option value="${esc(String(x))}"${String(x)===String(val)?" selected":""}>${esc(l)}</option>`).join("");
+  const past=L&&L.overall&&L.overall.all;
   const W=[["level","Level strength"],["pattern","Pattern quality"],["volume","Volume"],["trend","Trend fit"]];
   v.innerHTML=`<style>.calls{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
    .call{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;cursor:pointer;display:flex;flex-direction:column;gap:8px}
@@ -881,11 +982,11 @@ async function viewSetups(){
    .cset{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.cset fieldset{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0}
    .cset legend{font-weight:600;font-size:13px;padding:0 4px}.cset label{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:13px;margin:4px 0}</style>
   <div class="grid" style="gap:var(--s3)">
-   <div class="row between" style="flex-wrap:wrap;gap:8px"><h1 style="margin:0">Calls</h1><div class="row" style="gap:8px">
+   <div class="row between" style="flex-wrap:wrap;gap:8px"><h1 style="margin:0">Setups</h1><div class="row" style="gap:8px">
      <select id="c-days" aria-label="Days">${opt([[1,"Latest day ("+(dates[0]||"")+")"],[3,"Last 3 days"],[5,"Last 5 days"]],C.days)}</select>
      <select id="c-need" aria-label="Evidence needed">${opt([[1,"1+ reasons"],[2,"2+ reasons"],[3,"3+ reasons"],[4,"All 4 reasons"]],C.need)}</select>
      <div class="cseg" id="c-view" role="group" aria-label="Show on each card">${[["chart","Chart"],["text","Text"]].map(([k,l])=>`<button data-view="${k}" class="${C.view===k?"on":""}" aria-pressed="${C.view===k}">${l}</button>`).join("")}</div></div></div>
-   <div id="c-pin"></div>
+   ${past&&past.n?`<p class="note" style="margin:0">Past result: these setups averaged ${r2(past.avg)}R a trade over ${nf(past.n,0)} trades since ${esc((L.period||[""])[0].slice(0,4))}. Use them to time an entry, not as a reason to buy.</p>`:""}<div id="c-pin"></div>
    <div id="c-list"></div>
    <details class="card" id="c-set"><summary style="cursor:pointer;font-weight:600">Call settings</summary>
     <div class="cset" style="margin-top:10px">
@@ -1363,11 +1464,11 @@ async function viewNews(){
   const v=$("#view");v.innerHTML='<div class="empty">Loading…</div>';
   let ev=[];try{ev=await getJSON("data/events.json")}catch(e){}
   const subj=[...new Set(ev.map(e=>e.subject).filter(Boolean))].sort();
-  v.innerHTML=`<div class="grid" style="gap:var(--s4)"><div><h1>Announcements</h1><p class="muted" style="margin:4px 0 0">Nifty 500 filings from NSE's public feeds, collected after market close on weekdays. History grows from the day the app started.</p></div>
-   <div class="row"><select id="ns" aria-label="Type"><option value="">All types</option>${subj.map(s=>`<option>${esc(s)}</option>`).join("")}</select><input id="nq" placeholder="Filter by symbol" aria-label="Filter by symbol"></div>
+  v.innerHTML=`<div class="grid" style="gap:var(--s4)"><div><h1>Filings</h1><p class="muted" style="margin:4px 0 0">What Nifty 500 companies told the exchange, collected after market close on weekdays.</p></div>
+   <div class="row"><select id="ns" aria-label="Type"><option value="">All types</option>${subj.map(s=>`<option>${esc(s)}</option>`).join("")}</select><input id="nq" placeholder="Filter by symbol" aria-label="Filter by symbol"><label class="row" style="gap:6px"><input type="checkbox" id="nr"> routine notices</label></div>
    <div class="card" id="nf"></div></div>`;
-  const draw=()=>{const s=$("#ns").value,q=$("#nq").value.trim().toUpperCase();const it=ev.filter(e=>(!s||e.subject===s)&&(!q||e.symbol.includes(q))).slice(0,200);$("#nf").innerHTML=feedHtml(it)||"<p class='muted'>Nothing yet.</p>"};
-  $("#ns").onchange=draw;$("#nq").oninput=draw;draw();
+  const draw=()=>{const s=$("#ns").value,q=$("#nq").value.trim().toUpperCase();const it=ev.filter(e=>(s||$("#nr").checked||!e.routine)&&(!s||e.subject===s)&&(!q||e.symbol.includes(q))).slice(0,200);$("#nf").innerHTML=feedHtml(it)||"<p class='muted'>Nothing yet.</p>"};
+  $("#ns").onchange=draw;$("#nr").onchange=draw;$("#nq").oninput=draw;draw();
 }
 
 
@@ -1597,5 +1698,5 @@ function viewMethod(){
   }catch(e){$("#view").innerHTML='<div class="empty">Could not load data: '+esc(e.message)+'</div>'}
 })();
 </script>
-<script src="assets/ask-claude.js?v=2"></script>
-<script src="assets/notes.js?v=1"></script>
+<script src="assets/ask-claude.js?v=3"></script>
+<script src="assets/notes.js?v=2"></script>

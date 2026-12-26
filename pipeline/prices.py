@@ -190,14 +190,16 @@ def append_bhavcopies(symbols: list[str], lookback_days=10) -> list[str]:
     return fetched
 
 
+SPLIT_FALL, SPLIT_RISE = 0.6, 1.7  # a one-day close ratio outside these limits is treated as a split or bonus
+
+
+def unadjusted_split(df: pd.DataFrame, bars=10) -> bool:
+    """Did a close in the last ``bars`` candles move like a split or bonus the history has not been adjusted for?"""
+    r = (df["close"] / df["close"].shift()).tail(bars)
+    return bool(((r < SPLIT_FALL) | (r > SPLIT_RISE)).any())
+
+
 def corporate_action_suspects(symbols: list[str]) -> list[str]:
-    """Stocks whose latest close moved like a split or bonus (more than -40% / +70% in a day) and need re-adjusting."""
-    out = []
-    for s in symbols:
-        df = load_prices(s)
-        if len(df) < 2:
-            continue
-        r = df["close"].iloc[-1] / df["close"].iloc[-2]
-        if r < 0.6 or r > 1.7:
-            out.append(s)
-    return out
+    """Stocks to download again because of a split-like move. Yahoo can adjust its history a day or more after the
+    event, so a stock stays on this list for 10 sessions or until its history is adjusted."""
+    return [s for s in symbols if unadjusted_split(load_prices(s))]

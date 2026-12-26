@@ -36,6 +36,7 @@ How to answer:
 - This is a research aid, not investment advice. You can explain what the numbers suggest and what would change the picture, but do not tell him to buy or sell; mention that once only if he asks for a recommendation.`;
 
   const SUGGEST = {
+    today: ["Why did the top movers move?", "Which sectors led and lagged?", "Which of these moves have real news behind them?"],
     screen: ["What stands out on this screen?", "Which of these pass Coffee Can and still look cheap?", "Explain the columns"],
     company: ["Why does it get this verdict?", "Explain the levels on the price chart", "What would make it fair value?", "Summarise the quality checks"],
     sector: ["Who is the best business in this sector?", "What does the market reward here?", "Which peer looks mispriced?"],
@@ -138,7 +139,7 @@ How to answer:
     }
     flushP(); flushL(); return out;
   }
-  const tabKey = () => { const h = decodeURIComponent(location.hash.slice(1)) || "screen"; return (h.match(/^(screen|company|sector|factors|news|scrip|method)/) || [, "screen"])[1]; };
+  const tabKey = () => { const h = decodeURIComponent(location.hash.slice(1)) || "today"; return (h.match(/^(today|screen|company|sector|factors|news|scrip|method)/) || [, "screen"])[1]; };
 
   /* ---------- screen snapshot ---------- */
   function cardTitle(el) { const c = el.closest(".card"); const h = c && c.querySelector("h1,h2,h3"); return h ? h.textContent.trim() : ""; }
@@ -211,8 +212,8 @@ How to answer:
   }
   async function snapshot() {
     const view = document.getElementById("view"), tab = tabKey();
-    const tabName = (document.querySelector("#tabs a.on") || {}).textContent || tab;
-    const parts = [`Tab: ${tabName}`, `Address: ${location.hash || "#screen"}`, `Data: ${(document.getElementById("asof") || {}).textContent || ""}`];
+    const tabName = (document.querySelector("#subtabs a.on") || {}).textContent || tab;
+    const parts = [`Tab: ${tabName}`, `Address: ${location.hash || "#today"}`, `Data: ${(document.getElementById("asof") || {}).textContent || ""}`];
     const ctl = controls(view); if (ctl.length) parts.push("Controls set: " + ctl.join(" · "));
     const vp = inViewport(view); if (vp.length) parts.push("Sections in view right now: " + vp.join(" · "));
     const tip = document.getElementById("tip"); if (tip && tip.offsetParent && tip.textContent.trim()) parts.push("Tooltip showing: " + tip.textContent.trim());
@@ -233,7 +234,7 @@ How to answer:
   }
   function refreshCtx() {
     const t = tabKey(); const extra = t === "company" && S.lastCompany ? " · " + S.lastCompany : t === "sector" && S.lastSector ? " · " + S.lastSector : "";
-    ctxBar.textContent = "Looking at: " + ((document.querySelector("#tabs a.on") || {}).textContent || t) + extra + ". Each question sends this screen to Claude.";
+    ctxBar.textContent = "Looking at: " + ((document.querySelector("#subtabs a.on") || {}).textContent || t) + extra + ". Each question sends this screen to Claude.";
   }
   function openSettings(show) { setBox.hidden = !show; if (show) { q("#ac-key").value = getKey(); q("#ac-model").value = getModel(); q("#ac-key").focus(); } }
   async function getClient() {

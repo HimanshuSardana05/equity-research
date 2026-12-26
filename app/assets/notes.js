@@ -47,7 +47,7 @@
     const h = decodeURIComponent(location.hash.slice(1));
     if (/zones\.html/.test(location.pathname)) return "Zones" + (h ? " · " + h : "");
     if (h.startsWith("company-")) return h.slice(8);
-    const t = document.querySelector("#tabs a.on"); return t ? t.textContent.trim() : "Setups";
+    const t = document.querySelector("#subtabs a.on"); return t ? t.textContent.trim() : "Today";
   }
   const pageUrl = () => location.pathname.split("/").pop() + location.hash;
 

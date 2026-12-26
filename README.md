@@ -6,8 +6,11 @@ undervalued and says why. Research tooling only; this is not investment advice.
 
 ## What's in it
 
-| Tab | What it answers |
+The pages sit in five sections: Today, Ideas, Company, Screen and More (`app/assets/nav.js`). On a phone the sections are at the bottom.
+
+| Page | What it answers |
 |---|---|
+| Today: Movers | Main gainers, losers and volume of the day, week (5 sessions) and month (21 sessions), each with the headline that best fits the move; market breadth, sectors, saved stocks and results expected soon (pipeline/movers.py) |
 | Setups | Recent candle patterns at support or resistance and the evidence behind each. Every card shows the last 30 candles with zones and levels; the Chart / Text switch brings back the written reasons |
 | Surprises | Stocks to watch because unexpected news and an unusual move arrived together, each with its headlines and a chart with support and resistance (pipeline/surprises.py) |
 | Ranges | Stocks moving inside a range or channel now, or that broke out of one in the last 20 sessions, each with its chart (pipeline/ranges.py) |
@@ -15,7 +18,7 @@ undervalued and says why. Research tooling only; this is not investment advice.
 | Company | Price chart, valuation history (PE, P/B, EV/EBITDA, P/S) against its own median and the sector median, fundamentals by year, reverse DCF, fair-value range, Coffee Can grid, Buffett checks, where the return came from, how it differs from peers, results expectations, filings |
 | Sector peers | Sector median valuation through time, what the market rewards in the sector, peer fundamentals by year, a peer table with quality-justified PE |
 | Factor vs factor | Scatter any two measures across the universe or one sector, coloured by valuation verdict |
-| Announcements | NSE filings for Nifty 500 companies, accumulated daily |
+| Today: Filings | NSE filings for Nifty 500 companies, accumulated daily. Routine compliance notices are hidden until asked for |
 | Method | The valuation logic and its assumptions |
 | Zones (zones.html) | Zone-to-zone behaviour: for any stock, each deflection, whether it reached the opposite zone, time spent in zones and zones broken per breakout; plus a deflecting vs directional screener (pipeline/zones.py) |
 
@@ -50,7 +53,7 @@ Charts use TradingView's open-source [lightweight-charts](https://github.com/tra
 * **Saturday morning**: a full price re-sync from Yahoo (which picks up split adjustments) and a larger fundamentals refresh.
 * **On push** of a Screener export or app change: a rebuild.
 
-Raw history (`data/raw/`) is committed so the record keeps growing. The site's JSON is regenerated on every run and deployed to GitHub Pages; it isn't committed.
+Raw history (`data/raw/`) is committed so the record keeps growing. It includes a weekly record of every verdict (`data/raw/verdicts.csv`), so verdicts can later be checked against prices. The site's JSON is regenerated on every run and deployed to GitHub Pages; it isn't committed.
 
 ## Run locally
 
