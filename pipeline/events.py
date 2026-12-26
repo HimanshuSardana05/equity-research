@@ -96,6 +96,16 @@ def fetch_feeds(universe: list[dict]) -> dict:
     return added
 
 
+# compliance notices that say nothing about the business
+ROUTINE = re.compile(
+    r"trading window|newspaper publication|security cover|redemption|payment of interest|dues certificate|esop|esos|esps|"
+    r"loss of share certificate|duplicate share|record date updates|certificate under|depositor", re.I)
+
+
+def is_routine(e: dict) -> bool:
+    return bool(ROUTINE.search(e.get("subject") or ""))
+
+
 def load_events(kind: str) -> list[dict]:
     path = EVENTS / f"{kind}.jsonl"
     out = []

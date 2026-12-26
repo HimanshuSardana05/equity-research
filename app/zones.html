@@ -25,7 +25,7 @@ header.mast{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;backgroun
 .mast .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-block:10px}
 .brand{font-family:var(--f-display);font-weight:700;font-size:19px;display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .brand img{width:30px;height:30px}
-.back{color:var(--muted);text-decoration:none;font-weight:500;padding:6px 10px;border-radius:6px}.back:hover{background:var(--soft);color:var(--ink)}
+nav.tabs{display:flex}nav.tabs a{text-decoration:none;font-weight:500;white-space:nowrap}
 .search{margin-left:auto;position:relative;flex:0 1 260px;min-width:0}
 input,button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
 .search input{width:100%}
@@ -72,10 +72,13 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
 </style>
 
 <header class="mast"><div class="wrap">
-  <a class="brand" href="./"><img src="assets/logo-64.png" alt="" width="30" height="30">Zones</a>
-  <a class="back" href="./#setups">← Research desk</a>
+  <a class="brand" href="./"><img src="assets/logo-64.png" alt="" width="30" height="30"><span class="bn">Nifty 500 Research Desk</span></a>
+  <nav class="tabs" id="tabs" aria-label="Main"></nav>
   <div class="search"><input id="q" placeholder="Find a stock" autocomplete="off" aria-label="Find a stock"><div class="sugg" id="sugg" hidden></div></div>
-</div></header>
+</div>
+<nav class="subtabs wrap" id="subtabs" aria-label="Pages in this section"></nav></header>
+<script src="assets/nav.js?v=1"></script>
+<script>HisNav.draw("zones.html","./")</script>
 
 <main class="wrap" id="main">
   <section class="top">
@@ -284,4 +287,4 @@ function search(){
   select(S.rows.some(r=>r.sym===h)?h:(saved&&S.rows.some(r=>r.sym===saved)?saved:(S.rows.some(r=>r.sym==="ITC")?"ITC":S.rows[0].sym)),false);
 })();
 </script>
-<script src="assets/notes.js?v=1"></script>
+<script src="assets/notes.js?v=2"></script>

@@ -24,7 +24,7 @@ import pandas as pd
 from common import EVENTS, RAW, SITE_DATA, now_iso, read_json, write_json
 from events import load_events
 from news import _names, short_name
-from prices import load_prices
+from prices import load_prices, unadjusted_split
 
 SESSIONS = 5            # sessions looked at on every run
 KEEP_DAYS = 45          # how long picks stay in the stored history
@@ -240,9 +240,8 @@ def session_frame(sym: str) -> pd.DataFrame:
 
 
 def unadjusted(p: pd.DataFrame, bars=70) -> bool:
-    """A split or bonus the price history has not been adjusted for yet (same limits as prices.corporate_action_suspects)."""
-    r = 1 + p["r"].tail(bars)
-    return bool(((r < 0.6) | (r > 1.7)).any())
+    """A split or bonus the price history has not been adjusted for yet (same limits as the daily check in prices)."""
+    return unadjusted_split(p, bars)
 
 
 def since_when(p: pd.DataFrame, i: int) -> str:

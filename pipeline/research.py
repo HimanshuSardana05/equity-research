@@ -686,7 +686,8 @@ def live_predictions(recent_rows: list[list], cols: list[str], syms: list[str], 
                     "verdict": leaf.get("verdict"), "alert": bool(ok),
                     "rules": leaf["rules"]})
     out.sort(key=lambda z: (z["date"], z["exp_r"]), reverse=True)
-    return {"run": R["run"], "predictions": out, "zones": R.get("zones", []), "split": R.get("split_date")}
+    return {"run": R["run"], "predictions": out, "zones": R.get("zones", []), "split": R.get("split_date"), "overall": R.get("overall"),
+            "labelled": R.get("labelled"), "period": R.get("period")}
 
 
 if __name__ == "__main__":
