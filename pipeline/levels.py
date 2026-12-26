@@ -2,7 +2,7 @@
 
 The indicator was designed for 5-minute candles. On daily candles its windows mean much longer spans
 (e.g. 72-bar pivots = ~3.5 months either side), so we compute two sets:
-  * "given":  the class exactly as supplied
+  * "given":  the class exactly as supplied: zones from 5-minute candles (intraday.py), swing levels from daily ones
   * "daily":  same logic, parameters rescaled for daily bars (see DailyLevelIndicator)
 """
 from __future__ import annotations
@@ -63,9 +63,16 @@ def compute_levels_full(sym: str, prices: pd.DataFrame) -> dict:
     out = compute_levels(prices)
     try:
         hist = history_for(sym, prices)
+        extra = structures_for(sym, prices)
+        out["given"]["zones"] = extra["zones"]
+        out["given"]["zone_sessions"] = extra["zone_sessions"]
+        given = hist.get("given") or {}
+        given["lv"] = [[extra["zone_history"].get(t, []), lv[1]] for t, lv in zip(given.get("t", []), given.get("lv", []))]
         for key, _, _ in SETS:
             out[key]["history"] = segments(hist.get(key, {}))
+        out["ranges"], out["pivot_lines"] = extra["ranges"], extra["pivot_lines"]
     except Exception as e:
+        out["given"]["zones"] = []  # never the daily-candle ones
         out["history_error"] = str(e)[:200]
     return out
 
@@ -79,13 +86,21 @@ import json
 import os
 from concurrent.futures import ProcessPoolExecutor
 
-from common import ROOT
+from common import ROOT, read_json, write_json
+from intraday import zones_by_session
+from pivot_lines import lines_by_session
 from prices import provisional_date
+from ranges import find_ranges, tick_size
 
 HIST_BARS = 500           # about two trading years of history
 CACHE = ROOT / "data" / "cache" / "levels"
 CACHE_VERSION = 2
 SETS = (("daily", DailyLevelIndicator, 600), ("given", LevelIndicator, 400))
+
+
+def _compact_zones(z: pd.DataFrame) -> list:
+    return [[round(float(r.low), 2), round(float(r.high), 2), int(r.touches), {"above": 1, "below": -1}.get(r.side, 0)]
+            for r in z.itertuples()]
 
 
 def _bar_levels(ind, c: pd.DataFrame) -> list:
@@ -95,8 +110,7 @@ def _bar_levels(ind, c: pd.DataFrame) -> list:
         s = ind.swingLevels(c)
     except Exception:
         return [[], []]
-    zones = [[round(float(r.low), 2), round(float(r.high), 2), int(r.touches), {"above": 1, "below": -1}.get(r.side, 0)]
-             for r in z.itertuples()]
+    zones = _compact_zones(z)
     swings = [[round(float(r.price), 2), 1 if r.side == "high" else -1, bool(r.broken)] for r in s.itertuples()]
     return [zones, swings]
 
@@ -190,10 +204,60 @@ def segments(hist: dict) -> dict:
     return {"zones": fmt(zones), "swings": fmt(swings)}
 
 
+# ---------------------------------------------------------------------------
+# 5-minute zones, ranges and channels, and pivot lines. Worked out from scratch on every run: about a second a stock.
+# ---------------------------------------------------------------------------
+STRUCTURES = ROOT / "data" / "cache" / "structures"
+STRUCTURE_BARS = 750      # ranges and channels that ended before this many candles ago are left out (three years)
+
+
+def structures_for(sym: str, prices: pd.DataFrame, fresh=False) -> dict:
+    """What this run's precompute stored for the stock, or worked out now."""
+    path = STRUCTURES / f"{sym.replace('&', '_')}.json"
+    p = prices.dropna(subset=["open", "high", "low", "close"])
+    stamp = [len(p), p.index[-1].strftime("%Y-%m-%d"), float(p["close"].iloc[-1])] if len(p) else [0]
+    if not fresh:
+        old = read_json(path) or {}
+        if old.get("stamp") == stamp:
+            return old
+    out = {"stamp": stamp, "zones": [], "zone_sessions": 0, "zone_history": {}, "ranges": [], "pivot_lines": []}
+    if len(p) >= 60:
+        high, low, close = (p[k].to_numpy(float) for k in ("high", "low", "close"))
+        day = p.index.strftime("%Y-%m-%d").tolist()
+        tick, n = tick_size(close[-1]), len(p)
+        z = zones_by_session(sym, p)
+        out["zone_history"] = {t: _compact_zones(v["zones"]) for t, v in z.items()}
+        if day[-1] in z:
+            out["zones"], out["zone_sessions"] = _records(z[day[-1]]["zones"]), z[day[-1]]["sessions"]
+        for o in find_ranges(high, low, close, tick):
+            if o["end"] is None or o["end"] >= n - STRUCTURE_BARS:
+                out["ranges"].append({
+                    "kind": o["kind"], "from": day[o["start"]], "found": day[o["id"]], "slope": round(o["slope"], 6),
+                    "to": day[o["end"]] if o["end"] is not None else None, "why": o["reason"],
+                    "steps": [[day[s[0]], *(round(x, 2) for x in s[1:])] for s in o["steps"]],
+                    "touches": [[day[t], 1 if edge == "upper" else -1] for t, edge in o["touches"]]})
+        # each line once, with the stretches of days it was in force
+        open_, sess = {}, lines_by_session(high, low, tick, HIST_BARS)
+        for i, lines in enumerate(sess, n - len(sess)):
+            for price, kind, bar in lines:
+                k = (price, kind, bar)
+                if k in open_ and open_[k]["e"] == i - 1:
+                    open_[k]["e"] = i
+                else:
+                    open_[k] = {"p": round(price, 2), "side": kind, "pivot": day[bar], "s": i, "e": i}
+                    out["pivot_lines"].append(open_[k])
+        out["pivot_lines"] = [{"p": x["p"], "side": x["side"], "pivot": x["pivot"], "from": day[x["s"]], "to": day[x["e"]]}
+                              for x in out["pivot_lines"]]
+    write_json(path, out)
+    return out
+
+
 def _warm(sym: str):
     from prices import load_prices
     try:
-        history_for(sym, load_prices(sym))
+        prices = load_prices(sym)
+        history_for(sym, prices)
+        structures_for(sym, prices, fresh=True)
         return sym, None
     except Exception as e:
         return sym, str(e)[:200]

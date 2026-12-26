@@ -18,6 +18,18 @@ undervalued and says why. Research tooling only; this is not investment advice.
 | Method | The valuation logic and its assumptions |
 | Zones (zones.html) | Zone-to-zone behaviour: for any stock, each deflection, whether it reached the opposite zone, time spent in zones and zones broken per breakout; plus a deflecting vs directional screener (pipeline/zones.py) |
 
+## Levels on the Company chart
+
+| Level | Read from | Code |
+|---|---|---|
+| Support and resistance zones (default) | 5-minute candles, up to 100 sessions. Yahoo serves only the last 60 days, so `data/cache/intraday` collects them and the window fills up over the first two months | `pipeline/intraday.py`, `pipeline/level_indicator.py` |
+| Daily zones | Daily candles, 250 sessions. Setups, Surprises, Backtest, Research and Zones all use these, because 5-minute history is too short to test on | `pipeline/levels.py` |
+| Swing levels | Daily candles | `pipeline/level_indicator.py` |
+| Ranges and channels | Daily candles, from the first one stored | `pipeline/ranges.py` |
+| Pivot lines | Daily candles over the whole history with 2 either side, standing in for 15-minute candles with 48 either side | `pipeline/pivot_lines.py` |
+
+Check the detectors with `python -m unittest discover tests`.
+
 Charts use TradingView's open-source [lightweight-charts](https://github.com/tradingview/lightweight-charts).
 
 ## Data sources and terms of use
