@@ -69,5 +69,18 @@ class Verdicts(unittest.TestCase):
                 self.assertEqual([r["date"] for r in csv.DictReader(f)], ["2026-01-02", "2026-01-09"])
 
 
+
+class SingleStockDownload(unittest.TestCase):
+    def test_one_stock_is_saved_when_yahoo_groups_by_ticker(self):
+        """The re-adjustment after a split often downloads a single stock."""
+        import prices
+        cols = ["Open", "High", "Low", "Close", "Adj Close", "Volume"]
+        d = pd.DataFrame([[1.0, 2, 1, 2, 2, 100]] * 3, columns=cols, index=pd.bdate_range("2025-01-01", periods=3))
+        grouped = pd.concat({prices.yf_symbol("ABC"): d}, axis=1)
+        for data in (grouped, d):
+            with mock.patch("yfinance.download", return_value=data), mock.patch.object(prices, "save_prices") as save:
+                self.assertEqual(prices.backfill_yf(["ABC"]), ["ABC"])
+                self.assertEqual(len(save.call_args[0][1]), 3)
+
 if __name__ == "__main__":
     unittest.main()

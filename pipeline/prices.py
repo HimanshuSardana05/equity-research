@@ -113,7 +113,7 @@ def backfill_yf(symbols: list[str], period="max", batch=50):
                            group_by="ticker", progress=False, threads=True)
         for s, t in zip(chunk, tickers):
             try:
-                d = data[t] if len(tickers) > 1 else data
+                d = data[t] if isinstance(data.columns, pd.MultiIndex) else data  # one stock can come either way
                 d = d[["Open", "High", "Low", "Close", "Volume"] + (["Adj Close"] if "Adj Close" in d else [])].dropna(subset=["Close"])
                 if d.empty:
                     continue
