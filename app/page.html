@@ -105,6 +105,8 @@ body.fs-on{overflow:hidden}body.fs-on .ac-fab,body.fs-on .ac-panel{display:none!
 .rp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;padding:8px;border:1px solid var(--accent);border-radius:8px;background:color-mix(in srgb,var(--accent) 8%,transparent)}
 .rp button{min-width:40px;font-size:15px}.rp .dt{font-family:var(--f-mono);font-size:13px;font-weight:600;margin-left:auto}
 .rp .hint{font-size:12px;color:var(--muted);flex-basis:100%}
+/* a chart that cannot be dragged: let taps and swipes reach the card and the page (the chart library swallows them) */
+.chart.still>*{pointer-events:none}
 .rngs{position:absolute;inset:0;width:100%;height:100%;color:var(--accent)}.rngs .b{fill:currentColor;opacity:.3}.rngs .in{fill:currentColor;opacity:.05}.rngs .t{fill:currentColor}.rngs .old{opacity:.45}
 .lvtab{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
 .lvtab th,.lvtab td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left}
@@ -342,7 +344,7 @@ function route(){
   const h=decodeURIComponent(location.hash.slice(1))||"setups";
   const prev=S.cur;if(prev&&prev!==h)viewSave(prev);S.cur=h;
   if(h.startsWith("company")){if(prev&&!prev.startsWith("company")){S.backTo=prev;S.backDepth=1}else if(prev!==h&&!S.navReplace)S.backDepth++}
-  else S.backTo=null;
+  else{S.backTo=null;S.fsBack=S.keepFs=false;S.focusRange=null}
   S.navReplace=false;
   const done=routeView(h);Promise.resolve(done).then(()=>{if(h.startsWith("company"))backBtn();else viewRestore(h)});
 }
@@ -517,12 +519,12 @@ async function viewCompany(sym){
   const zl=$("#zlayer"),LV=c.levels||{},CH={};
   // link day-to-day pieces of the same level (same side, overlapping, on consecutive candles) so each level
   // can be drawn only from the day it appeared to the day it was dropped or broken
-  const chains=set=>CH[set]||(CH[set]=levelChains((LV[set]||{}).history,IDX));
+  const chains=(set,L)=>{const k=set+(L&&L.daily?"+daily":"");return CH[k]||(CH[k]=levelChains((L||LV[set]||{}).history,IDX))};
   const drawLevels=()=>{if(!zl.isConnected)return;
     const set=$("#lvset").value;plines.forEach(x=>pl.removePriceLine(x));plines=[];zl.innerHTML="";$("#ztags").innerHTML="";
-    const L0=LV[set]||{zones:[],swings:[]},showR=$("#lvrange").checked,showP=$("#lvpivot").checked;
+    const L0=levelSet(LV,set),showR=$("#lvrange").checked,showP=$("#lvpivot").checked;
     const replay=RP.on&&RP.idx!=null&&RP.idx<DATA.length-1,asOf=replay?DATA[RP.idx].time:LV.as_of;
-    const H=chains(set),act=x=>x.from<=asOf&&x.to>=asOf;
+    const H=replay?chains(set):chains(set,L0),act=x=>x.from<=asOf&&x.to>=asOf;
     const zStart=z=>{const m=(H.zones||[]).find(h=>act(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:(z.since||z.firstPivotTime)};
     const wStart=w=>{const m=(H.swings||[]).find(h=>act(h)&&h.p===w.price&&h.side===(w.side==="high"?1:-1));return m?m.start:(w.since||w.pivotTime)};
     const L=replay?{history:H,
@@ -564,7 +566,7 @@ async function viewCompany(sym){
         what=a.end==null?RNAME[o.kind]:`${RNAME[o.kind]} (${o.why==="expiry"?"expired":cl>st[2]+a.move?"broke up":"broke down"} ${esc(o.to)})`,inf=`since ${esc(o.from)} · found ${esc(o.found)}`;
         return[{tag:"RT",col:"--accent",what:what+" top",lvl:f(st[1],st[2]),d:dist((st[1]+st[2])/2+a.move),info:inf},{tag:"RB",col:"--accent",what:what+" bottom",lvl:f(st[3],st[4]),d:dist((st[3]+st[4])/2+a.move),info:inf}]}),
       ...[pv.filter(x=>x.p>last).sort((a,b)=>a.p-b.p)[0],pv.filter(x=>x.p<=last).sort((a,b)=>b.p-a.p)[0]].filter(Boolean).map(x=>({tag:"PL",col:"--muted",what:"Pivot line "+(x.p>last?"above":"below"),lvl:nf(x.p,x.p<100?2:0),d:dist(x.p),info:`${x.side>0?"high":"low"} of ${esc(x.pivot)}`}))].sort((a,b)=>(b.d??0)-(a.d??0));
-    $("#lv-list").innerHTML=rows.length?`<div class="tablewrap"><table class="lvtab"><thead><tr><th></th><th class="hs">Level</th><th class="n">₹</th><th class="n">vs close</th><th class="hs">Detail</th></tr></thead><tbody>${rows.map(r=>`<tr><td><span class="tag" style="background:var(${r.col})">${r.tag}</span></td><td class="hs">${r.what}</td><td class="n">${r.lvl}</td><td class="n">${r.d==null?"–":(r.d>0?"+":"")+r.d.toFixed(1)+"%"}</td><td class="note hs">${r.info}</td></tr>`).join("")}</tbody></table></div><p class="note" style="margin:6px 0 0">${replay&&!(H.zones||[]).length&&!(H.swings||[]).length?"No level history for this stock yet. ":""}Bright bands and tags are ${replay?"the levels on "+esc(asOf):"today’s levels"}. Each level is drawn only from the day it appeared; faint bands and lines are earlier levels, shown only for the days they were in effect (using only the candles up to each day). ${set==="off"?"":`Zones appear only when price is within ${set==="given"?"1":"3"} daily ATR of them.`}${set==="given"&&replay&&!zs.length?" 5-minute zones go back only a few months.":set==="given"&&!replay&&LV.given&&LV.given.zone_sessions&&LV.given.zone_sessions<100?` They come from 5-minute candles of the last ${LV.given.zone_sessions} sessions, growing to 100.`:""} Close ₹${nf(last,last<100?2:0)}.</p>`:"";
+    $("#lv-list").innerHTML=rows.length?`<div class="tablewrap"><table class="lvtab"><thead><tr><th></th><th class="hs">Level</th><th class="n">₹</th><th class="n">vs close</th><th class="hs">Detail</th></tr></thead><tbody>${rows.map(r=>`<tr><td><span class="tag" style="background:var(${r.col})">${r.tag}</span></td><td class="hs">${r.what}</td><td class="n">${r.lvl}</td><td class="n">${r.d==null?"–":(r.d>0?"+":"")+r.d.toFixed(1)+"%"}</td><td class="note hs">${r.info}</td></tr>`).join("")}</tbody></table></div><p class="note" style="margin:6px 0 0">${replay&&!(H.zones||[]).length&&!(H.swings||[]).length?"No level history for this stock yet. ":""}Bright bands and tags are ${replay?"the levels on "+esc(asOf):"today’s levels"}. Each level is drawn only from the day it appeared; faint bands and lines are earlier levels, shown only for the days they were in effect (using only the candles up to each day). ${set==="off"?"":`Zones appear only when price is within ${set==="given"&&(replay||!L0.daily)?"1":"3"} daily ATR of them.`}${!replay&&L0.daily?" No 5-minute zone is near this price, so these are the daily zones.":""}${set==="given"&&replay&&!zs.length?" 5-minute zones go back only a few months.":set==="given"&&!replay&&!L0.daily&&LV.given&&LV.given.zone_sessions&&LV.given.zone_sessions<100?` They come from 5-minute candles of the last ${LV.given.zone_sessions} sessions, growing to 100.`:""} Close ₹${nf(last,last<100?2:0)}.</p>`:"";
   };
   const redraw=()=>requestAnimationFrame(()=>requestAnimationFrame(drawLevels));
   {let key="";const ref=P.c.find(x=>x!=null)||1;const watch=()=>{if(!zl.isConnected)return;
@@ -572,7 +574,7 @@ async function viewCompany(sym){
     if(k!==key){const first=!key;key=k;if(!first)drawLevels()}requestAnimationFrame(watch)};requestAnimationFrame(watch)}
   pc.timeScale().subscribeVisibleLogicalRangeChange(redraw);
   try{new ResizeObserver(redraw).observe($("#ch-price"))}catch(e){}
-  {const K="his.lv",el={set:$("#lvset"),ranges:$("#lvrange"),pivots:$("#lvpivot")};let v={set:"given",ranges:true,pivots:true};try{v={...v,...JSON.parse(localStorage.getItem(K)||"{}")}}catch(e){}
+  {const K="his.lv",el={set:$("#lvset"),ranges:$("#lvrange"),pivots:$("#lvpivot")};const v=levelSettings();
     el.set.value=v.set;el.ranges.checked=v.ranges;el.pivots.checked=v.pivots;$("#lvhist").onchange=redraw;
     Object.values(el).forEach(x=>x.onchange=()=>{try{localStorage.setItem(K,JSON.stringify({set:el.set.value,ranges:el.ranges.checked,pivots:el.pivots.checked}))}catch(e){}redraw()})}
   const ts=pc.timeScale(),rpEl=$("#rp");
@@ -599,7 +601,7 @@ async function viewCompany(sym){
   const fsOpen=()=>fsCard.classList.contains("fs");let nativeFs=false;
   const fsEnter=async()=>{if(fsOpen())return;fsSet(true);try{history.pushState({fs:1},"")}catch(e){}
     try{if(fsCard.requestFullscreen){await fsCard.requestFullscreen();nativeFs=true;await screen.orientation?.lock?.("landscape")}}catch(e){}};
-  const fsExit=()=>{if(!fsOpen())return;fsSet(false);try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}
+  const fsExit=()=>{if(!fsOpen())return;fsSet(false);if(S.fsBack){S.fsBack=false;history.back();return}try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}
     try{screen.orientation?.unlock?.()}catch(e){}if(history.state&&history.state.fs)history.back()};
   $("#fsbtn").onclick=fsEnter;$("#fsx").onclick=fsExit;
   window.addEventListener("popstate",()=>{if(fsOpen()&&document.body.contains(fsCard)){fsSet(false);try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}}});
@@ -611,8 +613,8 @@ async function viewCompany(sym){
      if(!N||!N.list.some(x=>x.sym===sym)){try{const D=await setupsData(),R=await suRules();
        N={list:D.recent.filter(r=>r.date===D.as_of&&suPass(r,R)).map(r=>({sym:r.symbol,date:r.date,sc:suScore(r,R),pattern:r.pattern,dir:r.dir})).sort((a,b)=>b.sc-a.sc),i:0}}catch(e){return}}
      let i=N.list[N.i]&&N.list[N.i].sym===sym?N.i:N.list.findIndex(x=>x.sym===sym);if(i<0||!navEl.isConnected)return;N.i=i;S.setupNav=N;const it=N.list[i];
-     navEl.innerHTML=`<button data-d="-1" aria-label="Previous setup" title="Previous setup"${i===0?" disabled":""}>‹</button><span class="t"><b class="sym">${esc(sym)}</b> · ${i+1}/${N.list.length} · <span style="color:var(${it.dir>0?"--good":"--bad"})">${it.dir>0?"▲":"▼"} ${esc(PATSHORT[it.pattern]||"")}</span> · ${it.sc}</span><button data-d="1" aria-label="Next setup" title="Next setup"${i===N.list.length-1?" disabled":""}>›</button>`;navEl.hidden=false;
-     navEl.onclick=e=>{const b=e.target.closest("button[data-d]");if(!b||b.disabled)return;const j=i+(+b.dataset.d),n=N.list[j];N.i=j;S.focusSetup={sym:n.sym,date:n.date};S.keepFs=fsOpen();
+     navEl.innerHTML=`<button data-d="-1" aria-label="Previous" title="Previous"${i===0?" disabled":""}>‹</button><span class="t"><b class="sym">${esc(sym)}</b> · ${i+1}/${N.list.length} · ${it.range?`<span style="color:var(${it.dir>0?"--good":it.dir<0?"--bad":"--accent"})">${esc(it.label)}</span>`:`<span style="color:var(${it.dir>0?"--good":"--bad"})">${it.dir>0?"▲":"▼"} ${esc(PATSHORT[it.pattern]||"")}</span> · ${it.sc}`}</span><button data-d="1" aria-label="Next" title="Next"${i===N.list.length-1?" disabled":""}>›</button>`;navEl.hidden=false;
+     navEl.onclick=e=>{const b=e.target.closest("button[data-d]");if(!b||b.disabled)return;const j=i+(+b.dataset.d),n=N.list[j];N.i=j;if(n.range)S.focusRange=n.range;else S.focusSetup={sym:n.sym,date:n.date};S.keepFs=fsOpen();
        if(fsOpen())fsSet(false);S.navReplace=true;location.replace("#company-"+enc(n.sym))}})()}
   const t0=c.price.t[0]||"",yrsHist=c.price.t.length?(new Date(c.price.t[c.price.t.length-1])-new Date(t0))/3.156e10:0;
   $("#rng").querySelectorAll("button").forEach(b=>{const y={"3M":.25,"6M":.5,"1Y":1,"3Y":3,"5Y":5,"10Y":10}[b.dataset.r];if(y&&y>yrsHist+0.5)b.hidden=true});
@@ -630,6 +632,8 @@ async function viewCompany(sym){
       if(x){const ln=pl.createPriceLine({price:x.dir>0?x.lo:x.hi,color:x.dir>0?css("--good"):css("--bad"),lineWidth:2,lineStyle:0,axisLabelVisible:true,title:""});
         $("#ch-price").closest(".card").insertAdjacentHTML("afterbegin",`<div class="banner" style="margin-bottom:8px">${esc(f.date)}: ${esc(PATNAME[x.pattern])} · ${esc(x.level)} ${nf(x.lo,x.lo<100?2:0)}${x.hi!==x.lo?"–"+nf(x.hi,x.hi<100?2:0):""} · score ${x.score}</div>`)}}
     setTimeout(()=>$("#ch-price").scrollIntoView({block:"center"}),50)}
+  if(S.focusRange&&S.focusRange.symbol===sym){const i=IDX[S.focusRange.from];S.focusRange=null;
+    if(i!=null){pc.timeScale().setVisibleLogicalRange({from:i-10,to:DATA.length+3});$("#rng").querySelectorAll("button").forEach(x=>x.classList.remove("on"))}}
   $("#rng").onclick=e=>{const b=e.target.closest("button");if(!b||!b.dataset.r)return;$("#rng").querySelectorAll("button[data-r]").forEach(x=>x.classList.toggle("on",x===b));setR(b.dataset.r)};
 
   // valuation chart
@@ -1355,8 +1359,8 @@ async function viewNews(){
 // opt.bars: show exactly that many candles, with no dragging or zooming; opt.level = {lo,hi}: the level a setup formed at,
 // drawn too when it is no longer one of today's levels
 function levelChart(el,c,mark,opt={}){
-  el.innerHTML='<div class="zlayer"></div><div class="ztags"></div>';const zl=$(".zlayer",el),tl=$(".ztags",el);
-  const P=c.price,IDX=candleIndex(P),D=candleData(P),L=(c.levels||{}).daily||{},H=levelChains(L.history,IDX),asOf=(c.levels||{}).as_of,last=D.length?D[D.length-1].close:null;
+  el.classList.toggle("still",!!opt.bars);el.innerHTML='<div class="zlayer"></div><div class="ztags"></div>';const zl=$(".zlayer",el),tl=$(".ztags",el);
+  const P=c.price,IDX=candleIndex(P),D=candleData(P),LV=c.levels||{},L=levelSet(LV,opt.set||"daily"),H=levelChains(L.history,IDX),asOf=LV.as_of,last=D.length?D[D.length-1].close:null;
   const zs=(L.zones||[]).map(z=>({...z,kind:z.side==="above"?"res":z.side==="below"?"sup":"in"})),swings=L.swings||[];
   const words=zs.slice(),sl=opt.level;if(sl&&!zs.some(z=>z.low<=sl.hi*1.002&&z.high>=sl.lo*0.998)&&!swings.some(w=>w.price>=sl.lo*0.998&&w.price<=sl.hi*1.002))
     zs.push({low:sl.lo,high:sl.hi,mid:(sl.lo+sl.hi)/2,kind:"set"});
@@ -1378,11 +1382,11 @@ function levelChart(el,c,mark,opt={}){
   const watch=()=>{if(!zl.isConnected)return;
     const k=[last&&pl.priceToCoordinate(last),last&&pl.priceToCoordinate(last*1.1),pc.timeScale().logicalToCoordinate(0),el.clientWidth,el.clientHeight].join();
     if(k!==key){key=k;plines.forEach(x=>pl.removePriceLine(x));plines=[];zl.innerHTML="";tl.innerHTML="";
-      const W=paintLevels({pc,pl,host:el,zl,tl,zs:opt.range?[]:zs,swings:opt.range?[]:swings,last,zStart:z=>t0(zStart(z),z.firstPivotTime),wStart:w=>t0(wStart(w),w.pivotTime),IDX,plines});if(rl.length)paintRanges({pc,pl,zl,W,list:rl,IDX,at})}
+      const W=paintLevels({pc,pl,host:el,zl,tl,zs,swings,last,zStart:z=>t0(zStart(z),z.firstPivotTime),wStart:w=>t0(wStart(w),w.pivotTime),IDX,plines});if(rl.length)paintRanges({pc,pl,zl,W,list:rl,IDX,at});
+      if(opt.pivots)(LV.pivot_lines||[]).filter(on).forEach(x=>plines.push(pl.createPriceLine({price:x.p,color:css("--muted"),lineWidth:1,lineStyle:1,axisLabelVisible:false,title:""})))}
     requestAnimationFrame(watch)};
   pc.timeScale().setVisibleLogicalRange(opt.bars?{from:D.length-opt.bars,to:D.length+1.2}:{from:autoFrom(D.length,H,IDX,asOf),to:D.length+3});requestAnimationFrame(watch);
-  if(opt.range)return"";
-  const rw=rl.map(o=>{const a=rangeAt(o,at,IDX),f=(k,j)=>nf(o.steps[o.steps.length-1][k]+a.move,last<100?2:0)+"–"+nf(o.steps[o.steps.length-1][j]+a.move,last<100?2:0);
+  const rw=opt.range?"":rl.map(o=>{const a=rangeAt(o,at,IDX),f=(k,j)=>nf(o.steps[o.steps.length-1][k]+a.move,last<100?2:0)+"–"+nf(o.steps[o.steps.length-1][j]+a.move,last<100?2:0);
     return`<span><i style="background:var(--accent)"></i>${a.end==null?`In a ${RNAME[o.kind].toLowerCase()}: ${f(3,4)} to ${f(1,2)}`:`${RNAME[o.kind]} ended ${esc(dayName(o.to))}`}</span>`}).join("");
   // nearest level each side of the close, in words
   const all=[...words.map(z=>({lo:z.low,hi:z.high})),...swings.map(w=>({lo:w.price,hi:w.price}))],lab=z=>z.lo===z.hi?rs(z.lo):rs(z.lo)+"–"+nf(z.hi,z.hi<100?2:0),d=p=>(p/last-1)*100;
@@ -1443,6 +1447,12 @@ async function viewSurprises(){
   $("#sp-days").onchange=draw;$("#sp-dir").onchange=draw;$("#sp-type").onchange=draw;draw();
 }
 
+// the levels of one set; with no 5-minute zone near the price, the daily zones stand in
+function levelSet(LV,set){const L=LV[set]||{zones:[],swings:[]},d=LV.daily||{};if(set!=="given"||(L.zones||[]).length||!(d.zones||[]).length)return L;
+  return{...L,zones:d.zones,history:{zones:(d.history||{}).zones||[],swings:(L.history||{}).swings||[]},daily:true}}
+// what the Company chart is set to show, kept on this device
+function levelSettings(){let v={set:"given",ranges:true,pivots:true};try{v={...v,...JSON.parse(localStorage.getItem("his.lv")||"{}")}}catch(e){}return v}
+
 /* ================= RANGES: stocks in a range or channel, or just out of one ================= */
 async function viewRanges(){
   const v=$("#view");v.innerHTML='<div class="empty">Loading ranges…</div>';let D;try{D=await getJSON("data/ranges.json")}catch(e){v.innerHTML='<div class="empty">Ranges are not available yet. They appear after the next update.</div>';return}
@@ -1453,20 +1463,22 @@ async function viewRanges(){
    <div class="row"><select id="rg-w" aria-label="Where price is"><option value="">In one now</option><option value="top">Near the top</option><option value="bottom">Near the bottom</option><option value="up">Just broke up</option><option value="down">Just broke down</option></select>
     <select id="rg-k" aria-label="Kind"><option value="">All kinds</option><option value="range">Range</option><option value="rising">Rising channel</option><option value="falling">Falling channel</option></select><span class="note" id="rg-n"></span></div>
    <div class="grid g2e" id="rg-l"></div></div>`;
-  let io=null;const f=(x,p)=>nf(p,x.close<100?2:0);
+  let io=null;const f=(x,p)=>nf(p,x.close<100?2:0),LS=levelSettings();
   const gap=(x,[lo,hi])=>{const d=(x.close<lo?lo:x.close>hi?hi:x.close)/x.close-1;return d?` (${d>0?"+":"−"}${Math.abs(d*100).toFixed(1)}%)`:" (price is in it)"};
   const draw=()=>{clearCharts();if(io)io.disconnect();const w=$("#rg-w").value,k=$("#rg-k").value;
     const L=D.rows.filter(x=>(!k||x.kind===k)&&(w==="up"||w==="down"?x.out===w:!x.to&&(!w||(w==="top"?x.pos>=0.8:x.pos<=0.2))));
     if(w==="up"||w==="down")L.sort((a,b)=>a.to<b.to?1:-1);else L.sort((a,b)=>Math.min(a.pos,1-a.pos)-Math.min(b.pos,1-b.pos));
     $("#rg-n").textContent=L.length+(L.length===1?" stock":" stocks");
     $("#rg-l").innerHTML=L.map((x,i)=>`<article class="card"><div class="row between" style="flex-wrap:nowrap;align-items:baseline"><div><a class="sp-nm" href="#company-${enc(x.symbol)}">${esc(x.name)}</a> <span class="mono note">${esc(x.symbol)}</span></div><b class="mono">${rs(x.close)}</b></div>
-      <div class="row" style="margin:6px 0 8px"><span class="pill p-neutral">${RNAME[x.kind]}</span>${x.to?`<span class="pill ${x.out==="up"?"p-good":x.out==="down"?"p-bad":"p-neutral"}">${x.out==="up"?"Broke up":x.out==="down"?"Broke down":"Expired"} ${esc(dayName(x.to))}</span>`:x.pos>=0.8?'<span class="pill p-warn">Near the top</span>':x.pos<=0.2?'<span class="pill p-warn">Near the bottom</span>':""}</div>
-      <div class="chart sp-c rg-c" data-i="${i}"></div>
+      <div class="row" style="margin:6px 0 8px"><span class="pill p-neutral">${RNAME[x.kind]}</span>${x.to?`<span class="pill ${x.out==="up"?"p-good":x.out==="down"?"p-bad":"p-neutral"}">${x.out==="up"?"Broke up":x.out==="down"?"Broke down":"Expired"} ${esc(dayName(x.to))}</span>`:x.pos>=0.8?'<span class="pill p-warn">Near the top</span>':x.pos<=0.2?'<span class="pill p-warn">Near the bottom</span>':""}<button class="rg-fs" data-i="${i}" style="margin-left:auto" title="Full screen" aria-label="Open ${esc(x.symbol)} full screen">⤢</button></div>
+      <div class="chart sp-c rg-c" data-i="${i}" style="cursor:pointer"></div><div class="legend rg-lv" style="margin-top:8px"></div>
       <p class="note" style="margin:8px 0 0">${x.to?"When it ended: top":"Top"} ₹${f(x,x.top[0])}–${f(x,x.top[1])}${x.to?"":gap(x,x.top)}, bottom ₹${f(x,x.bottom[0])}–${f(x,x.bottom[1])}${x.to?"":gap(x,x.bottom)}. Since ${esc(dayName(x.from))}${x.from.slice(0,4)!==(D.as_of||"").slice(0,4)?" "+x.from.slice(0,4):""}.</p></article>`).join("")||'<div class="empty">No stock matches right now.</div>';
     io=new IntersectionObserver(es=>es.forEach(async e=>{const el=e.target;if(!e.isIntersecting){dropChart(el);return}if(el._pc)return;const x=L[+el.dataset.i];
       let c;try{c=await company(x.symbol)}catch(_){el.innerHTML='<div class="empty">Chart not available.</div>';return}
-      if(!el.isConnected||el._pc)return;const n=candleData(c.price).length-(candleIndex(c.price)[x.from]??0);levelChart(el,c,null,{bars:Math.max(40,n+10),range:x})}),{rootMargin:"300px"});
-    document.querySelectorAll(".rg-c").forEach(e=>io.observe(e))};
+      if(!el.isConnected||el._pc)return;const n=candleData(c.price).length-(candleIndex(c.price)[x.from]??0);$(".rg-lv",el.parentElement).innerHTML=levelChart(el,c,null,{bars:Math.max(40,n+10),range:x,set:LS.set==="off"?"given":LS.set,pivots:LS.pivots})}),{rootMargin:"300px"});
+    document.querySelectorAll(".rg-c").forEach(e=>io.observe(e));
+    document.querySelectorAll(".rg-c,.rg-fs").forEach(e=>e.onclick=()=>{const i=+e.dataset.i,x=L[i];S.setupNav={list:L.map(y=>({sym:y.symbol,range:y,dir:y.to?(y.out==="up"?1:-1):0,label:y.to?"Broke "+y.out:RNAME[y.kind]})),i};
+      S.focusRange=x;S.keepFs=S.fsBack=true;goCompany(x.symbol)})};
   $("#rg-w").onchange=draw;$("#rg-k").onchange=draw;draw()}
 
 /* ================= NEWS FOR ONE SCRIP ================= */
