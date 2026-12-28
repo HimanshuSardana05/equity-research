@@ -7,26 +7,26 @@
   "ret": 0.1462,
   "market": 0.0,
   "z": 6.0875,
-  "volx": 51.4007,
+  "volx": 51.4045,
   "close": 523.2,
   "state": "traded",
-  "type": "other",
-  "score": 85,
+  "type": "policy",
+  "score": 95,
   "parts": {
    "price": 40,
    "volume": 20,
    "buzz": 20,
-   "event": 5
+   "event": 15
   },
-  "news_n": 7,
+  "news_n": 10,
   "news_usual": 0.5,
   "record": "biggest one-day gain in its price history",
   "links": [
    {
-    "t": "Tenneco Clean Air shares rally over 14%, amid heavy trading volume",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUpMYlJVcGxUcHFqaE9fSE4wMDVaek5rbHRXUU9fbVJUUkZsZldmZjZLQ3gtd2wwLUpSdXhiYWkycjdHcW9GX1JHZE9Yc1dOd1JWMnF3ZE5kUW0zcHRCdzF5NzJVMjZCdHlSLVZ5VWRYS3lzN19Tb1NJZERXbWdSLVdDWThaQmtqdURwLVhOR1Q0cnZ5dEs5VVM2bE5fRVVuLTE1TllCR2FVWGtrRGlRbVJJc19XS2dqVGxWS2llamdlRjZZRDgwamZTRdIB0AFBVV95cUxPQzN1VnV2Xzh6SjlRdkhwUFJVLXRxX09ZdENjaEhCN2tocHg2RnpZeXlkT3RncHpOb281MW9mdlNudThOcUktOTdzQUtvbGFRQkxzNzNpOUZJU1F3T3BnSTloc0NSVHRaYWxtNC0tbGEzYmdiSm93UFlsNTZTSlg5c2ZZV1NTVzZOSzlwNGJ5RXFCTnEtSHhUZ3FMSFpTQk5LaC1kVUtvdTZTOFM4T0RwTXJaWW9MajVYTmdPalFNR1dvV2Y3Z1c5b1ViZ3BMU1Q5?oc=5",
-    "at": "2026-12-28T14:16"
+    "t": "Tenneco Clean Air shares rally 15% amid heavy trading volume: Govt to begins assessment of 25 GW clean air projects",
+    "src": "ET Now",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQakh2aGYxaGNncGp0YVZQZDBtaS1tN2tsWVFqWV9UWkNMSmJwbXlrVEVDcnl3LVhvbnZRaGZxcGd3ck9uNVgxZ3Z3WVBzdjZHckRKMXN2OUhha1V3bkhaMF9hbHN3OFJoS3lpN0ZiNEpKMDlSV2NzOUR2R1ctR1NyVXBqamE2RnBER2RQOHA4VFF3eWJnQUpTZTlfOGU1T3pMMnM1aURSQ2RIN3ZkUzREMXpxSVhSMFpFUzNzUnhLSWU2bUVsYWFsSlFqd1RBTGFCdlRHTko2QUEyZkRBbm93ZkRualVIMzRPeHZVNVFYdGp3VjN6OUpUONIB_gFBVV95cUxQY1daOFdtWkgxbERfNGExN3czaUthSnFiZzN6SV9DMkozRjViNlRCQ25CQ3YzUkVXbnNiNkdPTlBzZTB3TGdsUDVIY0ZXdWhxbURrREJyQml1QjZtUE5aWDJtVmtlalVCNUNieFJtUmcyUzB1QmlkMS1LZVV3OEwybDQ5ZDhRSEw3d0FiVFdKenF3Z3JXMndmNXBqNUp6TTQtT0pOcTZxYTBneThWR3pwWWVfSHlBNFJuck4yQXlaWlFCVG1MaXRVUWRBWmJ6THZycHBNYUtYZDQ3dDYyYl9fRmVBVkNldUtDOUFRdVQ3b2xBUGZoSXVwbFJoR0VxZw?oc=5",
+    "at": "2026-12-28T15:08"
    },
    {
     "t": "Suzlon Energy, Inox Wind, Tenneco Clean Air Shares Rally Up To 7% As Centre Reviews 25 GW Wind Projects",
@@ -41,10 +41,10 @@
     "at": "2026-12-28T12:58"
    },
    {
-    "t": "Tenneco Clean Air India Ltd Surges 10.63% to Day's High of Rs 506.9 — Outperforms Sector by 11.2 Percentage Points",
-    "src": "MarketsMojo",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkxKdHFOM1B6UlJ1QjB0UkhURk84bzI5QldQMFh1OG51YmhHOTI5c3lQVUg5WlNnclB1TE5CQkFTZWR2Z1dDdEFtQzZSUXpPTFFJaG1Gdk43UFN4Z3JualRRbzhKbkVHaXlOYlh2WlplcS1mVmVIZTRNb1pYY3ZTSFJOaDhfc1JoX2k1STVxTHRvcndPMXpudkF5X1g1ZXhlQTNMREtUcWl1dzVQdnU5SXItMTNHTjNDaTFkX1czY1JhQlowUmRiZjdMVmlFMlhF?oc=5",
-    "at": "2026-12-28T12:24"
+    "t": "Tenneco Clean Air India share price jumps 14%: What's driving the surge? Check growth triggers and key levels to watch",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWEZSM29UZ2RDUTBKeHA3NnRKa1dWcXdsbEZ0b3lKUm51XzNlOU4wNF93NmxXUDVTY1VIU0lDeENGSHhBWkJFa19RUDJqYXctdHFBR3BZLTI2UDR5NVZ2UU5PQk55MXB3cXROTmFxbDNYNHNORVJ6UUxkaGhLYnhTU3ljeWNyenBrbWdMOFJiZjFXVmFBYy1oQnBpbWpRNFFhRVBrXzN1RmNKVG9qaXN2aG9hT29nMHdEaXQwU1J2VmhpUFQ0UkdjXzZLVTFPNEZUems0RmI4QWx2VEc2ck5lanpLUHRxZ2tYb2Z5WWFHRE1BWElSS1FXZENsbVpkLUo3Nl9KNUNGS19NdEhob0V2RWlR0gGXAkFVX3lxTFBOV2pNY05XdVJ2R3hxMGZnWndhcTR0QmxJazJFeW9peHJNdTdSNWxQeE9uSTRqZzVTVkFiYzI1TlZjLTZQZjVLcWFPZ0VxbVV4X1c1YW14cm5VRzBJSkVnbWZlLThZbFpkQ2N4NlBxWWVXUzZWNVFBUmRRaFk2ODZxQ3lrdWgyZWdEOG9ESUs2NWt1Y0s3SjkzNkFYSF8tX3E4N3J2S3d2TXdWWXJKaExCNlJWZXpCRlpYQVdOcUlkYmJNcVIyQTlFRi1sMm1TMndLVmlNMDAwVzlfdGZJTVMxd0l6TVZjOUVZRmpIQUVhMm1qU2hsd1RqMnUtQl9vTTZvQ1pQZ09OSUVpMmw5ZTR2OThCblJ0Yw?oc=5",
+    "at": "2026-12-28T16:44"
    }
   ]
  },
@@ -56,7 +56,7 @@
   "ret": 0.0767,
   "market": 0.0,
   "z": 2.6639,
-  "volx": 10.6099,
+  "volx": 10.5995,
   "close": 21.2,
   "state": "traded",
   "type": "deal",
@@ -67,16 +67,10 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 54,
+  "news_n": 53,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 6 May 2026",
   "links": [
-   {
-    "t": "Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender",
-    "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOazJnOHRzREIyVDJfYzdFbFc0eWtQYTJiYW41RW16cTN1TGVwNE04OVQ1MVFTREgya3lIdmRUWUFzVzhkalRJc0ppSG9SMGd1YWZza1p5elJMXzdNemxldFlmMWlSb3k5SWhDSUMwQm9lRG1jeEZwV3RRSDhEQW5PcFFSTENpZ2RfdEhTQXNxYmUwQ19ZQTdtSmFzODBvUWJlVWhJQm9KakQ1bFJVbnJ4Wkpjc3VWQjFoNXV3QWhWSVNSMjZiQVZVb0taZkdDM0lOclhIT2FFNNIB3AFBVV95cUxOeHlyR3lHaExVUHptQjFMNW9EWm9abklYamF2NGZhWmdjbFFreTF1ZmZmXzllQUFySmFvREdvSUxjQkpKZ3lUbFV4anMxdEFzMldHbEhRTTRPOGNtMDV0TWZ0c0FYTmo2dFdGZG43cTZtTWY3NjkxcFpuUE1SeG5Od0lNRXhyNndmc2ZLUTBDVjJjNUROenVhdU8tYlgwUHhPbmRSakd3UjJxSlpLYVdKVklIeU56SUM3dVRzS3UyWFVaWndvb01jTVJDdWJTWVU2eDc5TFAzYVhhX1Nf?oc=5",
-    "at": "2026-12-28T10:25"
-   },
    {
     "t": "Yes Bank Stock Jumps Over 5% On Reports Of Acquisition By Japan's Sumitomo Mitsui",
     "src": "NDTV Profit",
@@ -93,7 +87,13 @@
     "t": "YES Bank Shares Surge as Japan’s SMFG Eyes 51% Stake in $8 Billion Deal",
     "src": "APAC Media",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYTNyZWFiUTZuWXBRTFJ6WmRhT084MC1tTUEzR3I4bTNxNXltSUN0MlpQdTlkYmd6elRyZmphRTBLNUxXVF92QXpsS3F5RUNCNVppeGZOV0VLNnN4QW9qVnRVdFdiT0lUX3g3RXVrdERnODJQYXBfT3BvU3paSTVHM05QR04tR0Y2bHUyWC1ROXN4U1k?oc=5",
-    "at": "2026-12-28T11:23"
+    "at": "2026-12-28T12:13"
+   },
+   {
+    "t": "YES Bank Board to Consider Fundraise on December 30 as Shares Gain 2.23 per cent",
+    "src": "Dalal Street Investment Journal",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTVY0UUkzX3lZZkliYlhCaFJNa1NzM2hvVFhmSW9Gay1JX2hVZWdNUEpiQWlGbGlLLVdlZnoyb2ZlUTY4MWhIdURKd2E2WWRzQk94SFcxUlBscmoxQTczakJjUVZNZ216RHNWUWVNd0RESXc3T1JTTUhjTVM2QzhrUldNVV83SVRZVkh0bTZXTmpoX1MtV2RrVC0wdncwUTZnLUNrLUl0RE4wTFZxYXlLQVVxenhFRF9sVTZTaVgydw?oc=5",
+    "at": "2026-12-28T10:14"
    }
   ]
  },
@@ -270,7 +270,7 @@
    "event": 12
   },
   "news_n": 15,
-  "news_usual": 19.0,
+  "news_usual": 18.0,
   "record": "biggest one-day fall since 23 Mar 2020",
   "links": [
    {
@@ -315,11 +315,11 @@
   "parts": {
    "price": 11,
    "volume": 20,
-   "buzz": 10,
+   "buzz": 9,
    "event": 11
   },
   "news_n": 6,
-  "news_usual": 2.2,
+  "news_usual": 2.3,
   "record": "biggest one-day fall since 4 Jun 2024",
   "links": [
    {
@@ -337,7 +337,7 @@
    {
     "t": "SJVN shares tumble 7% as 27% rally in two days hits brakes. Here's why",
     "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcENFS1QtU1lrUmxSNWpYaVZqWnhrZXlyTlJxQzZuY2JYNF9LdkxpOTYyQTFIOVFSeS12VGREOWtwQjVXbk92SGhjUlMzMzJvOHFRZ0hhNWppQzlidWZlMHVMWmc1cXc5RnVib2JVRElWUGpEV29xeGFHblZuN0h5OVVRRVhDZFRFM1d4X3F6TWNHbnludWd4aXJhOGx6ck5Da0dCUW11ZG56YlgzWUlwOXd4a3FKYVZjU0xRSF9ydXotUGg0bk1qWVBvSnpIaW11U2pPY2QyU1ZCUXVx0gHcAUFVX3lxTFBwQ0VLVC1TWWtSbFI1alhpVmpaeGtleXJOUnFDNm5jYlg0X0t2TGk5NjJBMUg5UVJ5LXZUZEQ5a3BCNVduT3ZIaGNSUzMzMm84cVFnSGE1amlDOWJ1ZmUwdUxaZzVxdzlGdWJvYlVESVZQakRXb3F4YUduVm43SHk5VVFFWENkVEUzV3hfcXpNY0dueW51Z3hpcmE4bHpyTkNrR0JRbXVkbnpiWDNZSXA5d3hrcUphVmNTTFFIX3J1ei1QaDRuTWpZUG9KekhpbXVTak9jZDJTVkJRdXE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNWh4Q3VocEJmOGwzdUprOXhtb3VSdElRd0k4WnZNZS0tY1ZjOFFBcFpTRktBUHdqQ0pOM1otSU5WbUZVQmtSN19WQ1BLc1FCUWZwdUwydDA3VjNraldfcHdFekZyZDNWWEd1QXRodHY3VlRxYnhWUDgzT1JqRWszMHkwU28yMjluV2I1OGJkRlhrLVkyUHlqOUJMTXpCNGhoWFljaV9lY0E4RERPS3pDcVNHdmpEalJMSVpFMjN1WXNzZmRfbG9NaktWcHpLNHR6MV9WelZtQdIB3AFBVV95cUxQcENFS1QtU1lrUmxSNWpYaVZqWnhrZXlyTlJxQzZuY2JYNF9LdkxpOTYyQTFIOVFSeS12VGREOWtwQjVXbk92SGhjUlMzMzJvOHFRZ0hhNWppQzlidWZlMHVMWmc1cXc5RnVib2JVRElWUGpEV29xeGFHblZuN0h5OVVRRVhDZFRFM1d4X3F6TWNHbnludWd4aXJhOGx6ck5Da0dCUW11ZG56YlgzWUlwOXd4a3FKYVZjU0xRSF9ydXotUGg0bk1qWVBvSnpIaW11U2pPY2QyU1ZCUXVx?oc=5",
     "at": "2026-12-24T12:36"
    },
    {
@@ -367,7 +367,7 @@
    "buzz": 20,
    "event": 15
   },
-  "news_n": 20,
+  "news_n": 19,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 23 Jun 2020",
   "links": [
@@ -416,8 +416,8 @@
    "buzz": 20,
    "event": 15
   },
-  "news_n": 10,
-  "news_usual": 1.3,
+  "news_n": 9,
+  "news_usual": 0.8,
   "record": "biggest one-day gain since 18 Mar 2026",
   "links": [
    {
@@ -433,16 +433,16 @@
     "at": "2026-12-23T14:07"
    },
    {
-    "t": "JBM Auto, Olectra Greentech shares rally up to 19%: Delhi plans to add 6,130 electric buses by FY29",
-    "src": "Dailyhunt",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWi1zZlVOMkNEUUtpSmxLR1JidU44TmFOc0c1RjVwUFFhc0J0ZDhRTXN2TUZGWUNjY1RtNFRoSElCNXZDVTJiSHZMQlJROFVnWUdmanZ3dWQ3NFJwZmx0NkpCTjY0amZmWnBzOWF3Mm9TcUd0Sm9XZ1d1MHd3XzFPQ05vWFY4QjNNNXVNQzVDbjVmQXQtQzB2b2dqZ1JkcUxoaHhIdDEtUUZsMlppTjJBU3B3WDZNaXZhazdVeHZIeGVIOEY2blZyRVRrbUlmRm9YZ2hxU0FyVUpyb3lzei1seFlsYWYwUnE1a2pWV3hfOVlnWGlXSlhCYUQ1Nk0xak5zUDBwWmcxVQ?oc=5",
-    "at": "2026-12-23T18:38"
-   },
-   {
     "t": "Olectra Greentech, JBM Auto shares surge up to 20%: What triggered a sharp rally? Decoded here for investors",
     "src": "Livemint",
     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbGY2T2pWaFIxU190aFd3VlY0QWMxYjU3di1Bc1ZEZFM5M0xTTG9EcEtBSDdPc2VBWlQ3UVJPdjhWWFNwNzJqdC1TbmE3azJLOWZfNWxpWDQ1VXVEWmtfSFpJQ3NWU1ZUcmo2a3EyMzcwMGxqWlJxdVFfalM1c2hRaWh1R3MtYmlQSWwzQ1lQekxlRmZxVG9Sb1Z4QlJxRDlpZk9yRURxcDc1WjVrZHA3QlJ6ZWNDT2ttV3BkbXpmdGhjb0tPcE1OY0thQ3ZtVzNkTUtvbnBjUjNWU1VKLWlFZEJTczY2SUdDQ3RDNmdIam02ME8xZVR6RVVDVGNkWDNWRHgwMtIBigJBVV95cUxQRUh2SlJoOHhERVNRcW5HbFN5c01PaHJqejVmQVJqSzl6ZVlJbm5vZ3QxSHQwQVBqM0R6eXlXdi1YYUJublItZUVSQTBJSFdha09DSEx2WE9ad0NYOEhVVjdsUEhVcUpqWXlSc2VGWE1MWi1IRFJXdFlKdENjQ180YXNTSXQ4LVJtUmYwVElmVkU5LUhUVERwV1kxbFdRblJjbWkxRVRKTHdJdFhHRzVGNndjbW5hakhfMU14dFB1M2lDQU9aQlRmc0E2c3MtbnNkcWVkSzJVcjNRQ1NIeFZkRVY0SkFXYjhfWVFZdE5qdDI5MmtiNTE4cGlSQzVPcks3Si1vQ2dhU1Jfdw?oc=5",
     "at": "2026-12-23T13:18"
+   },
+   {
+    "t": "Auto stocks today, December 23: Olectra Greentech surges 9.15%, Escorts Kubota gains 4.79%, Maruti Suzuki falls 1.98%",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFozMVkzb0czVWtsdVdqdzhZQ2YxdlBGUDZtVlVQZHcybURWeTcwU182THRCeTVURWlMVlpQWGNsNWFVMWlWME9aMUZFZE15ek9HQTF6NTQ5M0VzTkU5Q0JFVEJ1cHhoLVBBa3B1ZS1BYXhEUlFBQ1JBRjJ3U0ZmX1BYTWRyVktnNmo2S2x6ODNNUEEyX3kwX3E3TjBfcXRvTVNXbFQ3eDB3RjB3dUZnaGJZQllaQ01HQnctNnNUek56bUlzanFvZ01hQVN3MHJVRHNqSGlUVU5mTl9NUkpzX0FGaGtmZ1dnNmg1eHdWZWo?oc=5",
+    "at": "2026-12-23T11:18"
    }
   ]
  },
@@ -465,7 +465,7 @@
    "buzz": 20,
    "event": 12
   },
-  "news_n": 21,
+  "news_n": 20,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 28 Jul 2005",
   "links": [
@@ -496,6 +496,55 @@
   ]
  },
  {
+  "symbol": "CGCL",
+  "name": "Capri Global Capital Ltd.",
+  "industry": "Financial Services",
+  "date": "2026-12-23",
+  "ret": 0.1342,
+  "market": 0.0039,
+  "z": 4.3634,
+  "volx": 16.2006,
+  "close": 225.76,
+  "state": "traded",
+  "type": "capital",
+  "score": 75,
+  "parts": {
+   "price": 34,
+   "volume": 20,
+   "buzz": 10,
+   "event": 12
+  },
+  "news_n": 9,
+  "news_usual": 3.3,
+  "record": "biggest one-day gain since 9 Jun 2025",
+  "links": [
+   {
+    "t": "Capri Global Shares Jump 10% After Two-Day Fall: QIP at Rs 220",
+    "src": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNakpoMXJkbzZaWTE3N2ozWjRpRkVDOER3S3lsTVJfRzZHZGdGdUw4Qkp3YzdvbW1nRzhzZTQ0aEtYQnJESzc4RGVZYXZJaGJPSzRCY1VqTE9yRFdSVkw3QkQ1QTRuamxpcXZkaWdHVmI2R3JPcGpfTTFqTVZqOWxndVdYWWpwWXFxdzRnUU1WNmxsTGdDdW0xcVBLWk4?oc=5",
+    "at": "2026-12-23T11:43"
+   },
+   {
+    "t": "Capri Global shares rebound after 23% fall in two days; here's what is supporting the sentiment",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHgzMGdlcDV1MWd3dmtIRVJxakhSejNNMjI0Ui1CUUdhSTNlUHN4VlF3RkptUkRwby16WnJGV1FzNHdIVERmTTVMU1FDTXNidElsalQwTmQxWXZmZlQ4LThTRnN2TzE1RU9XYVh3dmt2WU10N2lUTTh3RkV5a3BRREhUbzNlS3J1U2JkZ2tPT2FFU19uTl9ObWh1eU9NT3Y1WlVTVzREbWRCZW13eWhoUGMwU3F6N1VvaXZWWW42dFIzRmNBX09mZWtlRFBheE1pZXN4bC1sd1BEZ3NZSFQxRG5TT0p6UVXSAewBQVVfeXFMUHhLWGxqejFlSjhueU54SmNNWml1Q1F0NV9BUTQ0MUFmM28zaWlXVWZoVm5nU01aWkJlZVZmZDBrUjUyRWpBaUo4d21nMldpNHlsQ0RqRkVPajgtZ3R1X0l1WW15ejhvWnpXUlQ2U242RnhqanBrMTJzcE1KcUFxODBhLVBwa1RVZUVKRXpVUXdGR1ZsXzhKdEZPQ2F3VUE5dG5weTNHMXdGaGxtT0x6enpfMTlTV2U4Q0ZtWFhodF9sZW1EZlVXUnRDUWx2blB5TC1VMUdmb3NaT2FqN0QzQ0VCT3pRUHNtRTZLLVA?oc=5",
+    "at": "2026-12-23T12:40"
+   },
+   {
+    "t": "Why Did Capri Global Share Price Rally 12% In Trade Today? Details Here",
+    "src": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVjJmUXRWZkdGck82Q2NJeC0wNWhsSXBWUmRTVWhtY3pOdDRHUGlTNi1XV2I3UnBMWlNlanRBSTNaRkVDYm51SmRDdm5BME9CVC14amRsbGdjdW9fTzdfYmVuU2VHYldJM0JoTUZqMTRaaEJla05ZTUlNT2xwYWE2OXE4VnRQNW5ZdGpPbkpDMlgtR3ZrTDdTRGhkZHlja3JadlFmWDMyb1Vyem5lUHh0S19CLW9ZM3lTNXlBNUtGbWRXWFEzZDd6SVBYVUdubHpkMHNJek9JYm1Bc1ZIdERweDVB0gHqAUFVX3lxTE9idXNpS1VvZTlUMUZKMFhxUDZXVTh2ZzBwWWpBOEl2SnRKWGwwbFhKY1dsbEM2Z0k3bF9XdTd2U21rLTVCM1BaaDZLTHl5aVNFZlUwU1RLZzkxS01jMmhlWWJnYjM4OUxsQzNGSjhuNXR6MEROSjZxQ2EyNHlrdkRDLWEwTGJqeThpQnVHZmdzQVBxaTdSdkpqT2Y4X3dYNC01Y28yVEUxWGRfS3hZU3lNQUxjX1ptbUdlRU80OFdIVHI3MHl5cXZZWWhNMmZoWWFiQkxuel9HYTJReDVPeHRMWnF1M284Q1BjZw?oc=5",
+    "at": "2026-12-23T09:49"
+   },
+   {
+    "t": "Capri Global Capital Ltd Surges 10.68% to Day's High of Rs 222.8 — Outperforms Sector by 11.25 Percentage Points",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMFVpdm9GOHVrODZVNGVkc3pmeFNvdDc3Y0l6dG03QXJodHpxMkhrNDVGY2Y3aHJSbC1GNGF2Wks1Z0lnc3hQLThRWTJ1WnNaSzFfM05Cd1UtY3Z1UG1aY3JCSVotWndDZE1oQzUtbmlZcFE1M18wTUdiUFNKV3hFazhERllFb0JJbEY5VGV6ZzlaeUZaZVFodUx4SVFzQUNtX0VkdkxzN28zMFNwbUFIOC1ncHZwOUhDN01CMmlfcHNkc3FiVzBtRkJuS1M?oc=5",
+    "at": "2026-12-23T09:33"
+   }
+  ]
+ },
+ {
   "symbol": "IREDA",
   "name": "Indian Renewable Energy Development Agency Ltd.",
   "industry": "Financial Services",
@@ -515,7 +564,7 @@
    "event": 15
   },
   "news_n": 19,
-  "news_usual": 1.6,
+  "news_usual": 1.5,
   "record": "",
   "links": [
    {
@@ -541,49 +590,6 @@
     "src": "CNBC TV18",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOakhxTi1ON0c3MDFGWUNZLXozUXFRVXpidDRHWDdQcUtMeWJPbGV1UFVpRVNYeEU3bzN2M2Q1WTJnOFgzMGROSlRwNkNoTXlQLS0zb0FNT2ZyVFlUUERuMUhOYlF4a2FOSGZRbUJIWHlHem9aaFNITW1WV05Ld21mVGhHRUZEQ2RIYWdaU2syeEpuMXgzWnY1SjlicjJvM3ROdnppMFpSWE83bmJid3F6X00wVEZJNFZZWWJNRldfaHJjTnJOdERSLXpOZnhwYlRIQWhYbHkxQjlobE5Oa2V1R3BqcTc1d1l6b2R0cllvOFB0Rk03cDBwUlJRR1J2a0NNN3dr0gGIAkFVX3lxTFBiSHBkdS04Wlhoam5JeVptcDNwQmJwemRzYV9jZkJaWWRuc05yOElKaUxtV2FJY1R2Vk5fZW9obG9VUlF0MGxoNkMwNVRKR2NZUkU4Tmp6U0t3dVlxREF3THpXZl9iWWRwYzBuMHNWVFctY2Fqb3JxRnFjSHh3SkI1dHJyQTMxbnlac2ZBUkhzS25nTURuYWpHQUVSd1VBa3V3WFpQcF9WWXEzM21uNWhzZUdjcWlhYW16dDBlcEZ3YWVOcWs3QWJ1bFBIWlA2QTlYMmF5QnBwWUcxVkx1dFc3RDR1cmxpTm54UVFTcERwTTEtcEVmU3huX0U1eWcxTTV0NW5jOHBDSA?oc=5",
     "at": "2026-12-23T09:52"
-   }
-  ]
- },
- {
-  "symbol": "CGCL",
-  "name": "Capri Global Capital Ltd.",
-  "industry": "Financial Services",
-  "date": "2026-12-23",
-  "ret": 0.1342,
-  "market": 0.0039,
-  "z": 4.3634,
-  "volx": 16.2006,
-  "close": 225.76,
-  "state": "traded",
-  "type": "other",
-  "score": 67,
-  "parts": {
-   "price": 34,
-   "volume": 20,
-   "buzz": 9,
-   "event": 5
-  },
-  "news_n": 8,
-  "news_usual": 3.3,
-  "record": "biggest one-day gain since 9 Jun 2025",
-  "links": [
-   {
-    "t": "Capri Global shares rebound after 23% fall in two days; here's what is supporting the sentiment",
-    "src": "Business Today",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHgzMGdlcDV1MWd3dmtIRVJxakhSejNNMjI0Ui1CUUdhSTNlUHN4VlF3RkptUkRwby16WnJGV1FzNHdIVERmTTVMU1FDTXNidElsalQwTmQxWXZmZlQ4LThTRnN2TzE1RU9XYVh3dmt2WU10N2lUTTh3RkV5a3BRREhUbzNlS3J1U2JkZ2tPT2FFU19uTl9ObWh1eU9NT3Y1WlVTVzREbWRCZW13eWhoUGMwU3F6N1VvaXZWWW42dFIzRmNBX09mZWtlRFBheE1pZXN4bC1sd1BEZ3NZSFQxRG5TT0p6UVXSAewBQVVfeXFMUHhLWGxqejFlSjhueU54SmNNWml1Q1F0NV9BUTQ0MUFmM28zaWlXVWZoVm5nU01aWkJlZVZmZDBrUjUyRWpBaUo4d21nMldpNHlsQ0RqRkVPajgtZ3R1X0l1WW15ejhvWnpXUlQ2U242RnhqanBrMTJzcE1KcUFxODBhLVBwa1RVZUVKRXpVUXdGR1ZsXzhKdEZPQ2F3VUE5dG5weTNHMXdGaGxtT0x6enpfMTlTV2U4Q0ZtWFhodF9sZW1EZlVXUnRDUWx2blB5TC1VMUdmb3NaT2FqN0QzQ0VCT3pRUHNtRTZLLVA?oc=5",
-    "at": "2026-12-23T12:40"
-   },
-   {
-    "t": "Why Did Capri Global Share Price Rally 12% In Trade Today? Details Here",
-    "src": "NDTV Profit",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVjJmUXRWZkdGck82Q2NJeC0wNWhsSXBWUmRTVWhtY3pOdDRHUGlTNi1XV2I3UnBMWlNlanRBSTNaRkVDYm51SmRDdm5BME9CVC14amRsbGdjdW9fTzdfYmVuU2VHYldJM0JoTUZqMTRaaEJla05ZTUlNT2xwYWE2OXE4VnRQNW5ZdGpPbkpDMlgtR3ZrTDdTRGhkZHlja3JadlFmWDMyb1Vyem5lUHh0S19CLW9ZM3lTNXlBNUtGbWRXWFEzZDd6SVBYVUdubHpkMHNJek9JYm1Bc1ZIdERweDVB0gHqAUFVX3lxTE9idXNpS1VvZTlUMUZKMFhxUDZXVTh2ZzBwWWpBOEl2SnRKWGwwbFhKY1dsbEM2Z0k3bF9XdTd2U21rLTVCM1BaaDZLTHl5aVNFZlUwU1RLZzkxS01jMmhlWWJnYjM4OUxsQzNGSjhuNXR6MEROSjZxQ2EyNHlrdkRDLWEwTGJqeThpQnVHZmdzQVBxaTdSdkpqT2Y4X3dYNC01Y28yVEUxWGRfS3hZU3lNQUxjX1ptbUdlRU80OFdIVHI3MHl5cXZZWWhNMmZoWWFiQkxuel9HYTJReDVPeHRMWnF1M284Q1BjZw?oc=5",
-    "at": "2026-12-23T09:49"
-   },
-   {
-    "t": "Capri Global Capital Ltd Surges 10.68% to Day's High of Rs 222.8 — Outperforms Sector by 11.25 Percentage Points",
-    "src": "MarketsMojo",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMFVpdm9GOHVrODZVNGVkc3pmeFNvdDc3Y0l6dG03QXJodHpxMkhrNDVGY2Y3aHJSbC1GNGF2Wks1Z0lnc3hQLThRWTJ1WnNaSzFfM05Cd1UtY3Z1UG1aY3JCSVotWndDZE1oQzUtbmlZcFE1M18wTUdiUFNKV3hFazhERllFb0JJbEY5VGV6ZzlaeUZaZVFodUx4SVFzQUNtX0VkdkxzN28zMFNwbUFIOC1ncHZwOUhDN01CMmlfcHNkc3FiVzBtRkJuS1M?oc=5",
-    "at": "2026-12-23T09:33"
    }
   ]
  },
@@ -734,15 +740,15 @@
   "close": 232.86,
   "state": "traded",
   "type": "other",
-  "score": 75,
+  "score": 76,
   "parts": {
    "price": 40,
    "volume": 20,
-   "buzz": 10,
+   "buzz": 11,
    "event": 5
   },
   "news_n": 4,
-  "news_usual": 1.4,
+  "news_usual": 1.3,
   "record": "biggest one-day gain since 16 Apr 2026",
   "links": [
    {
@@ -834,7 +840,7 @@
    "event": 10
   },
   "news_n": 18,
-  "news_usual": 1.1,
+  "news_usual": 0.9,
   "record": "",
   "links": [
    {
@@ -925,7 +931,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 17,
+  "news_n": 16,
   "news_usual": 0.5,
   "record": "biggest one-day gain in its price history",
   "links": [
@@ -1086,7 +1092,7 @@
     "t": "Narayana Hrudayalaya Tumbles 6.5% After Viren Shetty Exits Executive Role Without Named Successor",
     "src": "BigGo Finance",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VOFQxdUhfUkplSXZLalJ2LVV5d3NnTFdFV1BPLU5CTVNZSmN2OC1CNVFjZjI4QXYxTkxEVTc2SUFncWF4MDFwQ3pHVWl0OUFBcUZqRXE0N0owOGJLTUpXVkJ0TEVNek9DZGp3QVAyc2dXbC1YLXc?oc=5",
-    "at": "2026-12-21T19:25"
+    "at": "2026-12-21T19:29"
    },
    {
     "t": "Narayana Hrudayalaya Shares Fall 12% Following CEO Resignation",
@@ -1348,7 +1354,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 24,
+  "news_n": 25,
   "news_usual": 0.5,
   "record": "biggest one-day fall since 11 May 2026",
   "links": [
@@ -1396,15 +1402,15 @@
   "close": 409.5,
   "state": "traded",
   "type": "other",
-  "score": 60,
+  "score": 61,
   "parts": {
    "price": 16,
    "volume": 20,
-   "buzz": 19,
+   "buzz": 20,
    "event": 5
   },
   "news_n": 9,
-  "news_usual": 1.3,
+  "news_usual": 1.2,
   "record": "",
   "links": [
    {
@@ -1445,15 +1451,15 @@
   "close": 238.33,
   "state": "traded",
   "type": "capital",
-  "score": 60,
+  "score": 59,
   "parts": {
    "price": 24,
    "volume": 10,
-   "buzz": 13,
+   "buzz": 12,
    "event": 12
   },
   "news_n": 10,
-  "news_usual": 2.7,
+  "news_usual": 2.8,
   "record": "biggest one-day fall since 27 Mar 2025",
   "links": [
    {
@@ -1550,7 +1556,7 @@
    "buzz": 20,
    "event": 20
   },
-  "news_n": 27,
+  "news_n": 25,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1599,7 +1605,7 @@
    "buzz": 20,
    "event": 5
   },
-  "news_n": 7,
+  "news_n": 6,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -1641,15 +1647,15 @@
   "close": 1327.0,
   "state": "traded",
   "type": "approval",
-  "score": 54,
+  "score": 56,
   "parts": {
    "price": 11,
    "volume": 12,
-   "buzz": 17,
+   "buzz": 19,
    "event": 14
   },
   "news_n": 7,
-  "news_usual": 1.2,
+  "news_usual": 1.0,
   "record": "biggest one-day fall since 9 Jul 2026",
   "links": [
    {
@@ -1747,7 +1753,7 @@
    "event": 5
   },
   "news_n": 13,
-  "news_usual": 0.8,
+  "news_usual": 1.0,
   "record": "biggest one-day fall since 4 Jun 2024",
   "links": [
    {
