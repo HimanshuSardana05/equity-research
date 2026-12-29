@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Long or short charts</title>
+<meta name="claude:search" content="A chart-reading trainer with fifty past stock charts. Each candle chart stops where two markings meet, such as a zone, swing level, range or channel. You call long, short or skip, then see the next 20 candles, both trade results and whether you would change your mind. It keeps a record of calls and shows trade rules with their past results. Also a trading quiz or replay practice.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f7fa,#0e141c);--panel:light-dark(#fff,#151d28);--ink:light-dark(#14202e,#e4eaf2);--muted:light-dark(#566577,#93a3b6);--line:light-dark(#dfe5ec,#253142);--soft:light-dark(#e9eef5,#1b2533);
+--accent:light-dark(#1d5fd1,#6aa1ff);--on:light-dark(#fff,#0b1220);--good:light-dark(#127a4b,#4cc38a);--bad:light-dark(#b4372d,#ff7b70);--up:light-dark(#0f9d58,#2fd384);--down:light-dark(#d93025,#ff4d4d);--grid:light-dark(#edf1f5,#1c2633);--other:light-dark(#c26a12,#e0914a);
+--d:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1120px;margin:auto;padding-inline:16px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding-block:14px 10px}
+h1,h2{font-family:var(--d);line-height:1.1;margin:0;text-wrap:balance}h1{font-size:24px}h2{font-size:26px;margin-bottom:8px}
+h3{font-size:17px;margin:0 0 4px}p{margin:0 0 12px;max-width:68ch}
+nav{display:flex;gap:4px}nav a,.b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:8px;color:var(--ink);text-decoration:none;font:inherit;font-weight:500;border:1px solid transparent;background:none;cursor:pointer}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}.b{border-color:var(--line);background:var(--panel)}.b:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:14px}
+.sets button{font:inherit;font-size:14px;line-height:1.25;text-align:left;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;min-height:56px}
+.sets button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.sets small{display:block;color:var(--muted);font-size:13px}
+.top{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:end;justify-content:space-between;margin-bottom:8px}.top p{margin:0;font-weight:500;flex:1 1 320px}
+.seg{display:flex;gap:6px;align-items:center;font-size:14px}.seg .b{min-height:44px;padding:0 12px;font-size:14px}.seg .b[aria-pressed=true]{background:var(--soft);border-color:var(--accent)}
+#ch{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;height:clamp(340px,56vh,520px);overflow:hidden}
+#ch svg{display:block;width:100%;height:100%}#ch text{font:13px "IBM Plex Sans",system-ui,sans-serif;fill:var(--muted)}#ch .tag{fill:#fff;font-weight:600}:root #ch .tag{fill:var(--on)}
+#tip{position:absolute;top:6px;left:8px;font-size:13px;color:var(--muted);background:var(--panel);padding:1px 6px;border-radius:4px;font-variant-numeric:tabular-nums;pointer-events:none}
+.call{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.call .b{min-height:54px;font-size:18px;font-weight:600}.call .l{background:var(--good);color:var(--on);border-color:var(--good)}.call .s{background:var(--bad);color:var(--on);border-color:var(--bad)}
+.why{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:15px}.why span{flex:0 0 auto;margin-right:4px;color:var(--muted)}
+.why .b{font-size:14px;padding:0 12px;font-weight:400}.why .b[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.res div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px}.res .me{border:2px solid var(--accent)}.res b{display:block;font:700 28px/1.1 var(--d)}
+.after{background:var(--soft);border-radius:10px;padding:14px;margin:12px 0}.after h3{font-size:18px}.after .call{margin:8px 0}.after .b{background:var(--panel);color:var(--ink)}.after .b[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+textarea{width:100%;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:72px;resize:vertical}
+.foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 40px}.foot .sp{flex:1}.link{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;min-height:44px;padding:0}
+#save{font-size:14px;color:var(--muted);margin-left:auto}
+section{padding-block:14px 26px}.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:14px 0 26px}.big b{display:block;font:700 40px/1 var(--d)}.big span{color:var(--muted);font-size:15px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:var(--muted);vertical-align:bottom}
+ol{padding-left:1.3em;max-width:68ch}li{margin-bottom:10px}.note{color:var(--muted);font-size:15px}
+#yr{height:270px}#yr svg{display:block;width:100%;height:100%}#yr text{font:13px "IBM Plex Sans",system-ui,sans-serif;fill:var(--muted)}.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+@media(max-width:640px){.sets{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.sets button{flex:0 0 132px}h1{width:100%}table{font-size:14px}th,td{padding:8px 5px}nav a{padding:0 12px}#save{margin-left:0;font-size:13px}#ch{height:clamp(300px,43vh,420px)}header{padding-block:10px 6px}}
+</style></head><body>
+<header><h1>Long or short?</h1><nav aria-label="Views"><a href="#charts">Charts</a><a href="#record">Your record</a><a href="#logic">Trade logic</a></nav><span id="save" role="status"></span></header>
+<main id="m"><p id="load">Loading 50 charts…</p></main>
+<script>{
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const SETS=[["zone_swing","Zone + swing level"],["range","Range edge + level"],["channel","Channel edge + level"],["flip","Broken level + zone"],["break","Breakout past a level"]],NAME=Object.fromEntries(SETS);
+const WHY=["Zone","Swing level","Range or channel","Trend","Candle shape","Volume","Room to run"],DIR={L:"Long",S:"Short",K:"Skip"};
+const day=(s,y)=>new Date(s+"T12:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",...(y?{year:"numeric"}:{})});
+const num=x=>x.toLocaleString("en-IN",{maximumFractionDigits:x<100?2:x<1000?1:0}),R=x=>(x<0?"−":"+")+Math.abs(x).toFixed(2)+"R",avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+let X=[],ST={},A={},db=null,cur=0,pend=[],bars=innerWidth<700?60:120;
+const K="los.v1";try{const o=JSON.parse(localStorage.getItem(K)||"{}");A=o.A||{};cur=o.cur||0}catch(e){}
+const keep=()=>{try{localStorage.setItem(K,JSON.stringify({A,cur}))}catch(e){}};
+const say=t=>$("#save").textContent=t;
+
+/* saving: one write at a time per chart, newest answer wins */
+const busy={},dirty={};
+async function push(id){if(!db)return;if(busy[id]){dirty[id]=1;return}busy[id]=1;say("Saving…");
+  try{await db.doc("calls/"+id).set(A[id]);say("Saved")}catch(e){say("Not saved online yet. Your answer is kept on this device.")}
+  busy[id]=0;if(dirty[id]){dirty[id]=0;push(id)}}
+function put(id,ch){A[id]={...(A[id]||{}),...ch,u:Date.now()};keep();push(id)}
+async function connect(){try{db=window.claude?.use?await window.claude.use("db"):null}catch(e){db=null}
+  if(!db){say("Answers are kept on this device only.");return}
+  try{const q=await db.collection("calls").get();const seen={};let ch=false;
+    q.docs.forEach(d=>{const v=d.data();seen[d.id]=v.u||0;if(!A[d.id]||(A[d.id].u||0)<(v.u||0)){A[d.id]={...v};ch=true}});
+    if(!q.metadata?.fromCache)Object.keys(A).forEach(id=>{if((A[id].u||0)>(seen[id]??-1))push(id)});
+    keep();if(ch&&X.length&&!$("textarea:focus"))route()}catch(e){say("Could not load saved answers. New ones are kept on this device.")}}
+
+/* what met what */
+function met(x){const up=x.side>0,o=x.rg.find(r=>r.on),k=o?{range:"range",rising:"rising channel",falling:"falling channel"}[o.k]:"",two=x.second=="swing"?(up?"a swing high":"a swing low"):(up?"a resistance zone":"a support zone");
+  return{zone_swing:up?"Price has reached a swing high that sits at a resistance zone.":"Price has reached a swing low that sits at a support zone.",
+  range:`Price has reached the ${up?"top":"bottom"} of a range, where it meets ${two}.`,channel:`Price has reached the ${up?"top":"bottom"} of a ${k}, where it meets ${two}.`,
+  flip:up?"Price has come up to a swing low that it broke earlier, at a resistance zone.":"Price has come down to a swing high that it broke earlier, at a support zone.",
+  break:`Price has closed ${up?"above the top":"below the bottom"} of a ${k}, and past ${two}.`}[x.combo]}
+const rule=x=>x.combo=="break"?"K":x.rs>.7?"L":x.rs<.3?"S":"K";
+const got=(x,d)=>d=="L"?x.L[0]:d=="S"?x.S[0]:0;
+
+function chart(el,x,a){const W=el.clientWidth,H=el.clientHeight,ax=58,bt=24,vh=38,done=!!a?.call,i0=x.n-bars,i1=x.n+20,pw=W-ax,sw=pw/(i1-i0),last=done?i1:x.n;
+  let lo=Infinity,hi=-Infinity;for(let i=i0;i<last;i++){lo=Math.min(lo,x.l[i]);hi=Math.max(hi,x.h[i])}
+  const c=x.c[x.n-1],t=x.n-1,lv=[...x.zones.filter(z=>z.s).flatMap(z=>[z.lo,z.hi]),...x.sw.map(s=>s.p),...x.rg.flatMap(r=>r.b)].filter(p=>Math.abs(p-c)<4*x.atr);lo=Math.min(lo,...lv);hi=Math.max(hi,...lv);
+  const mine=done&&a.call!="K"?a.call:null,en=x.o[x.n],dr=mine=="S"?-1:1,stp=en-dr*1.5*x.atr,tgt=en+dr*3*x.atr;if(mine){lo=Math.min(lo,stp,tgt);hi=Math.max(hi,stp,tgt)}
+  const pad=(hi-lo)*.05;lo-=pad;hi+=pad;const ph=H-bt-vh-24,Y=p=>24+(hi-p)/(hi-lo)*ph,PX=i=>(i-i0+.5)*sw,cl=y=>Math.max(24,Math.min(24+ph,y));let h="",tags=[];
+  const raw=(hi-lo)/5,m=10**Math.floor(Math.log10(raw)),stepv=[1,2,5,10].map(k=>k*m).find(k=>k>=raw);
+  for(let p=Math.ceil(lo/stepv)*stepv;p<hi;p+=stepv)h+=`<line x1="0" x2="${pw}" y1="${Y(p)}" y2="${Y(p)}" stroke="var(--grid)"/><text x="${pw+6}" y="${Y(p)+4}">${num(p)}</text>`;
+  if(done){let pm="";for(let i=i0;i<last;i++){const q=x.d[i].slice(0,7);if(i>i0&&q!=pm&&PX(i)<pw-34)h+=`<text x="${PX(i)}" y="${H-7}">${new Date(x.d[i]+"T12:00").toLocaleDateString("en-IN",{month:"short"})}</text>`;pm=q}}
+  x.zones.forEach(z=>{const y=cl(Y(z.hi)),y2=cl(Y(z.lo));if(y2-y<.5&&(z.hi>hi||z.lo<lo))return;const col=z.s>0?"--bad":z.s<0?"--good":"--muted";h+=`<rect x="0" width="${pw}" y="${y}" height="${Math.max(3,y2-y)}" fill="var(${col})" opacity=".14"/><path d="M0 ${y}H${pw}M0 ${Math.max(y+3,y2)}H${pw}" stroke="var(${col})" opacity=".55"/>`;tags.push([z.s>0?"Resistance zone":z.s<0?"Support zone":"Zone",col,4,(y+y2)/2])});
+  x.rg.forEach(r=>{const s=Math.max(i0,r.from),e=x.n-1,q=(k,i)=>cl(Y(r.b[k]+r.sl*(i-t))),P=(b,u,o)=>`<polygon points="${PX(s)},${q(u,s)} ${PX(e)+sw/2},${q(u,e)} ${PX(e)+sw/2},${q(b,e)} ${PX(s)},${q(b,s)}" fill="var(--accent)" opacity="${o}"/>`;h+=r.on||!x.rg.some(q=>q.on)?P(2,1,.06)+P(0,1,.35)+P(2,3,.35):"";
+    [[1,0],[2,3]].forEach(([k])=>h+=`<line x1="${PX(s)}" y1="${q(k,s)}" x2="${PX(e)}" y2="${q(k,e)}" stroke="var(--accent)" stroke-width="1.5" opacity="${r.on||!x.rg.some(q=>q.on)?1:.4}"/>`);if(r.on||!x.rg.some(q=>q.on))tags.push([r.k=="range"?"Range":"Channel","--accent",Math.max(4,PX(s)+4),(q(1,s)+q(2,s))/2])});
+  x.sw.forEach(s=>{const y=Y(s.p);if(y<24||y>24+ph)return;const x1=Math.max(0,PX(Math.max(i0,s.at))),col=s.s>0?"--bad":"--good";h+=`<line x1="${x1}" x2="${pw}" y1="${y}" y2="${y}" stroke="var(${col})" stroke-width="2" ${s.bk?'stroke-dasharray="6 5"':""}/>`;tags.push([(s.s>0?"SH":"SL")+(s.bk?" broken":""),col,Math.min(x1+4,pw-90),y-11])});
+  const mv=Math.max(...x.v.slice(i0,last));
+  for(let i=i0;i<last;i++){const u=x.c[i]>=x.o[i],col=u?"--up":"--down",X0=PX(i),w=Math.max(1.6,sw*.66),y=Y(Math.max(x.o[i],x.c[i])),y2=Y(Math.min(x.o[i],x.c[i])),vv=x.v[i]/mv*(vh-6);
+    h+=`<path d="M${X0} ${Y(x.h[i])}V${Y(x.l[i])}" stroke="var(${col})"/><rect x="${X0-w/2}" y="${y}" width="${w}" height="${Math.max(1,y2-y)}" fill="var(${col})"/><rect x="${X0-w/2}" y="${H-bt-vv}" width="${w}" height="${vv}" fill="var(--muted)" opacity=".4"/>`}
+  const dx=PX(x.n-1)+sw/2;h+=`<line x1="${dx}" x2="${dx}" y1="22" y2="${H-bt}" stroke="var(--ink)" stroke-dasharray="3 3"/>`;
+  if(!done)h+=`<rect x="${dx}" width="${pw-dx}" y="0" height="${H-bt}" fill="var(--soft)" opacity=".75"/><text text-anchor="middle" x="${(dx+pw)/2}" y="${H*.45}">${sw*20>110?"Next 20 candles":"Next 20"}</text>`;
+  if(mine){const e=x[mine][1],xe=PX(e);h+=`<path d="M${dx} ${Y(en)}H${xe}" stroke="var(--ink)"/><path d="M${dx} ${Y(stp)}H${pw}" stroke="var(--bad)" stroke-dasharray="2 3"/><path d="M${dx} ${Y(tgt)}H${pw}" stroke="var(--good)" stroke-dasharray="2 3"/><text text-anchor="end" x="${pw-3}" y="${Y(stp)+(dr>0?14:-5)}">Stop</text><text text-anchor="end" x="${pw-3}" y="${Y(tgt)+(dr>0?-5:14)}">Target</text>`}
+  const pl=[];tags.forEach(([s,col,tx,ty])=>{const w=s.length*7+10;ty=Math.max(34,Math.min(24+ph-9,ty));let n=0;while(n++<14&&pl.some(q=>tx<q[0]+q[2]&&tx+w>q[0]&&Math.abs(ty-q[1])<20))ty+=20;if(ty>24+ph)ty-=n*20;pl.push([tx,ty,w]);h+=`<rect x="${tx}" y="${ty-9}" width="${w}" height="18" rx="4" fill="var(${col})"/><text class="tag" x="${tx+5}" y="${ty+4.5}">${s}</text>`});
+  h+=`<line id="cx" y1="22" y2="${H-bt}" stroke="var(--muted)" opacity="0"/>`;
+  $("svg",el).innerHTML=h;$("svg",el).setAttribute("aria-label",met(x));
+  const tip=i=>{i=Math.max(i0,Math.min(last-1,i));const l=$("#cx");l.setAttribute("x1",PX(i));l.setAttribute("x2",PX(i));$("#tip").textContent=(done?day(x.d[i])+"  ":"")+`O ${num(x.o[i])}  H ${num(x.h[i])}  L ${num(x.l[i])}  C ${num(x.c[i])}`;return l};
+  tip(last-1);el.onpointermove=e=>tip(Math.floor((e.clientX-el.getBoundingClientRect().left)/sw)+i0).setAttribute("opacity",".6");el.onpointerleave=()=>tip(last-1).setAttribute("opacity","0")}
+
+const how=(x,d)=>{const[r,e,w]=x[d],k=e-x.n+1;return w=="target"?`Target reached on day ${k}`:w=="stop"?`Stopped out on day ${k}`:"Neither hit in 20 days"};
+let ro;
+function charts(){cur=Math.max(0,Math.min(X.length-1,cur));keep();const x=X[cur],a=A[x.id],done=!!a?.call,why=done?a.why||[]:pend;
+  const first=X.findIndex(q=>q.combo==x.combo),v=rule(x);
+  $("#m").innerHTML=`<div class="sets">${SETS.map(([k,n])=>{const g=X.filter(q=>q.combo==k);return`<button data-k="${k}" aria-pressed="${k==x.combo}">${n}<small>${g.filter(q=>A[q.id]?.call).length} of ${g.length} called</small></button>`}).join("")}</div>
+  <div class="top"><p>${met(x)}</p><div class="seg"><span>Chart ${cur-first+1} of 10</span>${[60,120].map(n=>`<button class="b" data-n="${n}" aria-pressed="${n==bars}">${n} candles</button>`).join("")}</div></div>
+  <div id="ch"><svg role="img"></svg><div id="tip"></div></div>
+  ${done?`<div class="res">${["L","S"].map(d=>`<div class="${a.call==d?"me":""}">${DIR[d]}${a.call==d?", your call":""}<b>${R(x[d][0])}</b>${how(x,d)}</div>`).join("")}</div>
+  <p><b>${esc(x.name)}</b>, ${day(x.d[x.n-1],1)}.${a.call=="K"?" You skipped it.":""} Over the year before, it beat ${Math.round(x.rs*100)}% of the Nifty 500. The average stock was ${x.mk>0?"above":"below"} its 50-day average, and volume was ${x.vol} times normal. The trade logic says <b>${DIR[v].toLowerCase()}</b>.</p>
+  <div class="after"><h3>Next time you see a chart like this, what would you do?</h3><div class="call">${["L","S","K"].map(d=>`<button class="b" data-after="${d}" aria-pressed="${a.after==d}">${DIR[d]}</button>`).join("")}</div>
+  <label for="note">What did you see, or miss?</label><textarea id="note" placeholder="Optional. This helps most with the next set.">${esc(a.note||"")}</textarea></div>`
+  :`<div class="call"><button class="b l" data-call="L">Long</button><button class="b s" data-call="S">Short</button><button class="b" data-call="K">Skip</button></div>`}
+  <div class="why"><span>${done?"You used":"What decides it? Tap before you call"}</span>${WHY.map(w=>`<button class="b" data-w="${w}" aria-pressed="${why.includes(w)}">${w}</button>`).join("")}</div>
+  <div class="foot"><button class="b" id="pv" ${cur?"":"disabled"}>Previous</button><button class="b" id="nx" ${cur<X.length-1?"":"disabled"}>Next chart</button><span class="sp"></span>${done?`<button class="link" id="void">${a.void?"Left out of your record. Put it back":"Tapped by mistake? Leave it out"}</button>`:""}</div>`;
+  const el=$("#ch"),dr=()=>el.isConnected&&el.clientWidth&&chart(el,x,A[x.id]);ro?.disconnect();ro=new ResizeObserver(dr);ro.observe(el);dr();
+  $$("[data-k]").forEach(b=>b.onclick=()=>{const g=X.map((q,i)=>[q,i]).filter(([q])=>q.combo==b.dataset.k);go((g.find(([q])=>!A[q.id]?.call)||g[0])[1])});
+  $$("[data-n]").forEach(b=>b.onclick=()=>{bars=+b.dataset.n;charts()});
+  $$("[data-call]").forEach(b=>b.onclick=()=>{put(x.id,{call:b.dataset.call,why:pend,at:Date.now(),combo:x.combo});pend=[];charts()});
+  $$("[data-after]").forEach(b=>b.onclick=()=>{put(x.id,{after:b.dataset.after});$$("[data-after]").forEach(q=>q.setAttribute("aria-pressed",q==b))});
+  $$("[data-w]").forEach(b=>b.onclick=()=>{const l=done?[...(A[x.id].why||[])]:pend,i=l.indexOf(b.dataset.w);i<0?l.push(b.dataset.w):l.splice(i,1);b.setAttribute("aria-pressed",i<0);if(done)put(x.id,{why:l})});
+  const n=$("#note");if(n){let tm;n.oninput=()=>{clearTimeout(tm);A[x.id]={...A[x.id],note:n.value,u:Date.now()};keep();tm=setTimeout(()=>push(x.id),700)}}
+  if($("#void"))$("#void").onclick=()=>{put(x.id,{void:!A[x.id].void});charts()};
+  $("#pv").onclick=()=>go(cur-1);$("#nx").onclick=()=>go(cur+1)}
+function go(i){cur=i;pend=[];charts();if(scrollY>200)scrollTo(0,0)}
+addEventListener("keydown",e=>{if(!X.length||!$("#ch")||e.metaKey||e.ctrlKey||e.altKey||/TEXTAREA|INPUT/.test(e.target.tagName))return;const k=e.key.toLowerCase();if(k=="arrowright")$("#nx").click();else if(k=="arrowleft")$("#pv").click();else if("lsk".includes(k)&&k.length==1)$(`[data-call=${k.toUpperCase()}]`)?.click()});
+
+const cell=l=>l.length?R(avg(l)):"–";
+function record(){const D=X.filter(x=>A[x.id]?.call&&!A[x.id].void),T=D.filter(x=>A[x.id].call!="K"),mine=l=>l.filter(x=>A[x.id].call!="K").map(x=>got(x,A[x.id].call)),ru=l=>l.filter(x=>rule(x)!="K").map(x=>got(x,rule(x)));
+  const rows=(L)=>L.filter(([,l])=>l.length).map(([n,l])=>`<tr><td>${n}</td><td>${mine(l).length} of ${l.length}</td><td>${cell(mine(l))}</td><td>${cell(l.map(x=>x.L[0]))}</td><td>${cell(l.map(x=>x.S[0]))}</td><td>${cell(ru(l))}</td></tr>`).join("");
+  const tb=(h,L)=>`<h3>${h}</h3><div class="scroll"><table><thead><tr><th></th><th>Trades taken</th><th>You</th><th>Always long</th><th>Always short</th><th>Trade logic</th></tr></thead><tbody>${rows(L)}</tbody></table></div><br>`;
+  const side=x=>{const c=A[x.id].call;return c=="K"?"":x.rs>.7?(c=="L"?"w":"a"):x.rs<.3?(c=="S"?"w":"a"):"m"},chg=D.filter(x=>A[x.id].after&&A[x.id].after!=A[x.id].call),rev=D.filter(x=>A[x.id].after);
+  $("#m").innerHTML=!D.length?`<section><h2>No calls yet</h2><p>Your calls are compared here with always going long, always going short and the trade logic, for each combination.</p><a class="b" href="#charts">Start with chart 1</a></section>`:
+  `<section><h2>${T.length?`Your trades average ${R(avg(mine(D)))}`:"You have skipped every chart so far"}</h2><p>1R is the amount risked, so +2R is a full target and −1R is a full stop. Costs of 0.15% are taken off.</p>
+  <div class="big"><div><b>${D.length}</b><span>of ${X.length} charts called</span></div><div><b>${T.length?Math.round(mine(D).filter(r=>r>0).length/T.length*100)+"%":"–"}</b><span>of your trades made money</span></div><div><b>${T.filter(x=>A[x.id].call=="L").length} / ${T.filter(x=>A[x.id].call=="S").length}</b><span>longs / shorts</span></div><div><b>${chg.length}</b><span>of ${rev.length} opinions changed after the outcome</span></div></div>
+  ${tb("By combination",[...SETS.map(([k,n])=>[n,D.filter(x=>x.combo==k)]),["All",D]])}
+  ${T.length?tb("By the stock's strength over the past year",[["Your trade went with it",D.filter(x=>side(x)=="w")],["Your trade went against it",D.filter(x=>side(x)=="a")],["Middle of the pack",D.filter(x=>side(x)=="m")]]):""}
+  ${tb("By what you said decided it",WHY.map(w=>[w,D.filter(x=>(A[x.id].why||[]).includes(w))]))}
+  <p class="note">Ten charts per combination show how you read them. They are too few to prove that a combination works, so the trade logic is tested on the full history.</p></section>`}
+
+function logic(){const s=ST,c=k=>s.combo[k],f=(a)=>R(a[0]);
+  $("#m").innerHTML=`<section><h2>The combination says where. The stock's own strength says which way.</h2>
+  <p>I found ${s.n.toLocaleString("en-IN")} past cases of these five combinations in ${s.stocks} stocks since 2016. No combination made a meaningful profit by itself, long or short. Trading in the direction of the stock's past-year strength did better than trading against it in ${s.years.filter(y=>y[1]>y[2]).length} of ${s.years.length} years.</p>
+  <div class="key"><span><i style="background:var(--accent)"></i>With the stock's strength</span><span><i style="background:var(--other)"></i>Against it</span></div><div id="yr"><svg role="img" aria-label="Average result per trade each year, with and against the stock's strength"></svg></div>
+  <p class="note">Average result per trade, after costs. Each year's figures are in the table at the end.</p></section>
+  <section><h2>Version 1 rules</h2><ol>
+  <li><b>Wait for a combination.</b> Act only when price reaches a place where two markings meet.</li>
+  <li><b>Check the stock's strength.</b> Rank its return from 12 months ago to 1 month ago against the rest of the Nifty 500.</li>
+  <li><b>Top 30%: long only.</b> This holds at resistance too, because strong stocks fell back from it less profitably than they went through.</li>
+  <li><b>Bottom 30%: short only.</b> This needs futures, because the trade can last 20 days.</li>
+  <li><b>Middle 40%: skip,</b> unless your own reading turns out to add something here.</li>
+  <li><b>Skip breakout closes.</b> Buying or selling the close past a range or channel edge averaged ${f(c("break").w)} with the stock's strength, over ${c("break").w[1]} cases.</li>
+  <li><b>Exit by plan.</b> Enter at the next open, stop at 1.5 times the 14-day average range, target at 3 times, and close after 20 days.</li></ol>
+  <p><b>These rules only break even so far:</b> ${f(s.v1)} per trade over ${s.v1[1].toLocaleString("en-IN")} cases. They remove the worst trades and do not yet add a profit. Don't put money on them. Your calls are the next thing to test.</p></section>
+  <section><h2>What was tested</h2><div class="scroll"><table><thead><tr><th>Combination</th><th>Cases</th><th>Long</th><th>Short</th><th>With strength</th><th>Against</th></tr></thead><tbody>${SETS.map(([k,n])=>`<tr><td>${n}</td><td>${c(k).n.toLocaleString("en-IN")}</td><td>${f(c(k).L)}</td><td>${f(c(k).S)}</td><td>${f(c(k).w)}</td><td>${f(c(k).ag)}</td></tr>`).join("")}<tr><td>Ordinary days, no combination needed</td><td>${s.base.L[1].toLocaleString("en-IN")}</td><td>${f(s.base.L)}</td><td>${f(s.base.S)}</td><td>–</td><td>–</td></tr></tbody></table></div><br>
+  <p>Volume, candle close, number of touches, distance to the next level and market direction did not separate good trades from bad ones consistently in both 2016 to 2024 and 2025 to 2026.</p>
+  <p class="note">Limits: only today's Nifty 500 members are included, which flatters longs. Many cases happen on the same days, so the count overstates the evidence. The breakout rule was chosen after seeing all the results. Zones here are the daily ones, because 5-minute history is too short to test.</p></section>
+  <section><h2>How your calls change it</h2><ol><li>Where you beat the trade logic, I look for what you saw and test it on the full history.</li><li>A rule is added only if it holds both before and after January 2025.</li><li>The next charts are picked where you and the rules disagree most.</li></ol></section>
+  <section><h3>Year by year</h3><table><thead><tr><th>Year</th><th>With strength</th><th>Against</th><th>Cases</th></tr></thead><tbody>${s.years.map(y=>`<tr><td>${y[0]}</td><td>${R(y[1])}</td><td>${R(y[2])}</td><td>${y[3].toLocaleString("en-IN")}</td></tr>`).join("")}</tbody></table></section>`;
+  const el=$("#yr"),dr=()=>{const W=el.clientWidth,H=el.clientHeight;if(!W)return;const ax=52,g=(W-ax)/s.years.length,Y=v=>14+(.1-v)/.32*(H-40),bw=Math.min(20,g*.36);let h="";
+    [.1,0,-.1,-.2].forEach(v=>h+=`<line x1="${ax}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(${v?"--line":"--muted"})"/><text x="0" y="${Y(v)+4}">${v?R(v).replace(/0R$/,"R"):"0"}</text>`);
+    s.years.forEach((y,i)=>{const x=ax+g*(i+.5);[[y[1],-bw-1,"--accent"],[y[2],1,"--other"]].forEach(([v,o,c],j)=>h+=`<rect x="${x+o}" width="${bw}" y="${Math.min(Y(0),Y(v))}" height="${Math.max(1,Math.abs(Y(v)-Y(0)))}" rx="2" fill="var(${c})"><title>${y[0]}, ${j?"against":"with"}: ${R(v)}</title></rect>`);h+=`<text text-anchor="middle" x="${x}" y="${H-4}">${g<38?"’"+String(y[0]).slice(2):y[0]}</text>`});$("svg",el).innerHTML=h};
+  ro?.disconnect();ro=new ResizeObserver(dr);ro.observe(el);dr()}
+function route(){const v={"#record":record,"#logic":logic}[location.hash]||charts;$$("nav a").forEach(a=>a.hash==(location.hash||"#charts")?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));v()}
+addEventListener("hashchange",()=>{route();scrollTo(0,0)});
+Promise.all(["examples.json","stats.json"].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b])=>{X=a;ST=b;route();connect()}).catch(()=>$("#load").textContent="The charts did not load. Reload the page to try again.");
+}</script></body></html>
