@@ -1,5 +1,152 @@
 [
  {
+  "symbol": "EMAMILTD",
+  "name": "Emami Ltd.",
+  "industry": "Fast Moving Consumer Goods",
+  "date": "2026-12-29",
+  "ret": 0.0629,
+  "market": -0.0038,
+  "z": 3.969,
+  "volx": 50.6469,
+  "close": 432.8,
+  "state": "traded",
+  "type": "other",
+  "score": 75,
+  "parts": {
+   "price": 30,
+   "volume": 20,
+   "buzz": 20,
+   "event": 5
+  },
+  "news_n": 8,
+  "news_usual": 0.7,
+  "record": "biggest one-day gain since 5 Jun 2024",
+  "links": [
+   {
+    "t": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcjFhQTZFRzh5N20yOXBnd0VuN2lyNG1YSTlDZjVVMlp6NU56V1F0T2d4UG5rSVAtS0VzQ0F0ei1sSTdoVFhQS2ZXY3JDSHA3c0lBb3dPZnowWVItZVJJSE1XTWc5d2VYeTR5cWVHMnQydnhtYVk5U3FhZDZTMnVlM3drRFlxelZkTHYwNzZRWVVnWjBWQzFvaW5fZ2p4SHZBSndOWjliYXM4UHBXVzVTLWM2QzA5SUlkQXluZll0VmZhcl9WQmdGRjc3ZURTRXBOUHMzNngxaFJPUkxDamww0gHkAUFVX3lxTE8zZmstVXdvTlprdlBzV3hiYnNBOVBwV25oOTgtVGFqVjdGVnpxSXlKbkVmQkI4VzNRNWFhbXRRSk1HR0p2TmtmdWJIRFlXVVFEempTeUxuUlNoRXpTeHZqTkxhX09LMzFlMmV4d2JOMi04R3dWamdObGhpNllWcEJweWhGcGVPU3pHSnB5TmlIeU9aMUczbkJQLW5uTlg3eFpTQkFGTVlwWU12VUtiZlpZYjdqSzlZcTFLa1FLWlV3enFOVUJ3TTZBOVU2NWJTV3VkRGh2dzlETFp0ZXpsbGdBalI2eg?oc=5",
+    "at": "2026-12-29T15:06"
+   },
+   {
+    "t": "Emami Shares Surge Nearly 8% Intraday in a Weak Market",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWZLcjNKTDZYRzY1YnFKQmktU1kxamw0ODhybDFqREh1MFNUbl9DS3FkYXZIZDNxNDNNNFFBX0k0eUZLeGVBOEhEUHlJS0ZKSTQ0Q0poVTdYMkFnVF9hNkZKRVhsdGFVYndCU3pBM0xmeThyYjk5RnB0MHFMNUdCTm93TkhRaU9GRVZv?oc=5",
+    "at": "2026-12-29T13:41"
+   },
+   {
+    "t": "Emami Ltd. Surges 8.34% to Day's High of Rs 443.05 — Outperforms FMCG Sector by 8.29 Percentage Points",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVpkZ2phZzRpTDkweVA0VjdwSmw2R1loNGpqZUUydTF5alh6VV9MalFPX3hyTU11eUJKWFV6MHU1OF9LYWFJd3V3N1R2elQ2SzN2Y3ktbFhvNEtRODJnZW1Ob1lBX25lYmQ3SXdYX2U1aEpGZmJtNXNaellMSkpGTDJMZ0F2VUsxNldqSkFCaVlnbmZxd2RLcDRtV1lMc2V4WXgyUnZzMEdTRFlPZlduTVl1ZV9iZFU0UV9CRUxhc2E?oc=5",
+    "at": "2026-12-29T10:29"
+   },
+   {
+    "t": "Emami appoints Pritesh Sadani as head of performance marketing",
+    "src": "afaqs!",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0JlaDRRNVJ5bzBYWTNOamxqdWRtOUJFeXVsVVhqVHpMekZIMjhOT0tEa1ZMTEZVbVMxTFhId0tqdlFzbS1kalFpLWdFbVp3eXpyOFd0RDJ5TnVJR3ZUa0ZjWG1jSGFTWk15NG5XZnY2d19UcjBnRnJNckQxbEtSd2QyN2N2eGI2eDIwZUJyejFreS1wUHNCQWlhS0NlaG5mY1pIbTloU3RidWxYTnc?oc=5",
+    "at": "2026-12-29T15:56"
+   }
+  ]
+ },
+ {
+  "symbol": "HUDCO",
+  "name": "Housing & Urban Development Corporation Ltd.",
+  "industry": "Financial Services",
+  "date": "2026-12-29",
+  "ret": 0.0563,
+  "market": -0.0038,
+  "z": 3.0176,
+  "volx": 17.1268,
+  "close": 153.96,
+  "state": "traded",
+  "type": "other",
+  "score": 55,
+  "parts": {
+   "price": 20,
+   "volume": 20,
+   "buzz": 10,
+   "event": 5
+  },
+  "news_n": 6,
+  "news_usual": 2.2,
+  "record": "",
+  "links": [
+   {
+    "t": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdWhfVGZJNldhclF0TTZqckw5NndHcnRCZXcwMzNWZGhVR1RXT0p6VTgwN3NTYUhUQU1Pak5BUkdnWWNEc2VEUVJFQmRYdXZUM1RFUklMTFdUaFE4NGY0cmFITWkwNmIxUWZwU3dsSUIwdGR3X2J1TEZmanR0ZkVKYWYySVc3eWsyZlNvdTJOSlR5S0xjM2xpVnp6d28wMUE3SXhGNjZlZmpBdmtlUzRQLUZ1NnlMNXBsV1cxYmZoVlAtVFVnb1E1T1NFSDY1QkxCdExOYW5VemNySFZ5SjJwNEFiX0hsZEVmRnpyS0JXS1hqWUZvUVRCS2FaaUV4NmhlU2RyWTBrSlB6T3dnZkJ0U9IBlgJBVV95cUxPaWhDNUdXa0Jqc2d1MEttWV9ZOV9YNy1LSWpCWldwSEJvS05peVdCOFdrRjh6ZHFab0x1eEV1Q2FkeGYwbjYzY2pSLWlXWmgyNE44elZpeUFjRG9kZHVXUWp4ei03WmtuUlUzUWE5V0I0VWZYaE9RU0xnRUJtQ0wtSDFvTllIcVBWOUp3M3FxWGlPRU9tZUpyaE0yTWdhQWJJOXVzWkJ6X1o4NWhYZnFtUXdqa3BqVGtkd084WHZ6RkRzTllwaGtzTDdmVndNamRiNkxMcksyUG12cFc2cF8xanBXTjJSSklsVVZjMzMxemVsWFkzOG1ua1VMVmlpSFZ6Vnc3NnNPS2d3UGw3Z19iekZZMWtIQQ?oc=5",
+    "at": "2026-12-29T15:17"
+   },
+   {
+    "t": "HUDCO Shares Jump 7% While the Market Slides",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91bTlLNHcwWjRFYTdvMzZ2R1dhQ3dSUENPdmRobEFpSldhSktjblVLTEN6aXpEMmZ6RlMtSVRvWVg5UVpGMVM0bHlIWm9fRHhwQ19IajItNWdNZjBHTFIySnVPeHZ4c01qNTJyRVZ2UmN1elJLOFNhUndRNTE5Zw?oc=5",
+    "at": "2026-12-29T12:57"
+   },
+   {
+    "t": "PSU stocks today, December 29: HUDCO surges 5.11%, IREDA jumps 3.41%, Bharat Electronics falls 2.75%",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkFVa3ljczFRYlRuRXFEZjlTWHA1emVxTkhxZGdtalZSOERHZXlpbkZvYXYza3NJMWxtTUM4emk0b1N0TzBGcVQ3R2g2YnduNFJ5LTZnVnY0OVNvMnNESWpBV1RsNU5MMDQxMGx3Wkg4aE1EU0cyXzNxaFBpUFNxUlpOWkJkNFBEWnBQNmhzMkw3cFRURHhrWmhvTDBROUJvTXE0dHJ6R3ZNSmw5WEM5VkRaTk5rV08zZVNBN28xOUJFb3YwdDlGT1F4N2dyaTk2WTAwbDJCbUh6QQ?oc=5",
+    "at": "2026-12-29T10:32"
+   },
+   {
+    "t": "HUDCO signs Rs 1,00,000 Cr MoU with Gujarat for infrastructure",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYWJQWVdDUnFDS2hnbUpTRWZyM2RCMERzLV9uLXVTU2lRYUZMZGdYaEEyOWZVUEFaQnlWWkxSaUp6bnpEOFNtWURHMHJYYUh5UUZYbU1qSldNbV9CYnJHdG1BX2VBb0xLaXEzeFcyNXc4ZjBnZC1uOGt1SGZZS1VvSUxTcVlEVFpLZTVFYS1rN1JKVmxBX2R6SUhtbE1wWEZRbVhBbXJjYWMweFZCbWY0TFNpWnMxaC10aUVF?oc=5",
+    "at": "2026-12-29T04:42"
+   }
+  ]
+ },
+ {
+  "symbol": "INOXWIND",
+  "name": "Inox Wind Ltd.",
+  "industry": "Capital Goods",
+  "date": "2026-12-29",
+  "ret": -0.0816,
+  "market": -0.0038,
+  "z": -2.6041,
+  "volx": 5.7834,
+  "close": 49.5,
+  "state": "traded",
+  "type": "other",
+  "score": 55,
+  "parts": {
+   "price": 16,
+   "volume": 17,
+   "buzz": 18,
+   "event": 5
+  },
+  "news_n": 7,
+  "news_usual": 1.1,
+  "record": "biggest one-day fall since 1 Jun 2026",
+  "links": [
+   {
+    "t": "Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRnJDd1NCZF8xWnhEZk5mX29BaFgtWm13QjZYd2lRN242ZTA4TmhISjlPSFRDdnRZeUlNaUZKUTRWLTBKM2V3YW5JTXpjSU9DQ2kxaXMzZ0t2WUJHaERHU3pmY0hrT0FILW83SkxvXzI3WHNjQUFqMGNYNUJaWnFSX2dLeVNFWW5qaGV0ZVRTazQtc3ZaV1VLd0kwdzA1SEZGYnd4QVM2WHIzNHh5QWNRSWg3REhNcW53RThha3dIOURTSjBQTFMyZzZoUWVRb0o2d0QxWlJiVkR1U25DRkhyb2NuSGVZOVpEdm5yS1VfaTJrWHFO0gH0AUFVX3lxTE9GckN3U0JkXzFaeERmTmZfb0FoWC1abXdCNlh3aVE3bjZlMDhOaEhKOU9IVEN2dFl5SU1pRkpRNFYtMEozZXdhbklNemNJT0NDaTFpczNnS3ZZQkdoREdTemZjSGtPQUgtbzdKTG9fMjdYc2NBQWowY1g1QlpacVJfZ0t5U0VZbmpoZXRlVFNrNC1zdlpXVUt3STB3MDVIRkZid3hBUzZYcjM0eHlBY1FJaDdESE1xbndFOGFrd0g5RFNKMFBMUzJnNmhRZVFvSjZ3RDFaUmJWRHVTbkNGSHJvY25IZVk5WkR2bnJLVV9pMmtYcU4?oc=5",
+    "at": "2026-12-29T12:00"
+   },
+   {
+    "t": "Inox Wind Ltd Hits Intraday Low Amid Price Pressure on 29 Dec 2026",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX3JIRmVwQzRKTFBPTnJRYWpWWnpmaUhOeFI5cFM0OEliTS1FTnBYNG43YWpLNFh6b09UUjQyWS0xZV9uSHhlNjNpSDBSNnJvMkFVRjE2YkN0aU1KTzBLeWx3dnBrUVRfNTZtZjdTS0djVVJnQmsweVdQNXAtam1FWVRBOW00dVh2UklUbU55QzNMUzVvTkFNSDZDcnZzU1J4VnNMbWZfUUk3RXFYM1FlR3l3OU1xWDB6emVVSDk1NjduUQ?oc=5",
+    "at": "2026-12-29T14:31"
+   },
+   {
+    "t": "Inox Wind Shares Falls 6% Over Profit Booking After Wind Rally",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGhuSGNxN19oamZIWTZyYnhmdlp1UmZKUF9rVlFkaDI5OHNPVnBvS0IyY05uaFBFTW9Bb3dvRk16dTB3X2k0QUlERWRHNC1YRzB1Y1Z6aUU5NmozYktqZU1pcFdhZ2szSHJTOVNFejN4NTNJTXFJUEhVYzF3Q3lOa1VIaEdiTGNObjBtUW52M3ByTWl4UUE?oc=5",
+    "at": "2026-12-29T11:37"
+   },
+   {
+    "t": "Inox Wind falls most in six weeks, hits Rs 50 mark; what's next?",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnZXcU9WNEhXLWZ1WXc5d3FlSTQ2cmlBV1AzdHNzazhhT3NKN1BKbi12WWFvZkxDUXJDdTVZZG5yRjZPd1VZbXlJNThKX19pWm5aNVhfY0ViVmdHbkZ0ZXJ1LVk1UGt6Q2tuMGFxbm9ReE5VaXEyS2c0eXowUV91OVNVRG9Pa0dPSm9RMWdscWNoR1JIMldmZnV1Qy1lZzhHd25QRkZWSHdabS1Kc2wtZWl3YmpqUkRma1M3VDBoZmFKNVRSbWdj?oc=5",
+    "at": "2026-12-29T14:25"
+   }
+  ]
+ },
+ {
   "symbol": "TENNIND",
   "name": "Tenneco Clean Air India Ltd.",
   "industry": "Automobile and Auto Components",
@@ -67,7 +214,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 53,
+  "news_n": 44,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 6 May 2026",
   "links": [
@@ -213,14 +360,14 @@
   "close": 572.0,
   "state": "traded",
   "type": "approval",
-  "score": 54,
+  "score": 57,
   "parts": {
    "price": 20,
    "volume": 10,
-   "buzz": 10,
+   "buzz": 12,
    "event": 14
   },
-  "news_n": 4,
+  "news_n": 5,
   "news_usual": 1.4,
   "record": "biggest one-day gain since 5 Jun 2024",
   "links": [
@@ -229,6 +376,12 @@
     "src": "Dailyhunt",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeGFUT0tnMXE4RzYwQnFzUWtRdGRya3dzSGo1eUE5Vk83TkxKMmpiN2dST0JEaWYwcGtfWXNCSUhmM2IwdGJPd0pOOTBMNXBPV0lWbkRoTFUyRHRCbUozWVl6TnRRTllvYlRKS0pZYWcxSUJKbUdVTEIyTjVVSU5CZUIwdXRQVjhoZEtCUnhSakdnRDNMNHR0Tmp2NVpCRlJNaUFxcDRLZVNYdWlNcjBOaGlFVTVnVFpXMnhhTEJfc2h0RkpGQWcxTmlYOVdJLURZVWRTTU5aaXhNRXZ2bnhmTkZBRE9ZMnc0VllGZGxFRVY1MktVMWJjMlhkOUxLY3RfUG5oYkMwUG4?oc=5",
     "at": "2026-12-24T19:39"
+   },
+   {
+    "t": "LIC Housing Finance Ltd. (LICHSGFIN) Share Price Rise Streak: Up 4.02% in 2 Sessions",
+    "src": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaG5FTjAtN0RWZHJqUWYwVnhjZzdtX3dWWWtZaXpiVnd3WnVjYlJUeW50ZXBfdXNEVGtMS3oyN2NpLWNmcHFsSExiLTZpdl9YWk5IeUdQZDdGQXpSNHViQl9iZnpjTS1VZ0RqUXJLdDNEbG1HdUh0a2hTYk94VnJNcXl2NEp4SWdJbDJMdndXTQ?oc=5",
+    "at": "2026-12-24T13:30"
    },
    {
     "t": "LIC Housing Finance Share Price - Live NSE: LICHSGFIN Stock Price & Chart",
@@ -240,12 +393,6 @@
     "t": "LICHSGFIN Outlook for the Week (December 28, 2026 – January 01, 2027)",
     "src": "Equitypandit",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sbTJ0M25PRUo5ODk0ZnAybTczMXlXZEVhWGMxUXZDT2JRQWxvSS1sNFBtVlZfTVZac1plbzV0WmFLMWR5amJRcmQ0Z2VjZHJaLWwzNzMzTnVtN3VocjRmWkZFamdTTzE1SnRCTw?oc=5",
-    "at": "2026-12-24T13:30"
-   },
-   {
-    "t": "LIC HOUSING FINANCE LTD Option Chain - Live LIC HOUSING FINANCE LTD Option Chain Data, OI & Price",
-    "src": "Upstox",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwZW5nRE5EcDZEQ3MzcUt3UzNwQ2Q0SnVLcEFQWUFzTE9ZVk4zZHc0Z01feTBIVVpoSnRQbGpVclFiTUluaUV2dk15MHpvdVhkWERUdmZjTmprOWxNMklocDNfM0dHU3c?oc=5",
     "at": "2026-12-24T13:30"
    }
   ]
@@ -270,7 +417,7 @@
    "event": 12
   },
   "news_n": 15,
-  "news_usual": 17.0,
+  "news_usual": 16.0,
   "record": "biggest one-day fall since 23 Mar 2020",
   "links": [
    {
@@ -311,7 +458,7 @@
   "close": 62.2,
   "state": "traded",
   "type": "results",
-  "score": 51,
+  "score": 50,
   "parts": {
    "price": 11,
    "volume": 20,
@@ -319,7 +466,7 @@
    "event": 11
   },
   "news_n": 6,
-  "news_usual": 2.3,
+  "news_usual": 2.4,
   "record": "biggest one-day fall since 4 Jun 2024",
   "links": [
    {
@@ -398,55 +545,6 @@
   ]
  },
  {
-  "symbol": "OLECTRA",
-  "name": "Olectra Greentech Ltd.",
-  "industry": "Automobile and Auto Components",
-  "date": "2026-12-23",
-  "ret": 0.148,
-  "market": 0.0039,
-  "z": 6.6254,
-  "volx": 64.6543,
-  "close": 1029.4,
-  "state": "traded",
-  "type": "policy",
-  "score": 95,
-  "parts": {
-   "price": 40,
-   "volume": 20,
-   "buzz": 20,
-   "event": 15
-  },
-  "news_n": 9,
-  "news_usual": 0.8,
-  "record": "biggest one-day gain since 18 Mar 2026",
-  "links": [
-   {
-    "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct...",
-    "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPS1p2TGhkeEp0YkZyRzN5SXQwS1hQUGF5ZU1FaHZuUUN1VWF0dU1UdlZxQU1LUW81X1RvRC1IMkYzZFI5d1RObThxY2VNajhyamNfWExXU1RWTjlCSVVQMXVCUXBxRmNOM1dYZFVENEJZd1FVem0wbzY2clBHanpPNG9PYnZFOHg2ckwwcGlzMmlLdTBtWXppQVprS2t6RkdCMnZrdXdOWkFpTjhmMjhEbmp6MWhoUkxYUGlzNkREM01PYU1mSlZPRzdieHZ4dWhlM3ZXd0Z0eVNnd1hJY0N5NlFhNHROdU5DQjVCYm1ib3VYLXZWQmZ1WnFobFJuSkwxTEhWQm1LSmdLR0JS0gGSAkFVX3lxTE1hZmhNb09HY0ZuSWxKcktxQmx0Y2FjVHAyV3hGMkQ3ZWNTelVnVDJyUGdEVlgtckR5N1E1TEphMWFGSzNOZU5oM2hXb1pwZzVaYkVKQXdJOThTdUpwaUFsbnB5NlRIR1RzaHJmalgzbEhuSHMyT3dKVjZweTB1dGtBVkZyQ1llcFhBdVZJaXBGQ2VCRjZuRmQ5Zm1lWER2Q1RROGFacnpiRHFucmsxR3B1Um9RM3JiS0N0T21adkhza1hOYzZINHJMNW4tNkQxcTUyejc5Sm0zaUZacTJKLVM3RFBybkhjZjlWcTViSHJGdDY2RnVBT0MzX1ZtSmQ3dXU1d05zT0FVRl9Db1hrblJTc0E?oc=5",
-    "at": "2026-12-23T15:20"
-   },
-   {
-    "t": "JBM Auto, Olectra Greentech Share Price Rally Up to 19% as Electric Bus Registrations Gain Momentum",
-    "src": "Kotak Neo",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORldvSVpZZWRFbE1ndkVGcERtOTZQVUNCcFNqUTctekdhY0VwelM2MzcybF9EZENSV1BHVkVJeTh0ZjVTVEh1cDk4MElUUHRWcF9DQ0c1cmM1amdDdXB1THpKMncxeW9hcDhPaEt1NW1zNWlhNURzeGJMeEVkTXBaSlJhc3NENXNyRkEyNWhjRDRudUdpaHdsQTFsSTNHenRnaHVrb0toWTdCZEFLRnhKZm1RdTVpcFM3ak1KSnRsc2VXU19HOTZ5Nk9lWS1XcVdOZDZtRw?oc=5",
-    "at": "2026-12-23T14:07"
-   },
-   {
-    "t": "Olectra Greentech, JBM Auto shares surge up to 20%: What triggered a sharp rally? Decoded here for investors",
-    "src": "Livemint",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbGY2T2pWaFIxU190aFd3VlY0QWMxYjU3di1Bc1ZEZFM5M0xTTG9EcEtBSDdPc2VBWlQ3UVJPdjhWWFNwNzJqdC1TbmE3azJLOWZfNWxpWDQ1VXVEWmtfSFpJQ3NWU1ZUcmo2a3EyMzcwMGxqWlJxdVFfalM1c2hRaWh1R3MtYmlQSWwzQ1lQekxlRmZxVG9Sb1Z4QlJxRDlpZk9yRURxcDc1WjVrZHA3QlJ6ZWNDT2ttV3BkbXpmdGhjb0tPcE1OY0thQ3ZtVzNkTUtvbnBjUjNWU1VKLWlFZEJTczY2SUdDQ3RDNmdIam02ME8xZVR6RVVDVGNkWDNWRHgwMtIBigJBVV95cUxQRUh2SlJoOHhERVNRcW5HbFN5c01PaHJqejVmQVJqSzl6ZVlJbm5vZ3QxSHQwQVBqM0R6eXlXdi1YYUJublItZUVSQTBJSFdha09DSEx2WE9ad0NYOEhVVjdsUEhVcUpqWXlSc2VGWE1MWi1IRFJXdFlKdENjQ180YXNTSXQ4LVJtUmYwVElmVkU5LUhUVERwV1kxbFdRblJjbWkxRVRKTHdJdFhHRzVGNndjbW5hakhfMU14dFB1M2lDQU9aQlRmc0E2c3MtbnNkcWVkSzJVcjNRQ1NIeFZkRVY0SkFXYjhfWVFZdE5qdDI5MmtiNTE4cGlSQzVPcks3Si1vQ2dhU1Jfdw?oc=5",
-    "at": "2026-12-23T13:18"
-   },
-   {
-    "t": "Auto stocks today, December 23: Olectra Greentech surges 9.15%, Escorts Kubota gains 4.79%, Maruti Suzuki falls 1.98%",
-    "src": "Business Upturn",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFozMVkzb0czVWtsdVdqdzhZQ2YxdlBGUDZtVlVQZHcybURWeTcwU182THRCeTVURWlMVlpQWGNsNWFVMWlWME9aMUZFZE15ek9HQTF6NTQ5M0VzTkU5Q0JFVEJ1cHhoLVBBa3B1ZS1BYXhEUlFBQ1JBRjJ3U0ZmX1BYTWRyVktnNmo2S2x6ODNNUEEyX3kwX3E3TjBfcXRvTVNXbFQ3eDB3RjB3dUZnaGJZQllaQ01HQnctNnNUek56bUlzanFvZ01hQVN3MHJVRHNqSGlUVU5mTl9NUkpzX0FGaGtmZ1dnNmg1eHdWZWo?oc=5",
-    "at": "2026-12-23T11:18"
-   }
-  ]
- },
- {
   "symbol": "BOSCHLTD",
   "name": "Bosch Ltd.",
   "industry": "Automobile and Auto Components",
@@ -465,7 +563,7 @@
    "buzz": 20,
    "event": 12
   },
-  "news_n": 20,
+  "news_n": 19,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 28 Jul 2005",
   "links": [
@@ -496,6 +594,55 @@
   ]
  },
  {
+  "symbol": "OLECTRA",
+  "name": "Olectra Greentech Ltd.",
+  "industry": "Automobile and Auto Components",
+  "date": "2026-12-23",
+  "ret": 0.148,
+  "market": 0.0039,
+  "z": 6.6254,
+  "volx": 64.6543,
+  "close": 1029.4,
+  "state": "traded",
+  "type": "policy",
+  "score": 86,
+  "parts": {
+   "price": 40,
+   "volume": 20,
+   "buzz": 11,
+   "event": 15
+  },
+  "news_n": 9,
+  "news_usual": 3.0,
+  "record": "biggest one-day gain since 18 Mar 2026",
+  "links": [
+   {
+    "t": "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPS1p2TGhkeEp0YkZyRzN5SXQwS1hQUGF5ZU1FaHZuUUN1VWF0dU1UdlZxQU1LUW81X1RvRC1IMkYzZFI5d1RObThxY2VNajhyamNfWExXU1RWTjlCSVVQMXVCUXBxRmNOM1dYZFVENEJZd1FVem0wbzY2clBHanpPNG9PYnZFOHg2ckwwcGlzMmlLdTBtWXppQVprS2t6RkdCMnZrdXdOWkFpTjhmMjhEbmp6MWhoUkxYUGlzNkREM01PYU1mSlZPRzdieHZ4dWhlM3ZXd0Z0eVNnd1hJY0N5NlFhNHROdU5DQjVCYm1ib3VYLXZWQmZ1WnFobFJuSkwxTEhWQm1LSmdLR0JS0gGSAkFVX3lxTE1hZmhNb09HY0ZuSWxKcktxQmx0Y2FjVHAyV3hGMkQ3ZWNTelVnVDJyUGdEVlgtckR5N1E1TEphMWFGSzNOZU5oM2hXb1pwZzVaYkVKQXdJOThTdUpwaUFsbnB5NlRIR1RzaHJmalgzbEhuSHMyT3dKVjZweTB1dGtBVkZyQ1llcFhBdVZJaXBGQ2VCRjZuRmQ5Zm1lWER2Q1RROGFacnpiRHFucmsxR3B1Um9RM3JiS0N0T21adkhza1hOYzZINHJMNW4tNkQxcTUyejc5Sm0zaUZacTJKLVM3RFBybkhjZjlWcTViSHJGdDY2RnVBT0MzX1ZtSmQ3dXU1d05zT0FVRl9Db1hrblJTc0E?oc=5",
+    "at": "2026-12-23T15:20"
+   },
+   {
+    "t": "JBM Auto, Olectra Greentech Share Price Rally Up to 19% as Electric Bus Registrations Gain Momentum",
+    "src": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORldvSVpZZWRFbE1ndkVGcERtOTZQVUNCcFNqUTctekdhY0VwelM2MzcybF9EZENSV1BHVkVJeTh0ZjVTVEh1cDk4MElUUHRWcF9DQ0c1cmM1amdDdXB1THpKMncxeW9hcDhPaEt1NW1zNWlhNURzeGJMeEVkTXBaSlJhc3NENXNyRkEyNWhjRDRudUdpaHdsQTFsSTNHenRnaHVrb0toWTdCZEFLRnhKZm1RdTVpcFM3ak1KSnRsc2VXU19HOTZ5Nk9lWS1XcVdOZDZtRw?oc=5",
+    "at": "2026-12-23T14:07"
+   },
+   {
+    "t": "Olectra Greentech, JBM Auto shares surge up to 20%: What triggered a sharp rally? Decoded here for investors",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbGY2T2pWaFIxU190aFd3VlY0QWMxYjU3di1Bc1ZEZFM5M0xTTG9EcEtBSDdPc2VBWlQ3UVJPdjhWWFNwNzJqdC1TbmE3azJLOWZfNWxpWDQ1VXVEWmtfSFpJQ3NWU1ZUcmo2a3EyMzcwMGxqWlJxdVFfalM1c2hRaWh1R3MtYmlQSWwzQ1lQekxlRmZxVG9Sb1Z4QlJxRDlpZk9yRURxcDc1WjVrZHA3QlJ6ZWNDT2ttV3BkbXpmdGhjb0tPcE1OY0thQ3ZtVzNkTUtvbnBjUjNWU1VKLWlFZEJTczY2SUdDQ3RDNmdIam02ME8xZVR6RVVDVGNkWDNWRHgwMtIBigJBVV95cUxQRUh2SlJoOHhERVNRcW5HbFN5c01PaHJqejVmQVJqSzl6ZVlJbm5vZ3QxSHQwQVBqM0R6eXlXdi1YYUJublItZUVSQTBJSFdha09DSEx2WE9ad0NYOEhVVjdsUEhVcUpqWXlSc2VGWE1MWi1IRFJXdFlKdENjQ180YXNTSXQ4LVJtUmYwVElmVkU5LUhUVERwV1kxbFdRblJjbWkxRVRKTHdJdFhHRzVGNndjbW5hakhfMU14dFB1M2lDQU9aQlRmc0E2c3MtbnNkcWVkSzJVcjNRQ1NIeFZkRVY0SkFXYjhfWVFZdE5qdDI5MmtiNTE4cGlSQzVPcks3Si1vQ2dhU1Jfdw?oc=5",
+    "at": "2026-12-23T13:18"
+   },
+   {
+    "t": "Auto stocks today, December 23: Olectra Greentech surges 9.15%, Escorts Kubota gains 4.79%, Maruti Suzuki falls 1.98%",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFozMVkzb0czVWtsdVdqdzhZQ2YxdlBGUDZtVlVQZHcybURWeTcwU182THRCeTVURWlMVlpQWGNsNWFVMWlWME9aMUZFZE15ek9HQTF6NTQ5M0VzTkU5Q0JFVEJ1cHhoLVBBa3B1ZS1BYXhEUlFBQ1JBRjJ3U0ZmX1BYTWRyVktnNmo2S2x6ODNNUEEyX3kwX3E3TjBfcXRvTVNXbFQ3eDB3RjB3dUZnaGJZQllaQ01HQnctNnNUek56bUlzanFvZ01hQVN3MHJVRHNqSGlUVU5mTl9NUkpzX0FGaGtmZ1dnNmg1eHdWZWo?oc=5",
+    "at": "2026-12-23T11:18"
+   }
+  ]
+ },
+ {
   "symbol": "CGCL",
   "name": "Capri Global Capital Ltd.",
   "industry": "Financial Services",
@@ -511,11 +658,11 @@
   "parts": {
    "price": 34,
    "volume": 20,
-   "buzz": 10,
+   "buzz": 9,
    "event": 12
   },
   "news_n": 9,
-  "news_usual": 3.3,
+  "news_usual": 3.4,
   "record": "biggest one-day gain since 9 Jun 2025",
   "links": [
    {
@@ -564,7 +711,7 @@
    "event": 15
   },
   "news_n": 19,
-  "news_usual": 1.5,
+  "news_usual": 1.6,
   "record": "",
   "links": [
    {
@@ -613,7 +760,7 @@
    "event": 18
   },
   "news_n": 2,
-  "news_usual": 1.2,
+  "news_usual": 1.4,
   "record": "",
   "links": [
    {
@@ -680,6 +827,49 @@
   ]
  },
  {
+  "symbol": "SCI",
+  "name": "Shipping Corporation of India Ltd.",
+  "industry": "Services",
+  "date": "2026-12-22",
+  "ret": 0.1287,
+  "market": -0.0086,
+  "z": 5.2166,
+  "volx": 74.6063,
+  "close": 232.86,
+  "state": "traded",
+  "type": "other",
+  "score": 85,
+  "parts": {
+   "price": 40,
+   "volume": 20,
+   "buzz": 20,
+   "event": 5
+  },
+  "news_n": 4,
+  "news_usual": 0.5,
+  "record": "biggest one-day gain since 16 Apr 2026",
+  "links": [
+   {
+    "t": "Defence stock Shipping Corporation of India jumps 8% despite Sensex, Nifty fall; here's why | What lies ahead?",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUHZJUllYOXdBcU5WTXR3cGpvVDY3VlNNNmpMMTAxR0c2YnVWV3V4T0dnWHlNUUoySG5OY1VfeVdHSHZtSklZbll4WjQ2S0UtZ2w2ME5fQm9fOVBXNl91ZnNVRk51MXN6RXZRLU5GYUFsekZRSnJ2NmtFWS1HSUR4c3BSOVFCQVh2MEh2empwMFl6YW9HZFItSmJ6QVVmOEtmUlZtU3dXckxzbmFfTFFJdS15TEotelNGcEZ1ZWVObW9XdnBheDdVVUNWN0NsREU0UFpyV05DQzhsMXk2cUZmSExGaGhfeGFDRDI0dGlLSHpZV2xlYmRUbWs4OTd5VEltZldn0gGIAkFVX3lxTE15U2dpUGhvYllyQUcxUXhEOVZ1VlpPZ1FLMEFueGJ6TjdrVTZnSmZKcFpBWVpNMFZXYjNVakpzY2otdjZLOVkxR2oybHExS2NvNC10cDR1NklyNUFDNVZfU3dQVXRkeWNXNUlaQ2RBYnAxNEFNUkgxcWZrUHppV0tzYWxjN0xMQnQ4VFA2eXB6VE5Gd00wcURnOFkzZGZWRUo2S2lSblFlMnRvZUsxaG9acGMtX3IwbDlsd0pUUGNLZjgxSkxaU2dCaFdmV2FyLXhnaGFIRTc4cElfal9LY1JwYmFrd203NVNONzRiSEh2MTVLNTdESWRIVWJreVF6b2tEZ0dycHFvSw?oc=5",
+    "at": "2026-12-22T10:28"
+   },
+   {
+    "t": "SCI shares jump 10%, log biggest gains in 11 weeks; trading volume up 17 times",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLV9BZjNqQU9MMk00WC1lUDA2ZEh5U3d1bmo5bnFUcy1KMnBBNzlBT1FSS2k4OUxWTmVUYkh6TmpVdFluRURkYmJPLTJtZ3NrZEtfb3lTbDFuS0JSU1JZOUxxOTI3cWNfcnZUY0hCU09rZmlzZ3RYWmV4RHBQTjRjVlBtNWJYZmZ0RGZoUnl3UjhEVXhsbm54SHNIWXBfeE9xcE9TUFA2Y0RuSENFUUVpWksxZlVPWjhnMDNsM0FrRXBKV19NTkF2NVVzSHdxWUFNMXpqWnNWekhUNk3SAeABQVVfeXFMTWNUVFRocGE2SGp3U0tJNlNUc1pTSk9yTndSaGFGSW5jZXJuV3JCZkY2cXI3YktHcDVXM2RQblR5VGxoRklNNl9CdTV1Nk9NbGtzVTFuTGxFNGxZTm9ienJHbjhxOFpUemxtZm1JMjFsM1gzdksxeEVqUXBHdEg4YTEwVGlMbWxGNW5CSy1obElmWGxvRWE5Y3M4dzJtZk9xTG9fSzNkX0c5Nzh4R1BDMloxRExmNVBGdDlERG53cHE1bnhHN2dIV1JtaGF2U3JWMXYzbEFyVDVPNUtMOWt3TEg?oc=5",
+    "at": "2026-12-22T12:49"
+   },
+   {
+    "t": "Shipping Corporation of India appoints Vipul Singhal as nominee director",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcE1IVFlUSWJHbVNQaUtTOUVvVkxoaG9PSW5RbVE0SGJqVHdud213aC1QeklzalNNcUE3V0xrb2J5OGl1VHZGdHhYUlNDemg4ZllURTk2d3c1cnE4NWcwUGh2ZnFsX1dNVkM3Mk9qSDVhNk8zWjVRMXhRM3VZZ0JoSzNaQWdYeHFTaktqVmI3c2VtakdIaXNFOU8tcVlsUTRkMmRWbHM5a0psc2JXVTA1VUNqNnhnWklHUk1Z?oc=5",
+    "at": "2026-12-22T12:33"
+   }
+  ]
+ },
+ {
   "symbol": "CGCL",
   "name": "Capri Global Capital Ltd.",
   "industry": "Financial Services",
@@ -699,7 +889,7 @@
    "event": 12
   },
   "news_n": 7,
-  "news_usual": 2.7,
+  "news_usual": 2.8,
   "record": "biggest one-day fall since 1 Jan 2024",
   "links": [
    {
@@ -725,49 +915,6 @@
     "src": "Univest",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0hSMWM3STBaNEVkZUdMUE1JbldDM2tMS2d1UVRyWElkMzVmYTdTODhvSzhzTlpVXzdNcElLTkE3aTUwUVBkTlh1VkI1RW92SldKeHpQLUQzcmYwWjBrbER2aWQ1RkU0dWFsVHlXNmE1cXdITUNwbTRQRExyYnF5VldCZ0NGM3V4c04tR2I4NjNrVFNEQmFIa3lxRkNoU2V6SVRweER2MWNldTEweU9qWjRLZGxQZw?oc=5",
     "at": "2026-12-22T12:39"
-   }
-  ]
- },
- {
-  "symbol": "SCI",
-  "name": "Shipping Corporation of India Ltd.",
-  "industry": "Services",
-  "date": "2026-12-22",
-  "ret": 0.1287,
-  "market": -0.0086,
-  "z": 5.2166,
-  "volx": 74.6063,
-  "close": 232.86,
-  "state": "traded",
-  "type": "other",
-  "score": 76,
-  "parts": {
-   "price": 40,
-   "volume": 20,
-   "buzz": 11,
-   "event": 5
-  },
-  "news_n": 4,
-  "news_usual": 1.3,
-  "record": "biggest one-day gain since 16 Apr 2026",
-  "links": [
-   {
-    "t": "Defence stock Shipping Corporation of India jumps 8% despite Sensex, Nifty fall; here's why | What lies ahead?",
-    "src": "Livemint",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUHZJUllYOXdBcU5WTXR3cGpvVDY3VlNNNmpMMTAxR0c2YnVWV3V4T0dnWHlNUUoySG5OY1VfeVdHSHZtSklZbll4WjQ2S0UtZ2w2ME5fQm9fOVBXNl91ZnNVRk51MXN6RXZRLU5GYUFsekZRSnJ2NmtFWS1HSUR4c3BSOVFCQVh2MEh2empwMFl6YW9HZFItSmJ6QVVmOEtmUlZtU3dXckxzbmFfTFFJdS15TEotelNGcEZ1ZWVObW9XdnBheDdVVUNWN0NsREU0UFpyV05DQzhsMXk2cUZmSExGaGhfeGFDRDI0dGlLSHpZV2xlYmRUbWs4OTd5VEltZldn0gGIAkFVX3lxTE15U2dpUGhvYllyQUcxUXhEOVZ1VlpPZ1FLMEFueGJ6TjdrVTZnSmZKcFpBWVpNMFZXYjNVakpzY2otdjZLOVkxR2oybHExS2NvNC10cDR1NklyNUFDNVZfU3dQVXRkeWNXNUlaQ2RBYnAxNEFNUkgxcWZrUHppV0tzYWxjN0xMQnQ4VFA2eXB6VE5Gd00wcURnOFkzZGZWRUo2S2lSblFlMnRvZUsxaG9acGMtX3IwbDlsd0pUUGNLZjgxSkxaU2dCaFdmV2FyLXhnaGFIRTc4cElfal9LY1JwYmFrd203NVNONzRiSEh2MTVLNTdESWRIVWJreVF6b2tEZ0dycHFvSw?oc=5",
-    "at": "2026-12-22T10:28"
-   },
-   {
-    "t": "SCI shares jump 10%, log biggest gains in 11 weeks; trading volume up 17 times",
-    "src": "Business Today",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLV9BZjNqQU9MMk00WC1lUDA2ZEh5U3d1bmo5bnFUcy1KMnBBNzlBT1FSS2k4OUxWTmVUYkh6TmpVdFluRURkYmJPLTJtZ3NrZEtfb3lTbDFuS0JSU1JZOUxxOTI3cWNfcnZUY0hCU09rZmlzZ3RYWmV4RHBQTjRjVlBtNWJYZmZ0RGZoUnl3UjhEVXhsbm54SHNIWXBfeE9xcE9TUFA2Y0RuSENFUUVpWksxZlVPWjhnMDNsM0FrRXBKV19NTkF2NVVzSHdxWUFNMXpqWnNWekhUNk3SAeABQVVfeXFMTWNUVFRocGE2SGp3U0tJNlNUc1pTSk9yTndSaGFGSW5jZXJuV3JCZkY2cXI3YktHcDVXM2RQblR5VGxoRklNNl9CdTV1Nk9NbGtzVTFuTGxFNGxZTm9ienJHbjhxOFpUemxtZm1JMjFsM1gzdksxeEVqUXBHdEg4YTEwVGlMbWxGNW5CSy1obElmWGxvRWE5Y3M4dzJtZk9xTG9fSzNkX0c5Nzh4R1BDMloxRExmNVBGdDlERG53cHE1bnhHN2dIV1JtaGF2U3JWMXYzbEFyVDVPNUtMOWt3TEg?oc=5",
-    "at": "2026-12-22T12:49"
-   },
-   {
-    "t": "Shipping Corporation of India appoints Vipul Singhal as nominee director",
-    "src": "scanx.trade",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcE1IVFlUSWJHbVNQaUtTOUVvVkxoaG9PSW5RbVE0SGJqVHdud213aC1QeklzalNNcUE3V0xrb2J5OGl1VHZGdHhYUlNDemg4ZllURTk2d3c1cnE4NWcwUGh2ZnFsX1dNVkM3Mk9qSDVhNk8zWjVRMXhRM3VZZ0JoSzNaQWdYeHFTaktqVmI3c2VtakdIaXNFOU8tcVlsUTRkMmRWbHM5a0psc2JXVTA1VUNqNnhnWklHUk1Z?oc=5",
-    "at": "2026-12-22T12:33"
    }
   ]
  },
