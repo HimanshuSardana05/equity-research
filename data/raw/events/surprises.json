@@ -7,7 +7,7 @@
   "ret": 0.0629,
   "market": -0.0038,
   "z": 3.969,
-  "volx": 50.6469,
+  "volx": 50.6473,
   "close": 432.8,
   "state": "traded",
   "type": "other",
@@ -18,8 +18,8 @@
    "buzz": 20,
    "event": 5
   },
-  "news_n": 8,
-  "news_usual": 0.7,
+  "news_n": 10,
+  "news_usual": 0.5,
   "record": "biggest one-day gain since 5 Jun 2024",
   "links": [
    {
@@ -27,6 +27,12 @@
     "src": "Livemint",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcjFhQTZFRzh5N20yOXBnd0VuN2lyNG1YSTlDZjVVMlp6NU56V1F0T2d4UG5rSVAtS0VzQ0F0ei1sSTdoVFhQS2ZXY3JDSHA3c0lBb3dPZnowWVItZVJJSE1XTWc5d2VYeTR5cWVHMnQydnhtYVk5U3FhZDZTMnVlM3drRFlxelZkTHYwNzZRWVVnWjBWQzFvaW5fZ2p4SHZBSndOWjliYXM4UHBXVzVTLWM2QzA5SUlkQXluZll0VmZhcl9WQmdGRjc3ZURTRXBOUHMzNngxaFJPUkxDamww0gHkAUFVX3lxTE8zZmstVXdvTlprdlBzV3hiYnNBOVBwV25oOTgtVGFqVjdGVnpxSXlKbkVmQkI4VzNRNWFhbXRRSk1HR0p2TmtmdWJIRFlXVVFEempTeUxuUlNoRXpTeHZqTkxhX09LMzFlMmV4d2JOMi04R3dWamdObGhpNllWcEJweWhGcGVPU3pHSnB5TmlIeU9aMUczbkJQLW5uTlg3eFpTQkFGTVlwWU12VUtiZlpZYjdqSzlZcTFLa1FLWlV3enFOVUJ3TTZBOVU2NWJTV3VkRGh2dzlETFp0ZXpsbGdBalI2eg?oc=5",
     "at": "2026-12-29T15:06"
+   },
+   {
+    "t": "Emami Share Price Jumps 9% on Heavy Volumes: Key Levels",
+    "src": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnNrcHU3S2NUV0ZWSU9pN21wSUhyVEpKeW5DenhsQm5VWU9qSms3QXVjRkZhVzA5MW5WR2c1YUxGOFdfWFdFdU9WaXpiNVZnMXZJb3V2OVRqa3JzcVp6cGpfMjROdFV4LVg5MGE3WkhCTTlkREJTX0RtUW4xS2JpNm5ISVY1RngwYlpBbTlkamJPYTBjSnQzT0hUaFoyZXdLRFVwMllKOE43QQ?oc=5",
+    "at": "2026-12-29T15:52"
    },
    {
     "t": "Emami Shares Surge Nearly 8% Intraday in a Weak Market",
@@ -39,12 +45,6 @@
     "src": "MarketsMojo",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVpkZ2phZzRpTDkweVA0VjdwSmw2R1loNGpqZUUydTF5alh6VV9MalFPX3hyTU11eUJKWFV6MHU1OF9LYWFJd3V3N1R2elQ2SzN2Y3ktbFhvNEtRODJnZW1Ob1lBX25lYmQ3SXdYX2U1aEpGZmJtNXNaellMSkpGTDJMZ0F2VUsxNldqSkFCaVlnbmZxd2RLcDRtV1lMc2V4WXgyUnZzMEdTRFlPZlduTVl1ZV9iZFU0UV9CRUxhc2E?oc=5",
     "at": "2026-12-29T10:29"
-   },
-   {
-    "t": "Emami appoints Pritesh Sadani as head of performance marketing",
-    "src": "afaqs!",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0JlaDRRNVJ5bzBYWTNOamxqdWRtOUJFeXVsVVhqVHpMekZIMjhOT0tEa1ZMTEZVbVMxTFhId0tqdlFzbS1kalFpLWdFbVp3eXpyOFd0RDJ5TnVJR3ZUa0ZjWG1jSGFTWk15NG5XZnY2d19UcjBnRnJNckQxbEtSd2QyN2N2eGI2eDIwZUJyejFreS1wUHNCQWlhS0NlaG5mY1pIbTloU3RidWxYTnc?oc=5",
-    "at": "2026-12-29T15:56"
    }
   ]
  },
@@ -56,19 +56,19 @@
   "ret": 0.0563,
   "market": -0.0038,
   "z": 3.0176,
-  "volx": 17.1268,
+  "volx": 17.1291,
   "close": 153.96,
   "state": "traded",
   "type": "other",
-  "score": 55,
+  "score": 58,
   "parts": {
    "price": 20,
    "volume": 20,
-   "buzz": 10,
+   "buzz": 13,
    "event": 5
   },
-  "news_n": 6,
-  "news_usual": 2.2,
+  "news_n": 8,
+  "news_usual": 2.0,
   "record": "",
   "links": [
    {
@@ -76,6 +76,12 @@
     "src": "Livemint",
     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdWhfVGZJNldhclF0TTZqckw5NndHcnRCZXcwMzNWZGhVR1RXT0p6VTgwN3NTYUhUQU1Pak5BUkdnWWNEc2VEUVJFQmRYdXZUM1RFUklMTFdUaFE4NGY0cmFITWkwNmIxUWZwU3dsSUIwdGR3X2J1TEZmanR0ZkVKYWYySVc3eWsyZlNvdTJOSlR5S0xjM2xpVnp6d28wMUE3SXhGNjZlZmpBdmtlUzRQLUZ1NnlMNXBsV1cxYmZoVlAtVFVnb1E1T1NFSDY1QkxCdExOYW5VemNySFZ5SjJwNEFiX0hsZEVmRnpyS0JXS1hqWUZvUVRCS2FaaUV4NmhlU2RyWTBrSlB6T3dnZkJ0U9IBlgJBVV95cUxPaWhDNUdXa0Jqc2d1MEttWV9ZOV9YNy1LSWpCWldwSEJvS05peVdCOFdrRjh6ZHFab0x1eEV1Q2FkeGYwbjYzY2pSLWlXWmgyNE44elZpeUFjRG9kZHVXUWp4ei03WmtuUlUzUWE5V0I0VWZYaE9RU0xnRUJtQ0wtSDFvTllIcVBWOUp3M3FxWGlPRU9tZUpyaE0yTWdhQWJJOXVzWkJ6X1o4NWhYZnFtUXdqa3BqVGtkd084WHZ6RkRzTllwaGtzTDdmVndNamRiNkxMcksyUG12cFc2cF8xanBXTjJSSklsVVZjMzMxemVsWFkzOG1ua1VMVmlpSFZ6Vnc3NnNPS2d3UGw3Z19iekZZMWtIQQ?oc=5",
     "at": "2026-12-29T15:17"
+   },
+   {
+    "t": "Housing & Urban Development Corporation leads the gainers of group A on BSE",
+    "src": "Investment Guru India",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzI3NEJISVFPZ1phV0RfaDBQbXJRbElDR0ZTLXIzUFMyN3FON2FrOHNkaGR5N1VzZ2EyZ2hRNFdBOVRLcmxwVFlMZnFtNmxPQ2lSbkQ3dC1pbHh4VlFyUURXLUNEdWNIYkt2UlVJaXhBTzNwSGdYZ1NiQkF3S2x0UnpERWxYWnppQk5VOEc0bTA1TEFxQ0l4Y2FWcTdLbFB2aDVoUWxMZnFraGltS1JTcGJhY0FMdU9PQW0yQmVpQQ?oc=5",
+    "at": "2026-12-29T16:15"
    },
    {
     "t": "HUDCO Shares Jump 7% While the Market Slides",
@@ -88,12 +94,6 @@
     "src": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkFVa3ljczFRYlRuRXFEZjlTWHA1emVxTkhxZGdtalZSOERHZXlpbkZvYXYza3NJMWxtTUM4emk0b1N0TzBGcVQ3R2g2YnduNFJ5LTZnVnY0OVNvMnNESWpBV1RsNU5MMDQxMGx3Wkg4aE1EU0cyXzNxaFBpUFNxUlpOWkJkNFBEWnBQNmhzMkw3cFRURHhrWmhvTDBROUJvTXE0dHJ6R3ZNSmw5WEM5VkRaTk5rV08zZVNBN28xOUJFb3YwdDlGT1F4N2dyaTk2WTAwbDJCbUh6QQ?oc=5",
     "at": "2026-12-29T10:32"
-   },
-   {
-    "t": "HUDCO signs Rs 1,00,000 Cr MoU with Gujarat for infrastructure",
-    "src": "scanx.trade",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYWJQWVdDUnFDS2hnbUpTRWZyM2RCMERzLV9uLXVTU2lRYUZMZGdYaEEyOWZVUEFaQnlWWkxSaUp6bnpEOFNtWURHMHJYYUh5UUZYbU1qSldNbV9CYnJHdG1BX2VBb0xLaXEzeFcyNXc4ZjBnZC1uOGt1SGZZS1VvSUxTcVlEVFpLZTVFYS1rN1JKVmxBX2R6SUhtbE1wWEZRbVhBbXJjYWMweFZCbWY0TFNpWnMxaC10aUVF?oc=5",
-    "at": "2026-12-29T04:42"
    }
   ]
  },
@@ -105,18 +105,18 @@
   "ret": -0.0816,
   "market": -0.0038,
   "z": -2.6041,
-  "volx": 5.7834,
+  "volx": 5.7624,
   "close": 49.5,
   "state": "traded",
   "type": "other",
-  "score": 55,
+  "score": 57,
   "parts": {
    "price": 16,
    "volume": 17,
-   "buzz": 18,
+   "buzz": 19,
    "event": 5
   },
-  "news_n": 7,
+  "news_n": 8,
   "news_usual": 1.1,
   "record": "biggest one-day fall since 1 Jun 2026",
   "links": [
@@ -141,7 +141,7 @@
    {
     "t": "Inox Wind falls most in six weeks, hits Rs 50 mark; what's next?",
     "src": "Business Today",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnZXcU9WNEhXLWZ1WXc5d3FlSTQ2cmlBV1AzdHNzazhhT3NKN1BKbi12WWFvZkxDUXJDdTVZZG5yRjZPd1VZbXlJNThKX19pWm5aNVhfY0ViVmdHbkZ0ZXJ1LVk1UGt6Q2tuMGFxbm9ReE5VaXEyS2c0eXowUV91OVNVRG9Pa0dPSm9RMWdscWNoR1JIMldmZnV1Qy1lZzhHd25QRkZWSHdabS1Kc2wtZWl3YmpqUkRma1M3VDBoZmFKNVRSbWdj?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnZXcU9WNEhXLWZ1WXc5d3FlSTQ2cmlBV1AzdHNzazhhT3NKN1BKbi12WWFvZkxDUXJDdTVZZG5yRjZPd1VZbXlJNThKX19pWm5aNVhfY0ViVmdHbkZ0ZXJ1LVk1UGt6Q2tuMGFxbm9ReE5VaXEyS2c0eXowUV91OVNVRG9Pa0dPSm9RMWdscWNoR1JIMldmZnV1Qy1lZzhHd25QRkZWSHdabS1Kc2wtZWl3YmpqUkRma1M3VDBoZmFKNVRSbWdj0gHMAUFVX3lxTE1tYXM5UUQzR0o0b2ZuOGZObkp1Sk1hckl4ZW9PMjNvOHNMZVhUTDVkb21OVlByZ2VxWmI0WS16OGtZZlR3bFp5SjgxU2lTRDRadVV0azZHM3BRM1A1V2ZWS1pQVlhhSE9RdmdnWnFDRkZFdGdMeXBCVE1MU1hyeWtackppdDFPZkNpSVpabEhUcTRwcWhrVFZYd2VfSVdNaU9sZC1sTjZyOV9YZVpaaHBfNC1ydjBLcGJlSlp0THNHWVM1Y0pDX3VmVG5xYg?oc=5",
     "at": "2026-12-29T14:25"
    }
   ]
@@ -214,7 +214,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 44,
+  "news_n": 40,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 6 May 2026",
   "links": [
@@ -225,22 +225,22 @@
     "at": "2026-12-28T16:07"
    },
    {
-    "t": "Yes Bank Stock Jumps Over 5% On Reports Of Acquisition By Japan's Sumitomo Mitsui",
-    "src": "NDTV Profit",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWUxQakl4WTlERDgzYkZPUFFtWWE5MXVSXzZpYVJuLVZKS0ZzSnNNNVdDNUhqTjNBUVhjdV95Z3I5UWFNbkNJcWtPbkdmckZWUFc1ZTRTRHJ6Z1dZYUt5ZVJHOE1CaXoxdmRzNDM5SkJjQzJOUHZQMDNNUW5pejlFQW9CZUhma1RhbTFQNWlydGQwaUpBWXdVM0kyYi1FOTlvYzVET3V2aHJfa2VEUzRyMjVleGFta3dBQlJrQkdGdS1vQ0RMM3JLQ1VmVFM1WjDSAdcBQVVfeXFMTkw5VEVTaFhFMmVIZmFVNFRiQUJFSWZNT3pYYzdxV193UjFsc0VQYjZrekNpVGcycW5LSGFUMGdTNVhHbVlaUS1zSnZWVFo2ZjBkWU5CNzZxUkxJeHE0bVpkZEtacjBHSkxPcEs0UFB3SjYxQzNOTkxrczZ5V1pVS2tod1VaVW5jSW83VzV4ZjRTdTFSUzQxVXRZM01adl9IVmRpSWhHdGdFNzE1eW1KeUp0ZVVpVFJuSHMyMjgwdzRzSWpMZDhlN0w0Wl9udmJLSW93UkNIeEU?oc=5",
-    "at": "2026-12-28T09:44"
-   },
-   {
-    "t": "Yes Bank shares jump over 4% as Japan's SMFG plans open offer to raise stake to 51%",
-    "src": "The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQUdzYWp4ZUhiMWMwVXNTTDZwMDBJT1R4ZG95djRDWTdPLUZOQ1JoZHlGc2hvYXR3TmUyWGVoS1NfUlVZbzZPV3lSR0U0MnNuZ2JDeUpfMzY4WEg2Sk1sS0JjY2RBWEZjaHNDejQ5OWh3MHZ5dnA4bGtpZDBkNVcwM20zd3poUTlaTlJ5dHY4TEJJZHZkR1RzR1JFaTEzUzNDU1BTT1JiV1VXeGhGYnBMdzB3Z25DLVlwa1ZvdUZHOGFuWXVOQXBZSWpEQmJvWnRmNC1mQkVyMnplWUE4UVFpdDMyaFAzN3hMNmJsNlRFUDM3VVdhVTFUdTFR0gH_AUFVX3lxTFBTcU9DdXo1S3d3RDZMME45ZmI3Vmd1OTJoRFdjdG1sM19adjhja2lLV1hKblFGbG5ZT3JQTFdSenpQYkw4YUk5QTMtZ3ZBTThCeXBwQ2RZeHJPamN2TlJzTTA4UzVsbFd2WEdpTm55UnpCcWZfMlhmYnZORGtMbTdpYnREUUptMVc3LWdjWDFJbmc0SE9WWUdVVVpQX0VIVE9oaHpobk80NkVSQkFHZWViMDhqSmZfRmEyZXhndjRrdWdGS1FRWHpUYzI2UktCdnotZFB4dEtWSUpWRm56alViYlJZOEt2eGVicUg5SmlkdTVKYmduN29OeVJscTZYaw?oc=5",
-    "at": "2026-12-28T09:42"
-   },
-   {
     "t": "YES Bank Shares Surge as Japan’s SMFG Eyes 51% Stake in $8 Billion Deal",
     "src": "APAC Media",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYTNyZWFiUTZuWXBRTFJ6WmRhT084MC1tTUEzR3I4bTNxNXltSUN0MlpQdTlkYmd6elRyZmphRTBLNUxXVF92QXpsS3F5RUNCNVppeGZOV0VLNnN4QW9qVnRVdFdiT0lUX3g3RXVrdERnODJQYXBfT3BvU3paSTVHM05QR04tR0Y2bHUyWC1ROXN4U1k?oc=5",
     "at": "2026-12-28T12:13"
+   },
+   {
+    "t": "Yes Bank shares jump 7% as board weighs fundraise, SMFG eyes bigger stake",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSzNhajFzQklNNjkyRFl5dlhWcUY4X1VXQy1FV2dRNTFkSXYzQy1yQUF4YnBONDFOMnZzTk5HVkZjODhHYlNZaExZS3hxLWJYd0xFcm1DTlMxZjNyTkw4SmlpMVdlTEZrWE9pZWFtdWRUSC1vX01UVTEzZTNwTHhPUk1NeFpTTE5lUTFLWjg4TjJpT182d05zYWdJSk9UNGk5YUp5bWVlNnF2Y2dTUTBhdWRrLVZUc09vLUZucUNoYVRvMUJUN2txVzd5WXpLQ0JrYjNoZEY3dy1oMld3ejJKUWNVeVo3aktnRmRaYUU4UUhfYkE5TWNGdEs1ak85dWvSAYQCQVVfeXFMUEl2aVd5UXZoT0E5SWJzcV9oeXdRaDVhZnBlNDFlNXRkaGxNTGVzcklPZWpMZ0RVT193YU5PWjNyVnJOVkFvRzZaMUJsSVgyOWl4TUNtV2ZQNEFWNEoyRlAzYk1tb2tRV3gxSEVKMERXUG96VzFsNG52QW05T1VvU3RmMHJnVkFJWFYyMzlRc09OblR2YVpzRkVicVFXN2dubnFLM0gzMXg1ZHdmcHlhVTN5dWRTYkQwd1ZtQnhqa0N4TWVzSzk3cHdqdkJhY3pMUmYzOGJjSFN4Z2ltaVRDeW9EOHVWQ0VrcW1fQU02bk10bGtCQklCSC1Wb0VGYmJVSGpfU0o?oc=5",
+    "at": "2026-12-28T12:29"
+   },
+   {
+    "t": "Yes Bank shares jump 5% today on fundraise plan, Japan's SMFG stake hike | Is it time to book profits? Target, returns",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeFc0VlN1TVR2azhhSmExWjA3XzVaMVJmcHM4NmNXWmlZRk81Yk5IUGJ6eFl5bnplazlRYmlCZndhZTZKM1hzYkhpTlE5SEJzTnRiampNQlVrWTJQU2JqN1NOWm0wUjJmdkZ0Zlg0enNYaGFBYkoxNWZ1dmVOaDFjM3RrNXFZczJkUmVvcThZSGxhT3B3MGozdGo3dk9DLTJaZmdhZ0pMVHphMURLNEhIemFLNEpJMElCa2o0emU4emZxdGtRaU1BbDd2ZUVWYXFQa3cwVG1EMFA2dmF3RDVfSGFycm5Idi1aRnBWeXEyUmR0a0FPb3NUUjNXa2Z1d05iNWtmMmZScG9IYkdwb2fSAZMCQVVfeXFMTTJzUjZodVc3UXRsX2JRc1JQTW84RjhnZFdLb2Nod0tocmttSEhBdXRkX0U5cjlSMXZhVnB4cDRFOE9ZcklaRWY2ZVZOVFl3aXlVQ0RmUThxdFFjZF8xYjJwNS1Ja2IxVHZITklpRkRJdVd4dDBYLW5vMENUQ3kwQVhjTWFvWVhYYlJRLTkwWkhMbzJpaEd4T0U0SUh1dFdoaTlZVFRWY2Q2dlAwYWdBWmpPWWxDVjJlYURqWXpGMTVrdHdBUzc4VVhKZHVkWnNPNmdHa3FVZnp6eWJkbEZkY2liWjQ1S0YwT2RfcXh1NXFsb3VROXBUMHYzenZITXU5d2Y4M2FKR2E5aDlsWGJQWHBUVE0?oc=5",
+    "at": "2026-12-28T09:59"
    }
   ]
  },
@@ -417,7 +417,7 @@
    "event": 12
   },
   "news_n": 15,
-  "news_usual": 16.0,
+  "news_usual": 15.0,
   "record": "biggest one-day fall since 23 Mar 2020",
   "links": [
    {
@@ -462,11 +462,11 @@
   "parts": {
    "price": 11,
    "volume": 20,
-   "buzz": 9,
+   "buzz": 8,
    "event": 11
   },
   "news_n": 6,
-  "news_usual": 2.4,
+  "news_usual": 2.5,
   "record": "biggest one-day fall since 4 Jun 2024",
   "links": [
    {
@@ -563,7 +563,7 @@
    "buzz": 20,
    "event": 12
   },
-  "news_n": 19,
+  "news_n": 18,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 28 Jul 2005",
   "links": [
@@ -752,15 +752,15 @@
   "close": 218.51,
   "state": "traded",
   "type": "raid",
-  "score": 51,
+  "score": 55,
   "parts": {
    "price": 11,
    "volume": 20,
-   "buzz": 2,
+   "buzz": 7,
    "event": 18
   },
   "news_n": 2,
-  "news_usual": 1.4,
+  "news_usual": 0.5,
   "record": "",
   "links": [
    {
@@ -880,24 +880,18 @@
   "volx": 5.1567,
   "close": 199.04,
   "state": "traded",
-  "type": "capital",
-  "score": 77,
+  "type": "policy",
+  "score": 78,
   "parts": {
    "price": 40,
    "volume": 16,
-   "buzz": 9,
-   "event": 12
+   "buzz": 7,
+   "event": 15
   },
-  "news_n": 7,
-  "news_usual": 2.8,
+  "news_n": 6,
+  "news_usual": 2.9,
   "record": "biggest one-day fall since 1 Jan 2024",
   "links": [
-   {
-    "t": "Capri Global shares fall 8.5%, extend two-day fall to 16%, after NBFC raises Rs 3,500 crore through QIP",
-    "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYUxnNURKTDBvY1hjTHdaN0QtVGxZWFhCZ2ljWkdHaU91VklQdVVLbFQtTTVxRnB6NGlIbkRpSmNFTXNEWGJNVXh2VEdnV2IwQ3NJM1BlYkJvS0dJTTdkRnZFTGJ1VlgyNF9DZ25TUk12Y0l3ZkdQNDhhUWxjUTFrT2VBSTE3alhVcHlrd0h5Rk1DOERxaGc2TEhHQ0hmdWVpSGpsSU8zNzVNUkxrcFFNTDg1YnNLSzF1dFJ0N1RyTEtxSTN2OFdIY1FqT3RzRmowbHF3NHlyMFJmNzZoc0JqUXRLTGZkMVN1dlVlNWtDQzRwdnF5OUhN?oc=5",
-    "at": "2026-12-22T12:07"
-   },
    {
     "t": "Capri Global Capital, IIFL Finance, other gold loan stocks tumble up to 11 pc after FM Sitharaman's remarks",
     "src": "IANS LIVE",
@@ -915,6 +909,12 @@
     "src": "Univest",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0hSMWM3STBaNEVkZUdMUE1JbldDM2tMS2d1UVRyWElkMzVmYTdTODhvSzhzTlpVXzdNcElLTkE3aTUwUVBkTlh1VkI1RW92SldKeHpQLUQzcmYwWjBrbER2aWQ1RkU0dWFsVHlXNmE1cXdITUNwbTRQRExyYnF5VldCZ0NGM3V4c04tR2I4NjNrVFNEQmFIa3lxRkNoU2V6SVRweER2MWNldTEweU9qWjRLZGxQZw?oc=5",
     "at": "2026-12-22T12:39"
+   },
+   {
+    "t": "Capri Global eyes balance sheet growth after ₹3,500-crore QIP; remains bullish on gold loans",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU0p4Y3ZiUmlnR3pJQUVMcjVjVl9ZTXJDdXAyVVVZUHNIVnp2UDF0SngwaUljd3c5cjJ0Y25PVnZUaGsyMXFmX0JON3BRcFFFY0Q5NHBPS2tjeU5iVVJjYU9kTzdEdC1TWWJHQW4xNHJ1dWJ4N3JXendEV2JFM0dnUzNoRWJiY3FRU0NWMU5zTFJ0b3A1dWxETjY0SkRacnlSMU9seVQ2c2dfR3R6SFFxNDdyeWxXS1RIT3d5NlFFWkZaRS11OFJVOHVPZXbSAdIBQVVfeXFMTXBSMzV4V2RWUWlGdkZicU95bWNaMTViYURoeVJXZjExeEkxTnQyZDRqYmpYYlo5cUtpdjlaODZVZzdac2pMZGdrdUFLRHBiQUtpaVVodE9aMGdiRkROLVJJd2Y0aEVWeTRiNllYYU90VDRBZ3NnZURDXzJHd3pzTEFMb1M1QnJxbV94eW9sYXM3ckw2V3liYlktQWYxSWtTVVBIYWFnWnBSbGUxTzJVbV9MNHV2NDRKekpYcHh2TGMxZWh2eldTX1doWUF5Z2dtbzJB?oc=5",
+    "at": "2026-12-21T16:34"
    }
   ]
  },
@@ -987,7 +987,7 @@
    "event": 10
   },
   "news_n": 18,
-  "news_usual": 1.0,
+  "news_usual": 1.1,
   "record": "",
   "links": [
    {
