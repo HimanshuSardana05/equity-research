@@ -10,7 +10,7 @@ The pages sit in five sections: Charts, Movers, Company, Screen and More (`app/a
 
 | Page | What it answers |
 |---|---|
-| Charts: At a level | The landing page. Stocks whose latest candles broke, held or turned back at a zone, swing level, range or channel, with the chart, possible reasons (news, filings, results, sector, market) and the company's key figures (pipeline/reasons.py) |
+| Charts: At a level | The landing page: a full-screen feed of charts, one sliding over the other, for stocks whose latest candles broke, held or turned back at a zone, swing level, range or channel. Tap a chart for the possible reasons and figures; the button at the top right filters (pipeline/reasons.py). On the Company chart, double tap a range or channel to carry it on to the right until the chart is closed |
 | Movers: Movers | Main gainers, losers and volume of the day, week (5 sessions) and month (21 sessions), each with the headline that best fits the move; market breadth, sectors, saved stocks and results expected soon (pipeline/movers.py) |
 | Setups | Recent candle patterns at support or resistance and the evidence behind each. Every card shows the last 30 candles with zones and levels; the Chart / Text switch brings back the written reasons |
 | Surprises | Stocks to watch because unexpected news and an unusual move arrived together, each with its headlines and a chart with support and resistance (pipeline/surprises.py) |
