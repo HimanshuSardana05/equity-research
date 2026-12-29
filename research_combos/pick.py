@@ -44,7 +44,7 @@ for combo in order:
             "l": [r2(x) for x in L[a:t+21]], "c": [r2(x) for x in C[a:t+21]], "v": [int(x) for x in V[a:t+21]], "n": BACK,
             "zones": [{"lo": r2(z[0]), "hi": r2(z[1]), "n": z[2], "s": z[3]} for z in zs],
             "sw": [{"p": r2(x[0]), "s": x[1], "bk": bool(x[2]), "at": x[3] - a} for x in sw], "rg": rg,
-            "atr": r2(e.atr), "L": [round(e.L, 2), int(e.L_end) - a, e.L_why], "S": [round(e.S, 2), int(e.S_end) - a, e.S_why],
+            "atr": r2(e.atr), "lv": [r2(e.lo), r2(e.hi)], "L": [round(e.L, 2), int(e.L_end) - a, e.L_why], "S": [round(e.S, 2), int(e.S_end) - a, e.S_why],
             "rs": None if pd.isna(e.rs) else round(float(e.rs), 2), "mk": round(float(e.mk50), 4), "vol": round(float(e.vol), 1), "past": round(float(e.past), 2)})
         x = out[-1]; assert len(x["c"]) == BACK + 20 and x["c"][BACK-1] == r2(C[t])
 with open("page/examples.json", "w") as f: f.write("[\n" + ",\n".join(json.dumps(x, separators=(",", ":"), ensure_ascii=False) for x in out) + "\n]\n")

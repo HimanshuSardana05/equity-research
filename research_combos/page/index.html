@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Long or short charts</title>
-<meta name="claude:search" content="A chart-reading trainer with fifty past stock charts. Each candle chart stops where two markings meet, such as a zone, swing level, range or channel. You call long, short or skip, then see the next 20 candles, both trade results and whether you would change your mind. It keeps a record of calls and shows trade rules with their past results. Also a trading quiz or replay practice.">
+<meta name="claude:search" content="A chart-reading trainer with fifty past stock charts. Each candle chart stops where two markings meet, such as a zone, swing level, range or channel. You call long, short or skip, set two entry prices and a stop, then see the next 20 candles and what filled. A test view runs entry checks and exits on thousands of past cases. It keeps a record of calls and trade rules. Also a trading quiz or replay practice.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
@@ -39,33 +39,51 @@ section{padding-block:14px 26px}.big{display:grid;grid-template-columns:repeat(a
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:var(--muted);vertical-align:bottom}
 ol{padding-left:1.3em;max-width:68ch}li{margin-bottom:10px}.note{color:var(--muted);font-size:15px}
 #yr{height:270px}#yr svg{display:block;width:100%;height:100%}#yr text{font:13px "IBM Plex Sans",system-ui,sans-serif;fill:var(--muted)}.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
-@media(max-width:640px){.sets{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.sets button{flex:0 0 132px}h1{width:100%}table{font-size:14px}th,td{padding:8px 5px}nav a{padding:0 12px}#save{margin-left:0;font-size:13px}#ch{height:clamp(300px,43vh,420px)}header{padding-block:10px 6px}}
+.plan{background:var(--soft);border-radius:10px;padding:14px;margin:12px 0}.plan h3{font-size:18px}.plan>p{margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 16px;margin:10px 0}.f label,.f legend{display:block;font-weight:500;font-size:15px;margin-bottom:4px;padding:0}fieldset{border:0;margin:0;padding:0}
+.f select,.f input[type=number]{width:100%;min-height:44px;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 10px}
+.st{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:4px}.st .b{padding:0;font-size:20px}.st input{text-align:center;appearance:textfield}
+.f .ck{display:flex;font-weight:400;margin:0;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:15px}.ck input{width:22px;height:22px;flex:none;accent-color:var(--accent);margin:0}.ck small{color:var(--muted);font-size:13px}
+summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px;display:list-item;padding-block:8px}.go{width:100%;min-height:54px;font-size:18px;font-weight:600;background:var(--accent);color:var(--on);border-color:var(--accent)}.err{color:var(--bad);font-weight:500}
+.steps{list-style:none;padding:0;margin:8px 0;max-width:none}.steps li{margin:0;padding:7px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}.steps li span:first-child{flex:0 0 58px;color:var(--muted)}
+.h{cursor:ns-resize;touch-action:none}.h .pill{stroke:var(--panel);stroke-width:1.5}.vs{font:700 40px/1 var(--d)}
+@media(max-width:640px){.sets{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.sets button{flex:0 0 132px}h1{width:100%}table{font-size:14px}th,td{padding:8px 5px}nav{gap:2px}nav a{padding:0 10px;font-size:15px;white-space:nowrap}#ch.stick{position:sticky;top:0;z-index:2;height:clamp(250px,36vh,340px)}td:first-child{min-width:104px}#cmp td:first-child{min-width:190px}#save{margin-left:0;font-size:13px}#ch{height:clamp(300px,43vh,420px)}header{padding-block:10px 6px}}
 </style></head><body>
-<header><h1>Long or short?</h1><nav aria-label="Views"><a href="#charts">Charts</a><a href="#record">Your record</a><a href="#logic">Trade logic</a></nav><span id="save" role="status"></span></header>
+<header><h1>Long or short?</h1><nav aria-label="Views"><a href="#charts">Charts</a><a href="#test">Test rules</a><a href="#record">Record</a><a href="#logic">Trade logic</a></nav><span id="save" role="status"></span></header>
 <main id="m"><p id="load">Loading 50 charts…</p></main>
+<script src="plan.js"></script>
 <script>{
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const SETS=[["zone_swing","Zone + swing level"],["range","Range edge + level"],["channel","Channel edge + level"],["flip","Broken level + zone"],["break","Breakout past a level"]],NAME=Object.fromEntries(SETS);
 const WHY=["Zone","Swing level","Range or channel","Trend","Candle shape","Volume","Room to run"],DIR={L:"Long",S:"Short",K:"Skip"};
 const day=(s,y)=>new Date(s+"T12:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",...(y?{year:"numeric"}:{})});
 const num=x=>x.toLocaleString("en-IN",{maximumFractionDigits:x<100?2:x<1000?1:0}),R=x=>(x<0?"−":"+")+Math.abs(x).toFixed(2)+"R",avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
-let X=[],ST={},A={},db=null,cur=0,pend=[],bars=innerWidth<700?60:120;
+let X=[],ST={},PT={},CS=null,TS={},draft=null,A={},db=null,cur=0,pend=[],bars=innerWidth<700?60:120;
 const K="los.v1";try{const o=JSON.parse(localStorage.getItem(K)||"{}");A=o.A||{};cur=o.cur||0}catch(e){}
 const keep=()=>{try{localStorage.setItem(K,JSON.stringify({A,cur}))}catch(e){}};
+/* the plan rules, shared by every chart and by Test rules */
+const R0={g1:0,g2:.5,stop:"wide",t1:1,t2:2,be:true,rev:false,chk:{},who:"both",exp:10};let S={...R0};
+try{const o=JSON.parse(localStorage.getItem("los.rules")||"{}");S={...R0,...(o.S||{})};draft=o.draft||null;TS=o.TS||{}}catch(e){}
+const keepS=()=>{try{localStorage.setItem("los.rules",JSON.stringify({S,draft,TS}))}catch(e){}};
+const STOPS=[["wide","Wide: 2.5 average daily ranges"],["atr","Medium: 1.5 average daily ranges"],["level","Just past the level"],["wick","Just past the last 3 wicks"]];
+const CHK=[["green",d=>d>0?"Good green close":d<0?"Good red close":"Good green close for a long, red for a short","Closes near its high or low, with a full body"],["prev",d=>d>0?"Breaks the previous day's high":d<0?"Breaks the previous day's low":"Breaks the previous day's high for a long, low for a short",""],["level",d=>d>0?"Closes above the level":d<0?"Closes below the level":"Closes clear of the level in the trade's direction",""],["vol",()=>"Volume 20% above normal",""]];
 const say=t=>$("#save").textContent=t;
 
 /* saving: one write at a time per chart, newest answer wins */
-const busy={},dirty={};
-async function push(id){if(!db)return;if(busy[id]){dirty[id]=1;return}busy[id]=1;say("Saving…");
+const busy={},dirty={};let loaded=false;
+async function push(id){if(!db||!loaded)return;if(busy[id]){dirty[id]=1;return}busy[id]=1;say("Saving…");
   try{await db.doc("calls/"+id).set(A[id]);say("Saved")}catch(e){say("Not saved online yet. Your answer is kept on this device.")}
   busy[id]=0;if(dirty[id]){dirty[id]=0;push(id)}}
 function put(id,ch){A[id]={...(A[id]||{}),...ch,u:Date.now()};keep();push(id)}
+async function saveTest(id,v){TS[id]=v;if(!v)delete TS[id];keepS();if(!db)return;say("Saving…");try{v?await db.doc("tests/"+id).set(v):await db.doc("tests/"+id).delete();say("Saved")}catch(e){say("Not saved online. The test is kept on this device.")}}
 async function connect(){try{db=window.claude?.use?await window.claude.use("db"):null}catch(e){db=null}
   if(!db){say("Answers are kept on this device only.");return}
   try{const q=await db.collection("calls").get();const seen={};let ch=false;
-    q.docs.forEach(d=>{const v=d.data();seen[d.id]=v.u||0;if(!A[d.id]||(A[d.id].u||0)<(v.u||0)){A[d.id]={...v};ch=true}});
+    q.docs.forEach(d=>{const v=d.data();seen[d.id]=v.u||0;const m=A[d.id];if(!m||(m.u||0)<(v.u||0)){A[d.id]={...v};ch=true}else if((m.u||0)>(v.u||0)){A[d.id]={...v,...m};if(v.call&&v.at<m.at){["call","at","why","plan"].forEach(k=>{if(v[k]===undefined)delete A[d.id][k];else A[d.id][k]=v[k]});ch=true}}});
+    loaded=!q.metadata?.fromCache;
     if(!q.metadata?.fromCache)Object.keys(A).forEach(id=>{if((A[id].u||0)>(seen[id]??-1))push(id)});
-    keep();if(ch&&X.length&&!$("textarea:focus"))route()}catch(e){say("Could not load saved answers. New ones are kept on this device.")}}
+    const t=await db.collection("tests").get();if(!t.metadata?.fromCache){TS={};t.docs.forEach(d=>TS[d.id]=d.data());keepS()}
+    keep();if(X.length&&!$("textarea:focus,.plan input:focus")&&(ch||location.hash=="#test"))route()}catch(e){say("Could not load saved answers. New ones are kept on this device.")}}
 
 /* what met what */
 function met(x){const up=x.side>0,o=x.rg.find(r=>r.on),k=o?{range:"range",rising:"rising channel",falling:"falling channel"}[o.k]:"",two=x.second=="swing"?(up?"a swing high":"a swing low"):(up?"a resistance zone":"a support zone");
@@ -76,10 +94,11 @@ function met(x){const up=x.side>0,o=x.rg.find(r=>r.on),k=o?{range:"range",rising
 const rule=x=>x.combo=="break"?"K":x.rs>.7?"L":x.rs<.3?"S":"K";
 const got=(x,d)=>d=="L"?x.L[0]:d=="S"?x.S[0]:0;
 
-function chart(el,x,a){const W=el.clientWidth,H=el.clientHeight,ax=58,bt=24,vh=38,done=!!a?.call,i0=x.n-bars,i1=x.n+20,pw=W-ax,sw=pw/(i1-i0),last=done?i1:x.n;
+function chart(el,x,a,pl,res,edit){const W=el.clientWidth,H=el.clientHeight,ax=58,bt=24,vh=38,done=!!a?.call,i0=x.n-bars,i1=x.n+20,pw=W-ax,sw=pw/(i1-i0),last=done?i1:x.n;
   let lo=Infinity,hi=-Infinity;for(let i=i0;i<last;i++){lo=Math.min(lo,x.l[i]);hi=Math.max(hi,x.h[i])}
   const c=x.c[x.n-1],t=x.n-1,lv=[...x.zones.filter(z=>z.s).flatMap(z=>[z.lo,z.hi]),...x.sw.map(s=>s.p),...x.rg.flatMap(r=>r.b)].filter(p=>Math.abs(p-c)<4*x.atr);lo=Math.min(lo,...lv);hi=Math.max(hi,...lv);
-  const mine=done&&a.call!="K"?a.call:null,en=x.o[x.n],dr=mine=="S"?-1:1,stp=en-dr*1.5*x.atr,tgt=en+dr*3*x.atr;if(mine){lo=Math.min(lo,stp,tgt);hi=Math.max(hi,stp,tgt)}
+  const mine=done&&!pl&&a.call!="K"?a.call:null,en=x.o[x.n],dr=mine=="S"?-1:1,stp=en-dr*1.5*x.atr,tgt=en+dr*3*x.atr;if(mine){lo=Math.min(lo,stp,tgt);hi=Math.max(hi,stp,tgt)}
+  const L=pl?planLines(pl):[];L.forEach(q=>{lo=Math.min(lo,q.p);hi=Math.max(hi,q.p)});
   const pad=(hi-lo)*.05;lo-=pad;hi+=pad;const ph=H-bt-vh-24,Y=p=>24+(hi-p)/(hi-lo)*ph,PX=i=>(i-i0+.5)*sw,cl=y=>Math.max(24,Math.min(24+ph,y));let h="",tags=[];
   const raw=(hi-lo)/5,m=10**Math.floor(Math.log10(raw)),stepv=[1,2,5,10].map(k=>k*m).find(k=>k>=raw);
   for(let p=Math.ceil(lo/stepv)*stepv;p<hi;p+=stepv)h+=`<line x1="0" x2="${pw}" y1="${Y(p)}" y2="${Y(p)}" stroke="var(--grid)"/><text x="${pw+6}" y="${Y(p)+4}">${num(p)}</text>`;
@@ -92,39 +111,86 @@ function chart(el,x,a){const W=el.clientWidth,H=el.clientHeight,ax=58,bt=24,vh=3
   for(let i=i0;i<last;i++){const u=x.c[i]>=x.o[i],col=u?"--up":"--down",X0=PX(i),w=Math.max(1.6,sw*.66),y=Y(Math.max(x.o[i],x.c[i])),y2=Y(Math.min(x.o[i],x.c[i])),vv=x.v[i]/mv*(vh-6);
     h+=`<path d="M${X0} ${Y(x.h[i])}V${Y(x.l[i])}" stroke="var(${col})"/><rect x="${X0-w/2}" y="${y}" width="${w}" height="${Math.max(1,y2-y)}" fill="var(${col})"/><rect x="${X0-w/2}" y="${H-bt-vv}" width="${w}" height="${vv}" fill="var(--muted)" opacity=".4"/>`}
   const dx=PX(x.n-1)+sw/2;h+=`<line x1="${dx}" x2="${dx}" y1="22" y2="${H-bt}" stroke="var(--ink)" stroke-dasharray="3 3"/>`;
-  if(!done)h+=`<rect x="${dx}" width="${pw-dx}" y="0" height="${H-bt}" fill="var(--soft)" opacity=".75"/><text text-anchor="middle" x="${(dx+pw)/2}" y="${H*.45}">${sw*20>110?"Next 20 candles":"Next 20"}</text>`;
+  if(!done)h+=`<rect x="${dx}" width="${pw-dx}" y="0" height="${H-bt}" fill="var(--soft)" opacity=".75"/><text text-anchor="middle" x="${(dx+pw)/2}" y="${H*.45}">${pl?"":sw*20>110?"Next 20 candles":"Next 20"}</text>`;
   if(mine){const e=x[mine][1],xe=PX(e);h+=`<path d="M${dx} ${Y(en)}H${xe}" stroke="var(--ink)"/><path d="M${dx} ${Y(stp)}H${pw}" stroke="var(--bad)" stroke-dasharray="2 3"/><path d="M${dx} ${Y(tgt)}H${pw}" stroke="var(--good)" stroke-dasharray="2 3"/><text text-anchor="end" x="${pw-3}" y="${Y(stp)+(dr>0?14:-5)}">Stop</text><text text-anchor="end" x="${pw-3}" y="${Y(tgt)+(dr>0?-5:14)}">Target</text>`}
-  const pl=[];tags.forEach(([s,col,tx,ty])=>{const w=s.length*7+10;ty=Math.max(34,Math.min(24+ph-9,ty));let n=0;while(n++<14&&pl.some(q=>tx<q[0]+q[2]&&tx+w>q[0]&&Math.abs(ty-q[1])<20))ty+=20;if(ty>24+ph)ty-=n*20;pl.push([tx,ty,w]);h+=`<rect x="${tx}" y="${ty-9}" width="${w}" height="18" rx="4" fill="var(${col})"/><text class="tag" x="${tx+5}" y="${ty+4.5}">${s}</text>`});
+  const pb=[];if(pl&&res){res.fills.forEach(f=>{const X0=PX(f.i),y=Y(f.p),u=pl.d;h+=`<path d="M${X0} ${y}l-6 ${u*11}h12z" fill="var(--accent)" stroke="var(--panel)" stroke-width="1.5"/>`});res.exits.forEach(f=>h+=`<circle cx="${PX(f.i)}" cy="${Y(f.p)}" r="5" fill="var(--panel)" stroke="var(--accent)" stroke-width="3"/>`)}
+  tags.forEach(([s,col,tx,ty])=>{const w=s.length*7+10;ty=Math.max(34,Math.min(24+ph-9,ty));let n=0;while(n++<14&&pb.some(q=>tx<q[0]+q[2]&&tx+w>q[0]&&Math.abs(ty-q[1])<20))ty+=20;if(ty>24+ph)ty-=n*20;pb.push([tx,ty,w]);h+=`<rect x="${tx}" y="${ty-9}" width="${w}" height="18" rx="4" fill="var(${col})"/><text class="tag" x="${tx+5}" y="${ty+4.5}">${s}</text>`});
+  let ly=[];[...L].sort((a,b)=>b.p-a.p).forEach(q=>{const y=Y(q.p);q.y=y;q.t=Math.max(y,(ly.at(-1)??-99)+19);ly.push(q.t)});{let over=(ly.at(-1)??0)-(24+ph+vh-8);if(over>0)L.forEach(q=>q.t-=over)}
+  L.forEach(q=>{const w=q.n.length*7.2+12,x0=pw-w-2;h+=`<g class="${edit&&q.k?"h":""}" data-h="${q.k||""}"><path d="M${dx} ${q.y}H${pw}" stroke="var(${q.c})" stroke-width="${q.k?2:1.2}" ${q.k?"":'stroke-dasharray="3 4"'}/><rect class="pill" x="${x0}" y="${q.t-9}" width="${w}" height="18" rx="4" fill="var(${q.c})"/><text class="tag" x="${x0+6}" y="${q.t+4.5}">${q.n}</text>${edit&&q.k?`<rect x="${dx}" y="${q.t-15}" width="${W-dx}" height="30" fill="transparent"/>`:""}</g>`});
   h+=`<line id="cx" y1="22" y2="${H-bt}" stroke="var(--muted)" opacity="0"/>`;
   $("svg",el).innerHTML=h;$("svg",el).setAttribute("aria-label",met(x));
   const tip=i=>{i=Math.max(i0,Math.min(last-1,i));const l=$("#cx");l.setAttribute("x1",PX(i));l.setAttribute("x2",PX(i));$("#tip").textContent=(done?day(x.d[i])+"  ":"")+`O ${num(x.o[i])}  H ${num(x.h[i])}  L ${num(x.l[i])}  C ${num(x.c[i])}`;return l};
-  tip(last-1);el.onpointermove=e=>tip(Math.floor((e.clientX-el.getBoundingClientRect().left)/sw)+i0).setAttribute("opacity",".6");el.onpointerleave=()=>tip(last-1).setAttribute("opacity","0")}
+  tip(last-1);el.P=y=>hi-(y-24)/ph*(hi-lo);el.onpointermove=e=>!drag&&tip(Math.floor((e.clientX-el.getBoundingClientRect().left)/sw)+i0).setAttribute("opacity",".6");el.onpointerleave=()=>tip(last-1).setAttribute("opacity","0")}
+
+let drag=null;
+const planLines=p=>{const t=[...new Set([p.t1,p.t2].filter(m=>m!="trail"))];return[{k:"e0",p:p.e[0],n:"Entry 1",c:"--accent"},{k:"e1",p:p.e[1],n:"Entry 2",c:"--accent"},{k:"sl",p:p.sl,n:"Stop",c:"--bad"},...t.map(m=>({p:Plan.target(p,m),n:t.length>1?`Target ${m==p.t1?1:2}`:"Target",c:"--good"}))]};
+const candles=x=>x.b??={o:x.o,h:x.h,l:x.l,c:x.c,v:x.v.map((v,i)=>i<20?1:v/(x.v.slice(i-20,i).reduce((a,c)=>a+c)/20||1)),lo:x.lv[0],hi:x.lv[1],n:x.n,last:x.n+19};
+const runPlan=(x,p)=>Plan.run(candles(x),p,q=>.0015*q),r2=v=>Math.round(v*20)/20,fresh=(x,d,s=S)=>{const p=Plan.make(candles(x),d,x.atr,s);return{...p,e:p.e.map(r2),sl:r2(p.sl),mode:s.stop,chk:{...s.chk}}};
+const bad=p=>!(p.e.every(v=>v>0)&&p.sl>0)?"Enter a price for both entries and the stop.":p.d*(Math.min(...p.e.map(v=>v*p.d))*p.d-p.sl)<=0?`The stop has to be ${p.d>0?"below":"above"} both entries.`:"";
+const WHYNOT={unfilled:"No entry filled, so there was no trade.",gap:"Price opened past your stop before you were in, so the orders were cancelled.",early:"Price hit your stop level before you were in, so the orders were cancelled.",missed:"Price reached your first target without you, so the orders were cancelled."};
+const EX={target:"at the target",stop:"at the stop",entry:"at your average entry, where the stop had moved",trail:"at the trailing stop",reversal:"at the open, after a strong close against you",time:"at the close, after 20 days"};
+function story(x,p,q){const dn=i=>i-x.n+1,L=[...q.fills.map(f=>[f.i,0,`Entry ${f.k+1} filled at ${num(f.p)}`]),...q.exits.map(f=>[f.i,1,`Quantity ${f.k+1} out at ${num(f.p)}, ${EX[f.why]}`])];
+  if(q.any&&q.when!=null)L.push([q.when,-1,q.when<x.n?"Your checks were already met by the last candle you saw":"Your checks were met"]);
+  const pend=[0,1].filter(k=>!q.fills.some(f=>f.k==k));if(q.fills.length&&pend.length)L.push([99999,2,`Entry ${pend[0]+1} never filled`]);if(!q.fills.length)L.push([99999,2,WHYNOT[q.why]]);
+  return L.sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(([i,,t])=>`<li><span>${i==99999?"":i<x.n?"Before":"Day "+dn(i)}</span><span>${t}</span></li>`).join("")}
+const sel=(id,l,v,o)=>`<div class="f"><label for="${id}">${l}</label><select id="${id}">${o.map(([k,n])=>`<option value="${k}" ${String(k)==String(v)?"selected":""}>${n}</option>`).join("")}</select></div>`;
+const TG=[[.5,"0.5 times the risk"],[1,"1 times the risk"],[1.5,"1.5 times the risk"],[2,"2 times the risk"],[3,"3 times the risk"]];
+/* checks and exits: the same controls on a chart and in Test rules */
+const ruleForm=(s,d)=>`<div class="grid"><fieldset class="f" style="grid-column:1/-1"><legend>Enter only after a day that</legend>${CHK.map(([k,n,sm])=>`<label class="ck"><input type="checkbox" id="c-${k}" ${s.chk[k]?"checked":""}><span>${n(d)}${sm?` <small>${sm}</small>`:""}</span></label>`).join("")}</fieldset>
+  ${sel("who","The ticked checks apply to",s.who,[["both","Both entries"],["second","The second entry only"]])}${sel("exp","Cancel unfilled entries after",s.exp,[[3,"3 days"],[5,"5 days"],[10,"10 days"],[20,"20 days"]])}
+  ${sel("t1","First quantity out at",s.t1,TG)}${sel("t2","Second quantity out at",s.t2,[...TG,["trail","Trail past the last 3 candles"]])}
+  <fieldset class="f" style="grid-column:1/-1"><legend>While in the trade</legend><label class="ck"><input type="checkbox" id="be" ${s.be?"checked":""}><span>Move the stop to the average entry after the first target</span></label><label class="ck"><input type="checkbox" id="rev" ${s.rev?"checked":""}><span>Get out after a strong close against the trade</span></label></fieldset></div>`;
+function ruleBind(s,on){CHK.forEach(([k])=>$("#c-"+k).onchange=e=>{s.chk={...s.chk,[k]:e.target.checked};on()});["who","exp","t1","t2"].forEach(k=>$("#"+k).onchange=e=>{const v=e.target.value;s[k]=k=="who"||v=="trail"?v:+v;on()});["be","rev"].forEach(k=>$("#"+k).onchange=e=>{s[k]=e.target.checked;on()})}
+const remember=p=>{["t1","t2","be","rev","who","exp"].forEach(k=>S[k]=p[k]);S.chk={...p.chk};if(p.mode!="own")S.stop=p.mode;keepS()};
+const step=x=>Math.max(.05,r2(x.atr*.1)),box=(id,l,v,st)=>`<div class="f"><label for="${id}">${l}</label><div class="st"><button class="b" data-st="${id}" data-by="-1" aria-label="Lower ${l}">−</button><input type="number" inputmode="decimal" step="any" id="${id}" value="${v}"><button class="b" data-st="${id}" data-by="1" aria-label="Raise ${l}">+</button></div></div>`;
+const planForm=(x,p,live)=>`<div class="plan" id="pf">${live?`<h3>Plan your ${p.d>0?"long":"short"}</h3>`:""}<p>${live?"One quantity goes in at each price. Type the prices or drag the lines on the chart.":"You have seen the outcome, so this is practice and stays out of your record."}</p>
+  ${live?"":`<div class="seg" style="margin-bottom:10px"><button class="b" data-td="1" aria-pressed="${p.d>0}">Long</button><button class="b" data-td="-1" aria-pressed="${p.d<0}">Short</button></div>`}
+  <div class="grid">${box("e0","Entry 1",p.e[0])}${box("e1","Entry 2",p.e[1])}${box("sl","Stop for both",p.sl)}${sel("mode","Place the stop",p.mode,[...STOPS,["own","At my own price"]])}</div>
+  ${ruleForm(p,p.d)}<p id="sum" role="status"></p>${live?`<button class="b go" id="place">Place it and show the next 20 candles</button><button class="link" id="cancel">Go back to long, short or skip</button>`:`<ol class="steps" id="st"></ol><button class="link" id="reset">Start again from my rules</button>`}</div>`;
+function planBind(x,p,live,redraw,save){const upd=()=>{["e0","e1","sl"].forEach(k=>{const v=k=="sl"?p.sl:p.e[+k[1]],i=$("#"+k);if(document.activeElement!=i)i.value=v});$("#mode").value=p.mode;const e=bad(p),q=!live&&!e?runPlan(x,p):null,D=Plan.risk(p),hv=live&&Object.values(p.chk).some(Boolean)?(Plan.ok(candles(x),x.n-1,p)?" The last candle already meets your checks.":" Your checks are not met yet."):"";
+    $("#sum").className=e?"err":"";$("#sum").innerHTML=e||(live?`You risk ₹${num(2*D)} if both fill, one share each.${hv}`:`<b class="vs">${q.fills.length?R(q.r):"No trade"}</b>`);
+    if(live)$("#place").disabled=!!e;else $("#st").innerHTML=q?story(x,p,q):"";redraw(e?null:p,q)};
+  const auto=()=>{if(p.mode!="own")p.sl=r2(Plan.stopAt(candles(x),p.d,p.e,x.atr,p.mode))},ch=()=>{save();upd()},set=(k,v)=>{if(k=="sl"){p.sl=v;p.mode="own"}else{p.e[+k[1]]=v;if(v>0)auto()}};
+  ["e0","e1","sl"].forEach(k=>$("#"+k).oninput=e=>{set(k,+e.target.value);ch()});
+  $$("[data-st]").forEach(b=>b.onclick=()=>{const k=b.dataset.st;set(k,r2((k=="sl"?p.sl:p.e[+k[1]])+b.dataset.by*step(x)));ch()});
+  $("#mode").onchange=e=>{p.mode=e.target.value;auto();ch();if(live)remember(p)};ruleBind(p,()=>{ch();if(live)remember(p)});
+  const el=$("#ch");el.onpointerdown=e=>{const g=e.target.closest?.(".h");if(!g||!g.dataset.h)return;drag=g.dataset.h;try{el.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault()};
+  el.addEventListener("pointermove",e=>{if(!drag)return;set(drag,Math.max(.05,r2(el.P(e.clientY-el.getBoundingClientRect().top))));upd()});
+  const end=()=>{if(drag){drag=null;ch()}};el.onpointerup=end;el.onpointercancel=end;upd()}
 
 const how=(x,d)=>{const[r,e,w]=x[d],k=e-x.n+1;return w=="target"?`Target reached on day ${k}`:w=="stop"?`Stopped out on day ${k}`:"Neither hit in 20 days"};
-let ro;
+let ro,tt;
 function charts(){cur=Math.max(0,Math.min(X.length-1,cur));keep();const x=X[cur],a=A[x.id],done=!!a?.call,why=done?a.why||[]:pend;
-  const first=X.findIndex(q=>q.combo==x.combo),v=rule(x);
+  const first=X.findIndex(q=>q.combo==x.combo),v=rule(x),live=!done&&draft?.id==x.id?draft.p:null,pq=a?.plan?runPlan(x,a.plan):null,tr=done?(a.trial?{...a.trial,e:[...a.trial.e],chk:{...a.trial.chk}}:a.plan?{...a.plan,e:[...a.plan.e],chk:{...a.plan.chk}}:fresh(x,a.call=="S"?-1:1)):null;
   $("#m").innerHTML=`<div class="sets">${SETS.map(([k,n])=>{const g=X.filter(q=>q.combo==k);return`<button data-k="${k}" aria-pressed="${k==x.combo}">${n}<small>${g.filter(q=>A[q.id]?.call).length} of ${g.length} called</small></button>`}).join("")}</div>
   <div class="top"><p>${met(x)}</p><div class="seg"><span>Chart ${cur-first+1} of 10</span>${[60,120].map(n=>`<button class="b" data-n="${n}" aria-pressed="${n==bars}">${n} candles</button>`).join("")}</div></div>
-  <div id="ch"><svg role="img"></svg><div id="tip"></div></div>
-  ${done?`<div class="res">${["L","S"].map(d=>`<div class="${a.call==d?"me":""}">${DIR[d]}${a.call==d?", your call":""}<b>${R(x[d][0])}</b>${how(x,d)}</div>`).join("")}</div>
+  <div id="ch" class="${live?"stick":""}"><svg role="img"></svg><div id="tip"></div></div>
+  ${done?`${pq?`<div class="res"><div class="me" style="grid-column:1/-1">Your ${a.plan.d>0?"long":"short"} with two entries<b>${pq.fills.length?R(pq.r):"No trade"}</b><ol class="steps">${story(x,a.plan,pq)}</ol></div></div><p class="note">For comparison, all in at the next open, with the stop at 1.5 average daily ranges and the target at 3:</p>`:""}<div class="res">${["L","S"].map(d=>`<div class="${a.call==d&&!pq?"me":""}">${DIR[d]}${a.call==d?", your call":""}<b>${R(x[d][0])}</b>${how(x,d)}</div>`).join("")}</div>
   <p><b>${esc(x.name)}</b>, ${day(x.d[x.n-1],1)}.${a.call=="K"?" You skipped it.":""} Over the year before, it beat ${Math.round(x.rs*100)}% of the Nifty 500. The average stock was ${x.mk>0?"above":"below"} its 50-day average, and volume was ${x.vol} times normal. The trade logic says <b>${DIR[v].toLowerCase()}</b>.</p>
   <div class="after"><h3>Next time you see a chart like this, what would you do?</h3><div class="call">${["L","S","K"].map(d=>`<button class="b" data-after="${d}" aria-pressed="${a.after==d}">${DIR[d]}</button>`).join("")}</div>
   <label for="note">What did you see, or miss?</label><textarea id="note" placeholder="Optional. This helps most with the next set.">${esc(a.note||"")}</textarea></div>`
-  :`<div class="call"><button class="b l" data-call="L">Long</button><button class="b s" data-call="S">Short</button><button class="b" data-call="K">Skip</button></div>`}
-  <div class="why"><span>${done?"You used":"What decides it? Tap before you call"}</span>${WHY.map(w=>`<button class="b" data-w="${w}" aria-pressed="${why.includes(w)}">${w}</button>`).join("")}</div>
+  :live?planForm(x,live,true):`<div class="call"><button class="b l" data-call="L">Long</button><button class="b s" data-call="S">Short</button><button class="b" data-call="K">Skip</button></div>`}
+  <div class="why"><span>${done?"You used":"What decides it?"}</span>${WHY.map(w=>`<button class="b" data-w="${w}" aria-pressed="${why.includes(w)}">${w}</button>`).join("")}</div>
+  ${done?`<details ${a.plan&&!a.trial?"":"open"}><summary>Try another plan on this chart</summary>${planForm(x,tr,false)}</details>`:""}
   <div class="foot"><button class="b" id="pv" ${cur?"":"disabled"}>Previous</button><button class="b" id="nx" ${cur<X.length-1?"":"disabled"}>Next chart</button><span class="sp"></span>${done?`<button class="link" id="void">${a.void?"Left out of your record. Put it back":"Tapped by mistake? Leave it out"}</button>`:""}</div>`;
-  const el=$("#ch"),dr=()=>el.isConnected&&el.clientWidth&&chart(el,x,A[x.id]);ro?.disconnect();ro=new ResizeObserver(dr);ro.observe(el);dr();
+  const el=$("#ch");let view=[a?.plan||null,pq];const dr=()=>el.isConnected&&el.clientWidth&&chart(el,x,A[x.id],view[0],view[1],!!live||view[2]);ro?.disconnect();ro=new ResizeObserver(dr);ro.observe(el);
+  let own=!!a?.trial||!!a?.plan;const show=(p,q)=>{view=p?[p,q,true]:[null,null];dr()};
+  if(live)planBind(x,live,true,show,()=>keepS());
+  else if(done){let first=true;planBind(x,tr,false,(p,q)=>{if(first&&!own){first=false;return}first=false;show(p,q)},()=>{own=true;clearTimeout(tt);tt=setTimeout(()=>put(x.id,{trial:tr}),700)});
+    $$("[data-td]").forEach(b=>b.onclick=()=>{clearTimeout(tt);put(x.id,{trial:fresh(x,+b.dataset.td,{...S,...tr,g1:S.g1,g2:S.g2,stop:tr.mode=="own"?S.stop:tr.mode})});const y=scrollY;charts();scrollTo(0,y)});
+    $("#reset").onclick=()=>{clearTimeout(tt);put(x.id,{trial:fresh(x,tr.d)});const y=scrollY;charts();scrollTo(0,y)}}
+  dr();
+  if(live){$("#place").onclick=()=>{const p=live;remember(p);draft=null;keepS();put(x.id,{call:p.d>0?"L":"S",why:pend,at:Date.now(),combo:x.combo,plan:p});pend=[];charts();scrollTo(0,Math.max(0,$(".top").offsetTop-10))};$("#cancel").onclick=()=>{draft=null;keepS();charts()}}
   $$("[data-k]").forEach(b=>b.onclick=()=>{const g=X.map((q,i)=>[q,i]).filter(([q])=>q.combo==b.dataset.k);go((g.find(([q])=>!A[q.id]?.call)||g[0])[1])});
   $$("[data-n]").forEach(b=>b.onclick=()=>{bars=+b.dataset.n;charts()});
-  $$("[data-call]").forEach(b=>b.onclick=()=>{put(x.id,{call:b.dataset.call,why:pend,at:Date.now(),combo:x.combo});pend=[];charts()});
+  $$("[data-call]").forEach(b=>b.onclick=()=>{if(b.dataset.call!="K"){draft={id:x.id,p:fresh(x,b.dataset.call=="L"?1:-1)};keepS();charts();return}put(x.id,{call:b.dataset.call,why:pend,at:Date.now(),combo:x.combo});pend=[];charts()});
   $$("[data-after]").forEach(b=>b.onclick=()=>{put(x.id,{after:b.dataset.after});$$("[data-after]").forEach(q=>q.setAttribute("aria-pressed",q==b))});
   $$("[data-w]").forEach(b=>b.onclick=()=>{const l=done?[...(A[x.id].why||[])]:pend,i=l.indexOf(b.dataset.w);i<0?l.push(b.dataset.w):l.splice(i,1);b.setAttribute("aria-pressed",i<0);if(done)put(x.id,{why:l})});
   const n=$("#note");if(n){let tm;n.oninput=()=>{clearTimeout(tm);A[x.id]={...A[x.id],note:n.value,u:Date.now()};keep();tm=setTimeout(()=>push(x.id),700)}}
   if($("#void"))$("#void").onclick=()=>{put(x.id,{void:!A[x.id].void});charts()};
   $("#pv").onclick=()=>go(cur-1);$("#nx").onclick=()=>go(cur+1)}
-function go(i){cur=i;pend=[];charts();if(scrollY>200)scrollTo(0,0)}
-addEventListener("keydown",e=>{if(!X.length||!$("#ch")||e.metaKey||e.ctrlKey||e.altKey||/TEXTAREA|INPUT/.test(e.target.tagName))return;const k=e.key.toLowerCase();if(k=="arrowright")$("#nx").click();else if(k=="arrowleft")$("#pv").click();else if("lsk".includes(k)&&k.length==1)$(`[data-call=${k.toUpperCase()}]`)?.click()});
+function go(i){cur=i;pend=[];drag=null;charts();if(scrollY>200)scrollTo(0,0)}
+addEventListener("keydown",e=>{if(!X.length||!$("#ch")||e.metaKey||e.ctrlKey||e.altKey||/TEXTAREA|INPUT|SELECT/.test(e.target.tagName))return;const k=e.key.toLowerCase();if(k=="arrowright")$("#nx").click();else if(k=="arrowleft")$("#pv").click();else if("lsk".includes(k)&&k.length==1)$(`[data-call=${k.toUpperCase()}]`)?.click()});
 
 const cell=l=>l.length?R(avg(l)):"–";
 function record(){const D=X.filter(x=>A[x.id]?.call&&!A[x.id].void),T=D.filter(x=>A[x.id].call!="K"),mine=l=>l.filter(x=>A[x.id].call!="K").map(x=>got(x,A[x.id].call)),ru=l=>l.filter(x=>rule(x)!="K").map(x=>got(x,rule(x)));
@@ -132,28 +198,65 @@ function record(){const D=X.filter(x=>A[x.id]?.call&&!A[x.id].void),T=D.filter(x
   const tb=(h,L)=>`<h3>${h}</h3><div class="scroll"><table><thead><tr><th></th><th>Trades taken</th><th>You</th><th>Always long</th><th>Always short</th><th>Trade logic</th></tr></thead><tbody>${rows(L)}</tbody></table></div><br>`;
   const side=x=>{const c=A[x.id].call;return c=="K"?"":x.rs>.7?(c=="L"?"w":"a"):x.rs<.3?(c=="S"?"w":"a"):"m"},chg=D.filter(x=>A[x.id].after&&A[x.id].after!=A[x.id].call),rev=D.filter(x=>A[x.id].after);
   $("#m").innerHTML=!D.length?`<section><h2>No calls yet</h2><p>Your calls are compared here with always going long, always going short and the trade logic, for each combination.</p><a class="b" href="#charts">Start with chart 1</a></section>`:
-  `<section><h2>${T.length?`Your trades average ${R(avg(mine(D)))}`:"You have skipped every chart so far"}</h2><p>1R is the amount risked, so +2R is a full target and −1R is a full stop. Costs of 0.15% are taken off.</p>
+  `<section><h2>${T.length?`Your calls average ${R(avg(mine(D)))}`:"You have skipped every chart so far"}</h2><p>That is with one simple entry and exit for every call, so your sense of direction can be compared fairly. 1R is the amount risked: −1R is a full stop. Costs of 0.15% are taken off.</p>
   <div class="big"><div><b>${D.length}</b><span>of ${X.length} charts called</span></div><div><b>${T.length?Math.round(mine(D).filter(r=>r>0).length/T.length*100)+"%":"–"}</b><span>of your trades made money</span></div><div><b>${T.filter(x=>A[x.id].call=="L").length} / ${T.filter(x=>A[x.id].call=="S").length}</b><span>longs / shorts</span></div><div><b>${chg.length}</b><span>of ${rev.length} opinions changed after the outcome</span></div></div>
+  ${(()=>{const l=D.filter(x=>A[x.id].plan),q=l.map(x=>runPlan(x,A[x.id].plan));
+    return`<h3>Your two-entry plans</h3>${l.length?`<div class="big"><div><b>${R(avg(q.map(v=>v.r)))}</b><span>average of ${l.length} plans, made before seeing the outcome</span></div><div><b>${R(avg(l.map(x=>got(x,A[x.id].call))))}</b><span>same calls, all in at the next open</span></div><div><b>${q.filter(v=>v.fills.length==2).length} / ${q.filter(v=>v.fills.length==1).length} / ${q.filter(v=>!v.fills.length).length}</b><span>both filled / one filled / no trade</span></div></div>`:`<p>None yet. Each long or short you call from now on asks for two entry prices and a stop.</p>`}`})()}
+  <h3 style="margin-bottom:10px">Every call, entered all in at the next open</h3>
   ${tb("By combination",[...SETS.map(([k,n])=>[n,D.filter(x=>x.combo==k)]),["All",D]])}
   ${T.length?tb("By the stock's strength over the past year",[["Your trade went with it",D.filter(x=>side(x)=="w")],["Your trade went against it",D.filter(x=>side(x)=="a")],["Middle of the pack",D.filter(x=>side(x)=="m")]]):""}
   ${tb("By what you said decided it",WHY.map(w=>[w,D.filter(x=>(A[x.id].why||[]).includes(w))]))}
   <p class="note">Ten charts per combination show how you read them. They are too few to prove that a combination works, so the trade logic is tested on the full history.</p></section>`}
+
+/* Test rules: one set of rules over a sample of past cases, worked out in the browser */
+const GAP=[[-.5,"0.5 of a daily range beyond the close, on strength"],[-.25,"0.25 beyond the close, on strength"],[0,"At the last close"],[.25,"0.25 of a daily range better"],[.5,"0.5 of a daily range better"],[.75,"0.75 better"],[1,"1 full daily range better"],[1.5,"1.5 better"]];
+const WAY=[["with","With the stock's past-year strength"],["bounce","Bounce off the level"],["thru","Go through the level"],["long","Always long"],["short","Always short"]];
+const wayOf=(w,c)=>w=="with"?(c.rs>.7?1:c.rs<.3?-1:0):w=="bounce"?-c.side:w=="thru"?c.side:w=="long"?1:-1;
+let L0={way:"with",combo:"all"};try{L0={...L0,...JSON.parse(localStorage.getItem("los.lab")||"{}")}}catch(e){}
+function lab(s,f){const o=[];CS.forEach((c,i)=>{if(f.combo!="all"&&c.combo!=f.combo)return;const d=wayOf(f.way,c);if(!d)return;const q=Plan.run(c.b,Plan.make(c.b,d,100,s),p=>.0015*(p+c.px));o.push({i,r:q.r,n:q.fills.length,nw:c.date>="2025",g:c.date.slice(0,4)+Math.floor((+c.date.slice(5,7)-1)/3)})});return o}
+function sum(o){const t=o.filter(x=>x.n),m=l=>l.length?avg(l.map(x=>x.r)):0;return{n:o.length,r:m(o),old:m(o.filter(x=>!x.nw)),nw:m(o.filter(x=>x.nw)),win:t.length?t.filter(x=>x.r>0).length/t.length:0,fill:o.length?t.length/o.length:0,two:o.length?o.filter(x=>x.n==2).length/o.length:0}}
+function gapSE(a,b){const g={},m=avg(a.map((x,i)=>x.r-b[i].r));a.forEach((x,i)=>g[x.g]=(g[x.g]||0)+x.r-b[i].r-m);return[m,Math.sqrt(Object.values(g).reduce((s,v)=>s+v*v,0))/a.length]}
+const pc=v=>Math.round(v*100)+"%";
+const says=s=>`${s.g1==s.g2?"Both":"Entries"} ${[s.g1,s.g2].map(g=>g==0?"at close":g>0?g+" better":-g+" beyond").filter((v,i,a)=>a.indexOf(v)==i).join(" and ")}; ${({wide:"wide",atr:"medium",level:"level",wick:"wick"})[s.stop]} stop; out at ${s.t1} and ${s.t2=="trail"?"trail":s.t2}${Object.entries(s.chk).filter(([,v])=>v).map(([k])=>"; "+({green:"good close",prev:"previous-day break",level:"clear of level",vol:"volume"})[k]).join("")}${Object.values(s.chk).some(Boolean)&&s.who=="second"?" (second only)":""}${s.be?"":"; stop stays"}${s.rev?"; exit on reversal":""}`;
+async function test(){if(!CS){$("#m").innerHTML='<p id="tl">Loading past cases…</p>';try{const q=await fetch("cases.json");if(!q.ok)throw 0;CS=(await q.json()).map(a=>({combo:a[0],side:a[1],date:a[2],rs:a[3],px:a[4],b:{lo:a[5],hi:a[6],o:a[7],h:a[8],l:a[9],c:a[10],v:a[11].map(v=>v/10),n:4,last:23}}))}catch(e){const t=$("#tl");if(t)t.textContent="The past cases did not load. Reload the page to try again.";return}if(location.hash!="#test")return}
+  $("#m").innerHTML=`<section><h2>Test your entry and exit rules</h2><p>Every change runs at once on ${CS.length.toLocaleString("en-IN")} past cases of the five combinations since 2016. New charts start from the rules you set here.</p>
+  <div id="out" aria-live="polite"></div>
+  <div class="plan"><div class="grid">${sel("way","Direction",L0.way,WAY)}${sel("combo","Combination",L0.combo,[["all","All five"],...SETS])}${sel("g1","Entry 1",S.g1,GAP)}${sel("g2","Entry 2",S.g2,GAP)}${sel("stop","Stop for both",S.stop,STOPS)}</div>${ruleForm(S,0)}
+  <button class="b go" id="sv">Save this test to compare</button><button class="link" id="df">Go back to the starting rules</button></div>
+  <div id="cmp"></div>
+  <p class="note">A daily range is the stock's average high-to-low move over 14 days, gaps included. Results are per case, and a case with no fill counts as zero. Daily candles don't show whether the high or low came first, so the worse order is assumed. A good close counts once the day ends, so entries start the next day. A break of the previous day's high or low can fill the same day.</p></section>`;
+  const draw=()=>{const o=lab(S,L0),k=sum(o),any=Object.values(S.chk).some(Boolean),alt=[[any?"Same rules, no checks":null,{...S,chk:{}}],["One entry at the last close",{...S,g1:0,g2:0}]].filter(a=>a[0]);
+    const row=(n,z)=>`<tr><td>${n}</td><td>${R(z.r)}</td><td>${R(z.old)}</td><td>${R(z.nw)}</td><td>${pc(z.win)}</td><td>${pc(z.fill)}</td><td>${pc(z.two)}</td></tr>`,A2=alt.map(([n,s])=>[n,lab(s,L0)]);
+    const[df,se]=A2.length?gapSE(o,A2[0][1]):[0,0],nm=any?"the checks":"two entries";
+    const mine=X.filter(x=>A[x.id]?.call&&A[x.id].call!="K"&&!A[x.id].void).map(x=>runPlan(x,fresh(x,A[x.id].call=="L"?1:-1)));
+    $("#out").innerHTML=`<div class="big"><div><b>${R(k.r)}</b><span>average per case, after costs</span></div><div><b>${pc(k.win)}</b><span>of trades made money</span></div><div><b>${pc(k.fill)}</b><span>of cases filled at least one entry</span></div>${mine.length?`<div><b>${R(avg(mine.map(q=>q.r)))}</b><span>on your own ${mine.length} calls, with hindsight</span></div>`:""}</div>
+    <p>${Math.abs(df)<.001?`${nm[0].toUpperCase()+nm.slice(1)} made no difference.`:Math.abs(df)<2*se?`${nm[0].toUpperCase()+nm.slice(1)} changed the average by ${R(df)}. That is small enough to be luck.`:`${nm[0].toUpperCase()+nm.slice(1)} changed the average by ${R(df)}. That is more than luck usually gives.`}</p>
+    <div class="scroll"><table><thead><tr><th></th><th>Average</th><th>2016–24</th><th>2025–26</th><th>Made money</th><th>Traded</th><th>Both filled</th></tr></thead><tbody>${row("Your rules",k)}${A2.map(([n,l])=>row(n,sum(l))).join("")}</tbody></table></div>`;
+    const T=Object.entries(TS).sort((a,b)=>a[1].at-b[1].at);$("#cmp").innerHTML=T.length?`<h3>Saved tests</h3><div class="scroll"><table><thead><tr><th>Rules</th><th>Average</th><th>2016–24</th><th>2025–26</th><th>Made money</th><th></th></tr></thead><tbody>${T.map(([id,v])=>{const z=sum(lab({...R0,...v.S},v.f));return`<tr><td>${esc(says({...R0,...v.S}))}<br><small class="note">${esc((WAY.find(w=>w[0]==v.f.way)||[,""])[1])}, ${esc(NAME[v.f.combo]||"all five")}</small></td><td>${R(z.r)}</td><td>${R(z.old)}</td><td>${R(z.nw)}</td><td>${pc(z.win)}</td><td><button class="link" data-use="${esc(id)}">Use</button> <button class="link" data-del="${esc(id)}">Remove</button></td></tr>`}).join("")}</tbody></table></div><br>`:"";
+    $$("[data-del]").forEach(b=>b.onclick=()=>{saveTest(b.dataset.del,null);draw()});$$("[data-use]").forEach(b=>b.onclick=()=>{const v=TS[b.dataset.use];S={...R0,...v.S,chk:{...v.S.chk}};L0={...L0,...v.f};keepS();test()})};
+  const on=()=>{keepS();try{localStorage.setItem("los.lab",JSON.stringify(L0))}catch(e){}draw()};
+  ["way","combo"].forEach(k=>$("#"+k).onchange=e=>{L0[k]=e.target.value;on()});["g1","g2"].forEach(k=>$("#"+k).onchange=e=>{S[k]=+e.target.value;on()});$("#stop").onchange=e=>{S.stop=e.target.value;on()};ruleBind(S,on);
+  $("#sv").onclick=()=>{saveTest("t"+Date.now(),{S:JSON.parse(JSON.stringify(S)),f:{...L0},at:Date.now()});draw();$("#cmp").scrollIntoView({block:"nearest"})};$("#df").onclick=()=>{S={...R0,chk:{}};keepS();test()};draw()}
 
 function logic(){const s=ST,c=k=>s.combo[k],f=(a)=>R(a[0]);
   $("#m").innerHTML=`<section><h2>The combination says where. The stock's own strength says which way.</h2>
   <p>I found ${s.n.toLocaleString("en-IN")} past cases of these five combinations in ${s.stocks} stocks since 2016. No combination made a meaningful profit by itself, long or short. Trading in the direction of the stock's past-year strength did better than trading against it in ${s.years.filter(y=>y[1]>y[2]).length} of ${s.years.length} years.</p>
   <div class="key"><span><i style="background:var(--accent)"></i>With the stock's strength</span><span><i style="background:var(--other)"></i>Against it</span></div><div id="yr"><svg role="img" aria-label="Average result per trade each year, with and against the stock's strength"></svg></div>
   <p class="note">Average result per trade, after costs. Each year's figures are in the table at the end.</p></section>
-  <section><h2>Version 1 rules</h2><ol>
+  <section><h2>Version 2 rules</h2><ol>
   <li><b>Wait for a combination.</b> Act only when price reaches a place where two markings meet.</li>
   <li><b>Check the stock's strength.</b> Rank its return from 12 months ago to 1 month ago against the rest of the Nifty 500.</li>
   <li><b>Top 30%: long only.</b> This holds at resistance too, because strong stocks fell back from it less profitably than they went through.</li>
   <li><b>Bottom 30%: short only.</b> This needs futures, because the trade can last 20 days.</li>
   <li><b>Middle 40%: skip,</b> unless your own reading turns out to add something here.</li>
   <li><b>Skip breakout closes.</b> Buying or selling the close past a range or channel edge averaged ${f(c("break").w)} with the stock's strength, over ${c("break").w[1]} cases.</li>
-  <li><b>Exit by plan.</b> Enter at the next open, stop at 1.5 times the 14-day average range, target at 3 times, and close after 20 days.</li></ol>
-  <p><b>These rules only break even so far:</b> ${f(s.v1)} per trade over ${s.v1[1].toLocaleString("en-IN")} cases. They remove the worst trades and do not yet add a profit. Don't put money on them. Your calls are the next thing to test.</p></section>
-  <section><h2>What was tested</h2><div class="scroll"><table><thead><tr><th>Combination</th><th>Cases</th><th>Long</th><th>Short</th><th>With strength</th><th>Against</th></tr></thead><tbody>${SETS.map(([k,n])=>`<tr><td>${n}</td><td>${c(k).n.toLocaleString("en-IN")}</td><td>${f(c(k).L)}</td><td>${f(c(k).S)}</td><td>${f(c(k).w)}</td><td>${f(c(k).ag)}</td></tr>`).join("")}<tr><td>Ordinary days, no combination needed</td><td>${s.base.L[1].toLocaleString("en-IN")}</td><td>${f(s.base.L)}</td><td>${f(s.base.S)}</td><td>–</td><td>–</td></tr></tbody></table></div><br>
+  <li><b>Enter in two parts.</b> One quantity at the last close and one half a daily range better. This is your idea. It makes money slightly more often, but does not raise the average.</li>
+  <li><b>Give the stop room.</b> Put it 2.5 average daily ranges from the average entry. Tight stops just past the level or the wicks did worse in both periods.</li>
+  <li><b>Take the first quantity out early.</b> Sell one at 1 times the risk, move the stop to your average entry, and sell the other at 2 times. Close after 20 days.</li>
+  <li><b>Checks are optional.</b> A good close or a break of the previous day's high or low leaves you out of more trades. It has not improved the average.</li></ol>
+  <p><b>These rules still only break even:</b> ${R(PT.v2.all)} per case over ${PT.v2.n.toLocaleString("en-IN")} cases. That is too close to zero to trade with real money. Your calls are the next thing to test.</p></section>
+  <section><h2>Entries and exits, tested on every case</h2><p>Each row changes one thing in the version 2 rules, going with the stock's strength and skipping breakouts.</p><div class="scroll"><table><thead><tr><th>Change</th><th>2016–24</th><th>2025–26</th><th>Made money</th><th>Traded</th></tr></thead><tbody>${[["v2","Version 2, no change"],["one","Both quantities at the last close"],["add","Second entry beyond the close, on strength"],["s_atr","Medium stop, 1.5 daily ranges"],["s_level","Stop just past the level"],["s_wick","Stop just past the last 3 wicks"],["t55","Both out at 0.5 times the risk"],["t11","Both out at 1 times the risk"],["t22","Both out at 2 times the risk"],["trail","Trail the second quantity"],["green","Wait for a good close"],["prev","Wait for a break of the previous day"],["green2","Good close for the second entry only"],["vol","Wait for high volume"],["level","Wait for a close clear of the level"]].map(([k,n])=>`<tr><td>${n}</td><td>${R(PT[k].old)}</td><td>${R(PT[k].new)}</td><td>${pc(PT[k].win)}</td><td>${pc(PT[k].fill)}</td></tr>`).join("")}</tbody></table></div><br><p class="note">Part of the wide stop's advantage is that costs are a smaller share of a bigger risk. Differences of 0.01R to 0.02R are within luck.</p></section>
+  <section><h2>Combinations tested</h2><p>These use one entry at the next open, a stop at 1.5 daily ranges and a target at 3.</p><div class="scroll"><table><thead><tr><th>Combination</th><th>Cases</th><th>Long</th><th>Short</th><th>With strength</th><th>Against</th></tr></thead><tbody>${SETS.map(([k,n])=>`<tr><td>${n}</td><td>${c(k).n.toLocaleString("en-IN")}</td><td>${f(c(k).L)}</td><td>${f(c(k).S)}</td><td>${f(c(k).w)}</td><td>${f(c(k).ag)}</td></tr>`).join("")}<tr><td>Ordinary days, no combination needed</td><td>${s.base.L[1].toLocaleString("en-IN")}</td><td>${f(s.base.L)}</td><td>${f(s.base.S)}</td><td>–</td><td>–</td></tr></tbody></table></div><br>
   <p>Volume, candle close, number of touches, distance to the next level and market direction did not separate good trades from bad ones consistently in both 2016 to 2024 and 2025 to 2026.</p>
   <p class="note">Limits: only today's Nifty 500 members are included, which flatters longs. Many cases happen on the same days, so the count overstates the evidence. The breakout rule was chosen after seeing all the results. Zones here are the daily ones, because 5-minute history is too short to test.</p></section>
   <section><h2>How your calls change it</h2><ol><li>Where you beat the trade logic, I look for what you saw and test it on the full history.</li><li>A rule is added only if it holds both before and after January 2025.</li><li>The next charts are picked where you and the rules disagree most.</li></ol></section>
@@ -162,7 +265,7 @@ function logic(){const s=ST,c=k=>s.combo[k],f=(a)=>R(a[0]);
     [.1,0,-.1,-.2].forEach(v=>h+=`<line x1="${ax}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(${v?"--line":"--muted"})"/><text x="0" y="${Y(v)+4}">${v?R(v).replace(/0R$/,"R"):"0"}</text>`);
     s.years.forEach((y,i)=>{const x=ax+g*(i+.5);[[y[1],-bw-1,"--accent"],[y[2],1,"--other"]].forEach(([v,o,c],j)=>h+=`<rect x="${x+o}" width="${bw}" y="${Math.min(Y(0),Y(v))}" height="${Math.max(1,Math.abs(Y(v)-Y(0)))}" rx="2" fill="var(${c})"><title>${y[0]}, ${j?"against":"with"}: ${R(v)}</title></rect>`);h+=`<text text-anchor="middle" x="${x}" y="${H-4}">${g<38?"’"+String(y[0]).slice(2):y[0]}</text>`});$("svg",el).innerHTML=h};
   ro?.disconnect();ro=new ResizeObserver(dr);ro.observe(el);dr()}
-function route(){const v={"#record":record,"#logic":logic}[location.hash]||charts;$$("nav a").forEach(a=>a.hash==(location.hash||"#charts")?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));v()}
+function route(){const v={"#record":record,"#logic":logic,"#test":test}[location.hash]||charts;$$("nav a").forEach(a=>a.hash==(location.hash||"#charts")?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));v()}
 addEventListener("hashchange",()=>{route();scrollTo(0,0)});
-Promise.all(["examples.json","stats.json"].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b])=>{X=a;ST=b;route();connect()}).catch(()=>$("#load").textContent="The charts did not load. Reload the page to try again.");
+Promise.all(["examples.json","stats.json","plans.json"].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b,c])=>{X=a;ST=b;PT=c;route();connect()}).catch(()=>$("#load").textContent="The charts did not load. Reload the page to try again.");
 }</script></body></html>
