@@ -10,12 +10,13 @@ const Plan={
   ok(b,i,p){const k=p.chk,d=p.d;return(!k.green||Plan.strong(b,i,d))&&(!k.prev||Plan.prev(b,i,d))&&(!k.vol||b.v[i]>=1.2)&&(!k.level||(d>0?b.c[i]>b.hi:b.c[i]<b.lo))&&(!k.half||Plan.half(b,i,d))},
   risk:p=>Math.abs((p.e[0]+p.e[1])/2-p.sl),
   target:(p,m)=>(p.e[0]+p.e[1])/2+p.d*m*Plan.risk(p),
-  run(b,p,cost=()=>0){
+  /* m: live-market conditions. thru(price) = how far past a limit or a target price has to trade before it fills, slip(price) = what a market order or a stop gives away */
+  run(b,p,cost=()=>0,m={thru:()=>0,slip:()=>0}){
     const{d,e}=p,D=Plan.risk(p),any=p.chk.green||p.chk.prev||p.chk.vol||p.chk.level||p.chk.half,only=p.chk.prev&&!p.chk.green&&!p.chk.vol&&!p.chk.level&&!p.chk.half;
     const T1=Plan.target(p,p.t1),T2=p.t2=="trail"?null:Plan.target(p,p.t2),past=(x,y)=>d*(x-y)>=0,best=i=>d>0?b.h[i]:b.l[i],worst=i=>d>0?b.l[i]:b.h[i];
     const pend=[0,1].map(k=>({k,wait:any&&(p.who=="both"||k==1),type:null})),pos=[],fills=[],exits=[];
     let stop=p.sl,conf=any&&Plan.ok(b,b.n-1,p),when=conf?b.n-1:null,first=false,flag=false,pnl=0,why="";
-    const out=(q,i,x,w)=>{pnl+=d*(x-q.p)-cost(q.p);exits.push({i,p:x,why:w,k:q.k});pos.splice(pos.indexOf(q),1)},all=(i,x,w)=>{[...pos].forEach(q=>out(q,i,x,w));pend.length=0;why=why||w};
+    const out=(q,i,x,w)=>{if(w!="target")x-=d*m.slip(x);pnl+=d*(x-q.p)-cost(q.p);exits.push({i,p:x,why:w,k:q.k});pos.splice(pos.indexOf(q),1)},all=(i,x,w)=>{[...pos].forEach(q=>out(q,i,x,w));pend.length=0;why=why||w};
     for(let i=b.n;i<=b.last&&(pos.length||pend.length);i++){
       if(flag){all(i,b.o[i],"reversal");break}
       if(past(stop,b.o[i])){if(pos.length)all(i,b.o[i],first&&p.be?"entry":"stop");else why="gap";break}
@@ -26,14 +27,14 @@ const Plan={
           if(d*(b.o[i]-ph)>0){}else if(d*(best(i)-ph)>0&&past(e[q.k],ph))from=ph;else continue}
         if(!q.type)q.type=past(b.c[i-1],e[q.k])?"limit":"stop";
         const x=e[q.k];let at=null,op=false;
-        if(q.type=="limit"){if(from!=null)continue;if(past(x,b.o[i])){at=b.o[i];op=true}else if(past(x,worst(i)))at=x}
-        else if(past(b.o[i],x)&&from==null){at=b.o[i];op=true}else if(past(best(i),x))at=x;
+        if(q.type=="limit"){if(from!=null)continue;if(past(x,b.o[i])){at=b.o[i];op=true}else if(d*(x-worst(i))>=m.thru(x))at=x}
+        else if(past(b.o[i],x)&&from==null){at=b.o[i]+d*m.slip(x);op=true}else if(past(best(i),x))at=x+d*m.slip(x);
         if(at!=null){pos.push({k:q.k,p:at,i,op});fills.push({k:q.k,i,p:at});pend.splice(pend.indexOf(q),1)}}
       if(past(stop,worst(i))){if(pos.length)all(i,stop,first&&stop!=p.sl?(p.t2=="trail"?"trail":"entry"):"stop");else why="early";break}
       const can=pos.filter(q=>q.i<i||q.op);
-      if(!first&&can.length&&past(best(i),T1)){first=true;pend.length=0;out(can.shift(),i,d*(b.o[i]-T1)>0?b.o[i]:T1,"target");
+      if(!first&&can.length&&d*(best(i)-T1)>=m.thru(T1)){first=true;pend.length=0;out(can.shift(),i,d*(b.o[i]-T1)>0?b.o[i]:T1,"target");
         if(p.be&&pos.length){const a=fills.reduce((s,f)=>s+f.p,0)/fills.length;if(d*(a-stop)>0)stop=a}}
-      if(first&&T2!=null)for(const q of [...can])if(past(best(i),T2))out(q,i,d*(b.o[i]-T2)>0?b.o[i]:T2,"target");
+      if(first&&T2!=null)for(const q of [...can])if(d*(best(i)-T2)>=m.thru(T2))out(q,i,d*(b.o[i]-T2)>0?b.o[i]:T2,"target");
       if(!pos.length&&!pend.length)break;
       if(any&&!conf&&Plan.ok(b,i,p)){conf=true;when=i}
       if(first&&p.t2=="trail"){const s=[i,i-1,i-2].map(worst),m=d>0?Math.min(...s):Math.max(...s);if(d*(m-stop)>0)stop=m}

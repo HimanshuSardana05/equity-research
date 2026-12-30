@@ -16,7 +16,7 @@ def one(s):
     n, r = len(C), C[-250:]; j = r[1:] / r[:-1]
     if ((j < .6) | (j > 1.7)).any(): return []
     out = []
-    for e in E.events(O, H, L, C, V, n - 40):
+    for e in E.events(O, H, L, C, V, n - max(40, DAYS + 20)):
         t = e["t"]
         if t < n - DAYS: continue
         a = t - BACK + 1; zs = E.fast_zones(H, L, C, V, E.sma_atr(H, L, C), t - 1); sw = E.fast_swings(E.swing_table(H, L), C, t - 1, max(0, t - 600)); rg = []

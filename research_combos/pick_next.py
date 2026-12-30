@@ -1,12 +1,14 @@
-"""Add the third set, b3, of 20 charts to page/examples.json: python3 pick_next.py (after pick.py and classes.py)
+"""Add a set of 20 charts to page/examples.json: python3 pick_next.py b3, then b4 (after pick.py and classes.py)
 Built around what the first 70 calls left open: daily range shrinking, steady or growing in near equal numbers, five stocks with no
 clear strength (the ones to skip), and fast moves into the level for the half-candle idea. New stocks only.
+b4 has eight stocks in the strongest 10%, so that charts which pass and fail the version 3 rules are mixed.
 What happened next is never looked at when choosing."""
-import json, numpy as np, pandas as pd
+import json, sys, numpy as np, pandas as pd
 import engine as E
 from prices import load_prices
 from ranges import find_ranges, tick_size
-BATCH, SEED, FROM, BACK = "b3", 20261231, "2025-07-01", 120
+BATCH, FROM, BACK = sys.argv[1], "2025-07-01", 120
+SEED = {"b3": 20261231, "b4": 20270101}[BATCH]
 e, *_ = pd.read_pickle("/tmp/ev/cls.pkl"); r2 = lambda x: round(float(x), 2); rng = np.random.default_rng(SEED)
 old = [x for x in json.load(open("page/examples.json")) if not x["id"].startswith(BATCH)]
 used = {x["sym"] for x in old} | {x["sym"] for x in json.load(open("classify/charts.json"))}
@@ -19,9 +21,11 @@ for i, c in enumerate(combos):
     st = 1 if i % 5 == 4 else (0, 2)[(i // 2) % 2]                # weak, strong, and every fifth in the middle
     fast = c != "break" and i % 3 != 2
     p = pool[(pool.combo == c) & (pool.side == side) & ~pool.sym.isin(used)]
+    if BATCH == "b4" and i % 5 in (1, 3): p, st = p[p.rs > .9], 2
     for f in (lambda q: (q.chg == chg) & (q.st == st) & ((q.ap > 2) | (not fast)), lambda q: (q.chg == chg) & (q.st == st), lambda q: (q.chg == chg) & ((q.st == 1) == (st == 1)), lambda q: q.chg == chg, lambda q: q.st == st):
         q = p[f(p)]
         if len(q): break
+    if not len(q): q = pool[(pool.combo == c) & ~pool.sym.isin(used)]
     r = q.iloc[int(rng.integers(len(q)))]; used.add(r.sym); got.append(r)
 lots = json.load(open("/tmp/ev/live_raw.json"))["lots"]; uni = {u["symbol"]: u for u in json.load(open("../data/raw/universe.json"))}; out = []
 for j in rng.permutation(len(got)):
@@ -42,4 +46,4 @@ for j in rng.permutation(len(got)):
     assert len(out[-1]["c"]) == BACK + 20 and out[-1]["c"][BACK-1] == r2(C[t])
 with open("page/examples.json", "w") as f: f.write("[\n" + ",\n".join(json.dumps(x, separators=(",", ":"), ensure_ascii=False) for x in old + out) + "\n]\n")
 D = pd.DataFrame(got); print(D[["combo", "side", "chg", "st", "ap", "vol3", "date"]].to_string()); print(D.chg.value_counts().to_dict(), D.st.value_counts().to_dict(), D.side.sum(), (D.ap > 2).sum())
-assert len({x["sym"] for x in old + out}) == len(old + out) == 90
+assert len({x["sym"] for x in old + out}) == len(old + out)

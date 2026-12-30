@@ -25,3 +25,9 @@ Third set (b3): run `classes.py`, then `pick_next.py`, which adds 20 charts to p
 For another set, change BATCH and SEED there, and SETN and the load order at the end of page/index.html. `join_classes.py` and then
 `node lessons2.js` test what the first 70 calls suggested. Best lead: after the daily range has shrunk (below 85% of the 60 days
 before), going with strength and selling both at 1.5 times the risk. The `half` check in plan.js is Himanshu's half-candle idea.
+
+Live-market conditions and version 3: `extra.py`, then `node real.js` (0.25% charges, 0.1% trade-through for limits and targets, 0.15%
+slippage on stops and closes; the third argument of Plan.run in plan.js is the cost and the fourth these conditions). `node real.js page`
+writes page/plans.json. Don't run `plans.js page` after it.
+Best setups view, after new prices: `market.py`, `live.py`, `live_odds.js`, `best.py`, `best_odds.js`, then update the page's live.json and
+best.json. Picks start on 2 Dec 2026 and stay on the list, so it builds a record; picks after 30 Dec 2026 are the live ones.

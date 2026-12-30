@@ -1,0 +1,25 @@
+// The logic under live-market conditions, on every past case: node real.js (join_classes.py and extra.py first)
+const {B,P,base,st}=require("./plans.js"),K=require("/tmp/ev/kinds.json"),E=require("/tmp/ev/extra.json");
+const C=B.map((x,i)=>({...x,k:K[i],sym:E[i][0],tv:E[i][1],hi:E[i][2],ma:E[i][3],mk:E[i][4],br:E[i][5],rs20:E[i][6]})).filter(x=>x.combo!="break");
+// costs: 0.25% there and back; a limit or target fills only once price trades 0.1% past it; stops and closes give away 0.15%
+const live=x=>({cost:p=>.0025*(p+x.px),m:{thru:p=>.001*(p+x.px),slip:p=>.0015*(p+x.px)}}),easy=x=>({cost:p=>.0015*(p+x.px),m:undefined});
+const fit=(x,d)=>x.rs>.7?d:x.rs<.3?-d:0,wd=x=>x.rs>.7?1:x.rs<.3?-1:0,q=d=>d.slice(0,4)+Math.floor((+d.slice(5,7)-1)/3);
+const go=(x,d,s,c=live)=>{const e=c(x);return{x,d,r:P.run(x.b,P.make(x.b,d,100,s),e.cost,e.m)}};
+const row=(n,l)=>{const g=nw=>l.filter(t=>(t.x.date>="2025")==nw).map(t=>[t.r.r,q(t.x.date)]),f=l.filter(t=>t.r.fills.length);console.log(n.padEnd(46),String(l.length).padStart(6),"fill",(f.length/l.length).toFixed(2),"win",(f.filter(t=>t.r.r>0).length/(f.length||1)).toFixed(2),st(g(false)),st(g(true)))};
+// version 3: long only, the strongest 10%, daily range not growing, Rs 5 crore or more traded a day
+const R3={...base,stop:"wide",t1:2,t2:2},v3=x=>x.rs>.9&&x.k.chg<2&&x.tv>=5;
+module.exports={R3,v3,C,P,base,live,easy,fit,wd,go,row,st,q};
+if(require.main===module&&process.argv[2]=="page"){const o={},r3=v=>+v.toFixed(3),avg=l=>l.length?l.reduce((s,t)=>s+t.r.r,0)/l.length:0,put=(k,l)=>{const f=l.filter(t=>t.r.fills.length);o[k]={n:l.length,fill:r3(f.length/l.length),win:r3(f.filter(t=>t.r.r>0).length/f.length),old:r3(avg(l.filter(t=>t.x.date<"2025"))),new:r3(avg(l.filter(t=>t.x.date>="2025"))),all:r3(avg(l)),t1:r3(l.filter(t=>t.r.exits.some(e=>e.why=="target")).length/l.length),sl:r3(l.filter(t=>t.r.fills.length&&t.r.why=="stop").length/l.length)}};
+const L=C.filter(v3),W=C.filter(wd),v=(k,s,c)=>put(k,L.map(x=>go(x,1,{...R3,...s},c)));v("v3",{});v("easy",{},easy);
+const V2={...base,stop:"wide"};put("v2",W.map(x=>go(x,wd(x),V2)));put("v2e",W.map(x=>go(x,wd(x),V2,easy)));put("short",W.filter(x=>wd(x)<0).map(x=>go(x,-1,V2)));put("shrunk",W.filter(x=>x.k.chg==0).map(x=>go(x,wd(x),{...V2,t1:1.5,t2:1.5})));
+put("grown",C.filter(x=>x.rs>.9&&x.k.chg==2&&x.tv>=5).map(x=>go(x,1,R3)));put("next",C.filter(x=>x.rs>.7&&x.rs<=.9&&x.k.chg<2&&x.tv>=5).map(x=>go(x,1,R3)));
+v("one",{g2:0});v("gap1",{g2:1});v("s_atr",{stop:"atr"});v("s_level",{stop:"level"});v("s_wick",{stop:"wick"});v("t11",{t1:1,t2:1});v("t12",{t1:1});v("t15",{t1:1.5,t2:1.5});v("t33",{t1:3,t2:3});v("trail",{t2:"trail"});v("green",{chk:{green:1}});v("prev",{chk:{prev:1}});v("half",{chk:{half:1}});v("vol",{chk:{vol:1}});v("level",{chk:{level:1}});
+o.years=[...new Set(L.map(x=>x.date.slice(0,4)))].sort().map(y=>{const l=L.filter(x=>x.date.startsWith(y)).map(x=>go(x,1,R3));return[+y,r3(avg(l)),l.length]});
+require("fs").writeFileSync("page/plans.json",JSON.stringify(o));console.log(o)}
+else if(require.main===module){const U={...base,stop:"wide",t1:1.5,t2:1.5},V={...base,stop:"wide"},W=C.filter(wd);
+const all=(n,l,s,c)=>row(n,l.map(x=>go(x,wd(x),s,c)));
+console.log("version 2");all("easy",W,V,easy);all("live",W,V);
+const S=W.filter(x=>x.k.chg==0);console.log("shrunk, 1.5/1.5");all("easy",S,U,easy);all("live",S,U);for(const d of[1,-1])all("live side "+d,S.filter(x=>wd(x)==d),U);
+console.log("plans on shrunk, live");for(const[n,v]of[["one entry",{g2:0}],["gap .25",{g2:.25}],["gap 1",{g2:1}],["wait .25/.5",{g1:.25,g2:.5}],["wait .5 only",{g1:.5,g2:.5}],["wait .5 only 3d",{g1:.5,g2:.5,exp:3}],["prev",{chk:{prev:1}}],["green",{chk:{green:1}}],["half",{chk:{half:1}}],["buy stop +.25",{g1:-.25,g2:-.25}],["buy stop +.5",{g1:-.5,g2:-.5}],["t2/2",{t1:2,t2:2}],["t1.5/3",{t2:3}],["t1/1",{t1:1,t2:1}],["trail",{t2:"trail"}],["rev",{rev:true}],["stop atr",{stop:"atr"}],["one entry t2",{g2:0,t1:2,t2:2}]])all(n,S,{...U,...v});
+console.log("filters on shrunk, live");for(const[n,f]of[["tv>5cr",x=>x.tv>5],["tv>25cr",x=>x.tv>25],["rs ends .8",x=>x.rs>.8||x.rs<.2],["rs ends .9",x=>x.rs>.9||x.rs<.1],["market agrees",x=>x.mk*wd(x)>0],["market against",x=>x.mk*wd(x)<0],["ma200 agrees",x=>x.ma*wd(x)>0],["vol low",x=>x.k.vol==0],["vol mid",x=>x.k.vol==1],["vol high",x=>x.k.vol==2],["bounce",x=>wd(x)==-x.side],["through",x=>wd(x)==x.side],["room>=2",x=>x.k.rr>=2],["trend ok",x=>x.k.mkt*wd(x)>=0],["last month agrees",x=>(x.rs20-.5)*wd(x)>0],["last month against",x=>(x.rs20-.5)*wd(x)<0],["zone_swing",x=>x.combo=="zone_swing"],["channel",x=>x.combo=="channel"],["flip",x=>x.combo=="flip"]])for(const d of[1,-1])all(n+(d>0?" L":" S"),S.filter(x=>wd(x)==d&&f(x)),U);
+console.log("same filters on all with strength");for(const[n,f]of[["rs ends .9",x=>x.rs>.9||x.rs<.1],["market agrees",x=>x.mk*wd(x)>0],["market against",x=>x.mk*wd(x)<0],["bounce",x=>wd(x)==-x.side],["through",x=>wd(x)==x.side],["last month against",x=>(x.rs20-.5)*wd(x)<0]])for(const d of[1,-1])all(n+(d>0?" L":" S"),W.filter(x=>wd(x)==d&&f(x)),U)}
