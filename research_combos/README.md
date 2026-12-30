@@ -15,3 +15,8 @@ New setups view: download the futures lot sizes (nsearchives.nseindia.com, fo_mk
 
 The coach in page/index.html (functions coach, coachFirst, alike) comments on each step of a plan from the saved calls and from
 similar cases in page/cases.json. A call saves `coach`: open (notes ignored), fixed (notes corrected), first and last side.
+
+Classification page (`classify/`, its own artifact, answers in db collection `labels`): `classes.py` measures the kind of chart at
+every past case and what followed, then `pick_classes.py` writes 10 rounds of 10 charts and past.json. The code layout of a
+past.json row is in pick_classes.py. On the trading page the coach runs only when asked, and saves the plan as it was before.
+It uses past cases that ended before the chart's last candle, so it can't know what followed.
