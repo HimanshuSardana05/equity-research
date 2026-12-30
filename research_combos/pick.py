@@ -17,12 +17,20 @@ for combo in ("break", "range", "channel", "flip", "zone_swing"):   # rarest fir
             if p.loc[i, "sym"] in used: continue
             used.add(p.loc[i, "sym"]); chosen.append(p.loc[i]); k += 1
         assert k == 5, (combo, side, k)
+# second set: strength gives an answer on every chart; for each combination and side, one strong stock and one weak
+r2_ = ev[(ev.date >= "2026-01-01")].reset_index(drop=True); g2, second = np.random.default_rng(SEED + 1), []
+for combo in ("break", "range", "channel", "flip", "zone_swing"):
+    for side in (1, -1):
+        for strong in (True, False):
+            p = r2_[(r2_.combo == combo) & (r2_.side == side) & ((r2_.rs > .7) if strong else (r2_.rs < .3)) & ~r2_.sym.isin(used)]
+            i = g2.permutation(p.index)[0]; used.add(p.loc[i, "sym"]); second.append(p.loc[i])
+lots = json.load(open("/tmp/ev/live_raw.json"))["lots"]
 uni = {u["symbol"]: u for u in json.load(open("../data/raw/universe.json"))}
 order = ["zone_swing", "range", "channel", "flip", "break"]
 out = []
 r2 = lambda x: round(float(x), 2)
-for combo in order:
-    grp = [e for e in chosen if e["combo"] == combo]
+for batch, combo in [(b, c) for b in (BATCH, "b2") for c in order]:
+    grp = [e for e in (chosen if batch == BATCH else second) if e["combo"] == combo]
     for n, j in enumerate(rng.permutation(len(grp)), 1):
         e = grp[j]; s, t = e.sym, int(e.t)
         d = load_prices(s).dropna(subset=["open", "high", "low", "close"]); d = d[d.volume > 0]
@@ -38,13 +46,13 @@ for combo in order:
                 b = E.bands_at(o, t)
                 if b: rg.append({"k": o["kind"], "from": o["start"] - a, "b": [r2(x) for x in b[:4]], "sl": round(o["slope"], 5), "on": bool(q == e.rq)})
         lo, hi = e.lo - 1e-6, e.hi + 1e-6
-        out.append({"id": f"{BATCH}-{len(out)+1:02d}", "combo": combo, "second": e.second, "side": int(e.side), "sym": s,
+        out.append({"id": f"{batch}-{sum(o['id'].startswith(batch) for o in out)+1:02d}", "combo": combo, "second": e.second, "side": int(e.side), "sym": s,
             "name": (uni.get(s) or {}).get("name") or (uni.get(s) or {}).get("company") or s, "ind": (uni.get(s) or {}).get("industry"),
             "d": [x.strftime("%Y-%m-%d") for x in d.index[a:t + 21]], "o": [r2(x) for x in O[a:t+21]], "h": [r2(x) for x in H[a:t+21]],
             "l": [r2(x) for x in L[a:t+21]], "c": [r2(x) for x in C[a:t+21]], "v": [int(x) for x in V[a:t+21]], "n": BACK,
             "zones": [{"lo": r2(z[0]), "hi": r2(z[1]), "n": z[2], "s": z[3]} for z in zs],
             "sw": [{"p": r2(x[0]), "s": x[1], "bk": bool(x[2]), "at": x[3] - a} for x in sw], "rg": rg,
-            "atr": r2(e.atr), "lv": [r2(e.lo), r2(e.hi)], "L": [round(e.L, 2), int(e.L_end) - a, e.L_why], "S": [round(e.S, 2), int(e.S_end) - a, e.S_why],
+            "atr": r2(e.atr), "lot": lots.get(s), "lv": [r2(e.lo), r2(e.hi)], "L": [round(e.L, 2), int(e.L_end) - a, e.L_why], "S": [round(e.S, 2), int(e.S_end) - a, e.S_why],
             "rs": None if pd.isna(e.rs) else round(float(e.rs), 2), "mk": round(float(e.mk50), 4), "vol": round(float(e.vol), 1), "past": round(float(e.past), 2)})
         x = out[-1]; assert len(x["c"]) == BACK + 20 and x["c"][BACK-1] == r2(C[t])
 with open("page/examples.json", "w") as f: f.write("[\n" + ",\n".join(json.dumps(x, separators=(",", ":"), ensure_ascii=False) for x in out) + "\n]\n")
