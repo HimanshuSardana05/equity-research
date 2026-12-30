@@ -13,7 +13,7 @@ New setups view: download the futures lot sizes (nsearchives.nseindia.com, fo_mk
 `pick.py`, which now writes two sets: b1 (first 50) and b2 (20 more). `node review.js calls.txt` reviews saved calls in rupees and
 `node lessons.js` tests what those calls suggested on every past case. Saved calls stay out of this repository.
 
-The coach in page/index.html (functions coach, coachFirst, alike) comments on each step of a plan from the saved calls and from
+The coach in page/index.html (functions coach, coachDraw, alike) comments on each step of a plan from the saved calls and from
 similar cases in page/cases.json. A call saves `coach`: open (notes ignored), fixed (notes corrected), first and last side.
 
 Classification page (`classify/`, its own artifact, answers in db collection `labels`): `classes.py` measures the kind of chart at
