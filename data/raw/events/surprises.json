@@ -1,5 +1,312 @@
 [
  {
+  "symbol": "CUPID",
+  "name": "Cupid Ltd.",
+  "industry": "Fast Moving Consumer Goods",
+  "date": "2026-12-30",
+  "ret": -0.23,
+  "market": -0.0131,
+  "z": -6.3158,
+  "volx": 6.4893,
+  "close": 292.05,
+  "state": "traded",
+  "type": "results",
+  "score": 85,
+  "parts": {
+   "price": 40,
+   "volume": 18,
+   "buzz": 16,
+   "event": 11
+  },
+  "news_n": 33,
+  "news_usual": 6.0,
+  "record": "biggest one-day fall in its price history",
+  "links": [
+   {
+    "t": "Cupid Shares Plunge 20% Following Disappointing Quarterly Results",
+    "src": "FlipItMoney",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUl9WNDNsT0Z1WGZtOGdWZ3Y2VTE5aTZYOUVqTmswNVF1LWYxZ3N6bVZvZkY1NlhKcU5HLTh3cXM3N2RsRUZnNTR2ZVF1bi1SRFUtSVJJbXNSb3pCckFIb0RLdGg0T0JfRUcxb0xFaUNBVGJlQ2JqVHdON180RkdYc3FqeldpSE9qZXdBR29oaDNXaTRpT2c?oc=5",
+    "at": "2026-12-30T13:12"
+   },
+   {
+    "t": "Cupid share crash: Should you buy the dip after multibagger plunges 26%? Why technical indicators scream m",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTEsybWhjYXhfLVFpRW10MWxBTDBGLWZ5VUJ0X3FVbFZKRHBlTTlRWTlJR0ROX1lCdVRRLUR4eG1qdlFRS1ZUM0NBcWgxRW9hV3FJd0ZxQTU3NkFCV0xOVmo3ZTdjVmc2QzNnUmFIeGtKYlFKVkdJbmZNWWlSU1Z6RW9uNkdiTTNsTExWZkFLZkFnRHp0c3JTTGlha1AwMVE3V1FENXRMTTcxWG4wRmFKWUlZZnZsc0FzM3BnZ1NIVDdTcDV3V2poSkUtenpHdkZTOHlQQ0xPeGZvVTNmUFpPRU84YkpmVjREUjA4Wk9TR3dDOHkzamROdWpGcl9qYkR4UEwtWWhOSW5xS015YVZjdVhpSGlaVGlfcTUw0gGgAkFVX3lxTE9pWW9aZG9rWFdfbkc0QWxoMmNGemdORWhVVThaanFVR1U0RVc0UkxkQUtqX3VfT1ZWWnM5dzVmcGZHVktCazlHV3dRaDhGNW1UVnpBdjctLWl4b2JldUtIZlBIMHdSLXZKaGRxRHZZTHNrMDZKRzMxTnlpQUhjTWRNMnhOZnJqYmJNRm5POXdhV1o0TjdjRG16dEc0bng3MFJHLU9zdXF4XzdkR210bnFsTzEwa2tRR210bTN4bjVnaDVnMjMtS2ltVE1Lam9GbjN6OU1PeGZ5MVVDVm9fLVhQaXNNaVplUlpUdDd0Sy1KX0xJSjRnaVJUYXgxcG5TNjRoR2I2R2Vtc1RXWmRXOTdHOWQwNk02WFBSbURKd0w0Uw?oc=5",
+    "at": "2026-12-30T13:48"
+   },
+   {
+    "t": "Cupid shares crash 26% on F&O debut",
+    "src": "NewsBytes",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRXgtZjRQUG5MYmcyMmdoZ21QRm1OZ0J4Nl9xNWgyMXB5REx1d0xzeUdWaGlLR0lSc3JTbDRtamo0S1p6OEJXZ3NEQkkxR2tmcEtTUWp2R25ZeGU1czQwbzI3UzlTbm9VYTNlekFfYTF1Z1VCSHV0NFdDajE1d1VCNm8yMUlfZXJfdnJ3?oc=5",
+    "at": "2026-12-30T13:00"
+   },
+   {
+    "t": "Cupid Shares Fall 20% Despite 133% Profit Growth: Is the Multibagger Dream Run Over?",
+    "src": "NiftyTrader",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fNE92eEhUdml3Wl9JVl95NlZEbzRGcTc2MEhaZkltM1hOMWtwRXJSSGcxT3RTYVZlMXM4elc2ZkJ6YWxiYjhrS3F3bTBvTmJ0c3REdkVsOUVBc29MVkNBMjVBbmx6UkU?oc=5",
+    "at": "2026-12-30T13:48"
+   }
+  ]
+ },
+ {
+  "symbol": "ATGL",
+  "name": "Adani Total Gas Ltd.",
+  "industry": "Oil Gas & Consumable Fuels",
+  "date": "2026-12-30",
+  "ret": -0.0817,
+  "market": -0.0131,
+  "z": -4.8065,
+  "volx": 8.8719,
+  "close": 442.25,
+  "state": "traded",
+  "type": "other",
+  "score": 80,
+  "parts": {
+   "price": 38,
+   "volume": 20,
+   "buzz": 17,
+   "event": 5
+  },
+  "news_n": 4,
+  "news_usual": 0.7,
+  "record": "biggest one-day fall since 21 Nov 2024",
+  "links": [
+   {
+    "t": "Adani Total Gas Shares Fall 3% Over Gas Procurement Costs and Sector Weakness",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMENTdjR3bjFxaVNTeXFPeXhqZmZIQVpfVWMtWFRSX2tGZG01bU9hSkFfdUczcUJhd3E2MmdJM0FrbTFKM3NXQTBWMFJGNl8wUlp3VmlHVlBkWmhlMlBfeUxwNlpTZ2lZaGNnS0g4SUtQMFVYRng5T2FWY0p6TUQtb2JOa0dnb29ISUtFTmhjc3M0OUtsV2JQSDNzZkRvSHMwYzlyMnl0UEg0Zw?oc=5",
+    "at": "2026-12-30T10:59"
+   },
+   {
+    "t": "Adani Total Gas Ltd Hits Intraday Low Amid Price Pressure on 30 Dec 2026",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRnlnQlluLXhCeloyYkRQeTJsUlFNTnBtRE44THhSWlNVckJ1Q0hZOENGVnlYLTJlSnRPV29SeUdvMUNJMlN5UDhEektYQkcyMDNtOWtnSXJvRnRHWDNtNjRsZmdOcjRodXdjQ05oemVNQmF0cE5PM0p2ZmhnLWhSakRHWVhvQ3JBNkNOZDNfU0hDdXBqM0RkQlgzR0I2bUczY2lzaUxpMHc2TkNJUmJPQUNycXhOWkU3TVRSdnRRbDN6aGROOXgtZ09R?oc=5",
+    "at": "2026-12-30T12:23"
+   },
+   {
+    "t": "Markets Rally, But Adani Total Gas Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMC04V2R3ak5hQjNOX2VKOHpVUnE2NnZlTGk1NFhUT2JMaTRDV2pZeGcxdFhIbVVSN1luMDZjWl9zaHdLeW5iVUxuMDlDREI2QkJmWWpsMWNOMEtqcGhPc1ZieElNc1RJYXdYbUtFeEFVcjFIYVpPaEpKcUUwd05UZTdUemJPdUVTcndUaVgwSUxDN2ZESjNhZ3VNc0FLWGJuQmN4WXRPNHcxRjhiRmt0OUllRzFtWnBYSUF6TWVmcXBDdXNVQnNGeTBUZnEzYnhD?oc=5",
+    "at": "2026-12-30T12:48"
+   },
+   {
+    "t": "Adani Group stocks today, December 30: Adani Total Gas falls 1.50%, Adani Ports up 1.65%, Adani Green gains 0.56%",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNlBVTVhtOWpvc0g0aEZaT1dxeVh3MlR6aTJQalVtcWdjYjlzamtXQmxMWmRGUGNVNGRBMFhFM3lFXzZ5Tm5FWHRqUlRYZGtaOWFFajZXMkVncVNlemJzdmFIVHZiUDRyd1lucmN4NXRVQng3S0ZJc1ppN3h2elVZTm0zMlVtV2JLcmxMUmdlT1hsWFZ1X0M0TllwckRKSVlLTmNjTk5CdnlXVmVNXzZUcmFZbFNjSGg5Q1FDcUltRUxLc1U0WkNoSnQzNmp2eUhaaHNTSE8za0x0TFBZVzI2WTY5U1BPc21SQS1N?oc=5",
+    "at": "2026-12-30T10:20"
+   }
+  ]
+ },
+ {
+  "symbol": "PATANJALI",
+  "name": "Patanjali Foods Ltd.",
+  "industry": "Fast Moving Consumer Goods",
+  "date": "2026-12-30",
+  "ret": -0.2308,
+  "market": -0.0131,
+  "z": -7.0236,
+  "volx": 10.8361,
+  "close": 228.45,
+  "state": "traded",
+  "type": "capital",
+  "score": 77,
+  "parts": {
+   "price": 40,
+   "volume": 20,
+   "buzz": 5,
+   "event": 12
+  },
+  "news_n": 6,
+  "news_usual": 3.6,
+  "record": "biggest one-day fall since 27 Jan 2020",
+  "links": [
+   {
+    "t": "Patanjali Foods Share Price Crashes 18% in Record Intraday Fall as Buyback Uncertainty Triggers Heavy Selling",
+    "src": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcXRwYTlQNmg4NU5ZUzVNU2VVNk1YZTMzVWY0X2NvcmhrM0dBOVJ1ZkpJaFBKME5CZHJZYjhpWVpKbGtUa2NMdkR2N2kxb24wTjR3UTlyTkNzZVlPanU1Tnl3eDFOU05Yb1E4XzV1azI3WXQwVUdnUW9VSThHN051bnlwSFRxQndWbEVUelFPQU9wN25FeXR1MzM0WmlWaFBTZnplUXZJeDNzQU1KMEFLczdSSTVHeEVHYmF5UFVKbnlvU3UzV3BIdlZ5V25VR2NVVHpZaktrazFWVUlRRHpiXzBPRnRfZTlrbXpv?oc=5",
+    "at": "2026-12-30T13:45"
+   },
+   {
+    "t": "Patanjali Foods shares tank 20% after nearly 3 crore shares worth Rs 780 crore change hands. Buy this dip?",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZXB2YnZPeEtuSF9PM0tzWjl4Nk1fbElBbUw0WlJ1ZmlJMWpuUFZkQXhDYmhQSkpFaFlUVDRydGl2Y1FRSnpGdTBNalA2S1VhQjVRdXhtQm9hQm0ycWdRb2hiMnJzZTRPaThKU1BzNklfUm5iSjNhVlk1X3NGSlN5UDZJLWprRnFrbC0yQkxVX2RpZzNwd0VqX3hSNTBKSVlQNThZMUtaYzRrVnlablVSMnRLYmhaRHI5c012N05SbzUyZWZvTmpUSHBUY01ZVXM2cXotYS1iNWhSWVhoN0VjNjM0alBUZ2RraVhMZGR3VkxHNXhHakI0Wnd6bUhhLTFKck5tR2d5dWvSAY4CQVVfeXFMTXNwMWNmdXYxMWFyeWRpN3ZVc09iOE9aMEY4WVNZZXhfVjREYWQtQ0Y2Q2hFNEc3N1h1Vkdjd1NrcnQyaEdaMFNBYkprUnA2S3JXbDQzdmdHdy1adE9tejBLYlBtVS1qa3lualJqVGdBNnZBbDFhR3VhRk1vU1hUekhqczZ0Rk40TkQwWXNzVUY5OUZ2Q3l3NTJJWFJEcDF6QWsxXzFEVHFMa2M4LWt3NTJVS2NENTF0QWhrZ2VrVjJnbDdkVXNCZnJFWFdsYkJrUFdYZnQ1OVE4TTIxTE1ybkFJbWsyWXczeGxId2x0NHpneXZKYXgwSWxlRlNIODRWUTl4RGhyZmhRR1NzamZn?oc=5",
+    "at": "2026-12-30T12:55"
+   },
+   {
+    "t": "Patanjali Foods shares crash over 23%, wipe out thousands of crores in investor wealth",
+    "src": "Prashant News",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOVh6VFRSV0FmUGptYTFFOTVLakEzSFNwV2hGQXo5bEI3WVphZThqMU1pdXM1T0RFMzk2MWgzd2w3cEtVcDI5ajV6MkJIOFpfanpyT1pYV0pQOTRNMkZmeEhaWWtpcmlCZEZVckdBTVpPSzdLbm5lSUFKSFpVWVpmbnhlV0V4UWdKUUZVN081ZWl0d3lycS1xNXBzaldXdjNUcUU3SWJtdzU3Vm9iLW9tYy04cUg?oc=5",
+    "at": "2026-12-30T16:00"
+   },
+   {
+    "t": "Patanjali Foods Shares Plunge 23% Intraday to Fresh 52-Week Low; ₹965-Crore Buyback in Focus",
+    "src": "NiftyTrader",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSlVTQV8zbE1xYlZ4VjNJSHNXYk1VbGdqSjMwU2dhd3dkYmczSWVYdVE4SU5rcXA1NklIN09oVFZIdHlrYWhnQS11aDFtd3FLMWxkQmhoMmxWQl85cl9ra3U5VUdDSDNXZXNXTE40c294NGFOdEp4SVRkWWN2cUxvYkZB?oc=5",
+    "at": "2026-12-30T14:06"
+   }
+  ]
+ },
+ {
+  "symbol": "FLUOROCHEM",
+  "name": "Gujarat Fluorochemicals Ltd.",
+  "industry": "Chemicals",
+  "date": "2026-12-30",
+  "ret": 0.0669,
+  "market": -0.0131,
+  "z": 3.7507,
+  "volx": 12.9412,
+  "close": 5605.5,
+  "state": "traded",
+  "type": "other",
+  "score": 65,
+  "parts": {
+   "price": 28,
+   "volume": 20,
+   "buzz": 13,
+   "event": 5
+  },
+  "news_n": 3,
+  "news_usual": 0.5,
+  "record": "biggest one-day gain since 21 Jul 2026",
+  "links": [
+   {
+    "t": "Gujarat Fluorochemicals shares jump 7%, eye biggest single-day gain in 8 months: What triggered the surge?",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVU1WQjFUdTRiaVlxTWdNZmpvdWdXMkpPUTEtNGUycVQyTFc5RGN1ZWVOeHZUWF9hMWo1bGR3ZWVKRUVDMUxQMmdNWEVXZVRucjktVS1aTFp1N0JBRTBzMlVRV3lOVlRJU2lPZUdpNXMwZEhXZnJKRTFweG15SmdkWnN1aGp6M2w4YnZjVHpYSjV0eTZmOGY4UVk3RE5pNDA0ZzFieV9sMFQwamgzT2RkWXdsSmc1SGJGNU5obWpNU1loNmxVSlRXeWxIcFZ4ZmJyTzgtWG42THJYNFFrZjI2NzV2cmZJUVFmUlc3WTBWdXlnXzVYSkNySmVCNnYwSk02enc?oc=5",
+    "at": "2026-12-30T14:52"
+   },
+   {
+    "t": "Gujarat Fluorochemicals Stock Bounces Back With 6% Jump",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkxuRU01YnkwTUlzSEtfSFg3bkpfai1qS0g5OFNjYzlpUHQ3WFlHTGIxMjJWUGtaRmltQXh0Z0hFWTdXTExzaXp6aVZRRTVrNUVKSUFzQTlPazR6WFplRFlmdVlFMjdITTRpVDF0OXlXZ3BTaWZDWEN0cUtZeWpxcmhOZ1BKOUxHVE1pYQ?oc=5",
+    "at": "2026-12-30T12:39"
+   },
+   {
+    "t": "Gujarat Fluorochemicals Ltd Surges 5.06% to Day's High of Rs 5531.9 — Outperforms Sector by 5.97 Percentage Points",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV29rZFo1dzJiekVSZ0t2eEV4NTVwNE9ua04tNTdJa2RSOGRpZElJVmdhLUZfbExwQlRUUnFXajJxLURtNm9pNmN0a1kyb05HUmlndmN1azduejRXOVVuM1JVa3AxZEI1ckcxclNhbHRBSUdZZ05kVWJkelF1a2JFSmlvQ19sYkZvUVM4OVZYSGMweWM1cFRqMUdkek5yZ3NpUktKSFhQaVJaRDQzdVpVNnhydjl5VXBlWFpMLXB0cEtiazNZbVZ6dDZIVkdRWFU?oc=5",
+    "at": "2026-12-30T11:33"
+   }
+  ]
+ },
+ {
+  "symbol": "CPPLUS",
+  "name": "Aditya Infotech Ltd.",
+  "industry": "Capital Goods",
+  "date": "2026-12-30",
+  "ret": 0.0726,
+  "market": -0.0131,
+  "z": 3.2543,
+  "volx": 10.838,
+  "close": 4720.5,
+  "state": "traded",
+  "type": "other",
+  "score": 52,
+  "parts": {
+   "price": 23,
+   "volume": 20,
+   "buzz": 5,
+   "event": 5
+  },
+  "news_n": 3,
+  "news_usual": 1.6,
+  "record": "biggest one-day gain since 1 Jun 2026",
+  "links": [
+   {
+    "t": "Aditya Infotech Ltd Surges 7.81% to Day's High of Rs 4840.5 — Outperforms Sector by 10.45 Percentage Points",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjNmS0xwNGZfYmw4UUtVRUN6Ty1rU1JfcV8xY3RWTl90dlYxaVYxNUVNSGNuNWhVTVdDRWlIc1J4Q0lic25CY1pLcEdwV0NVTjJGRlYzR2c2WW1EaS1ENWZURE9FSloweW5BN1lNbGxJd3kzOWtNOVBVNE04eW4tanNIb3hjM1d5Z2dqV2VWSzBMRl9NLWtCR2IzZnlWUFlhY0NDa0FXcUp1Ml9WRU9uVGtiR3NMRF9NdGJpaXZ3a05iOU5k?oc=5",
+    "at": "2026-12-30T15:34"
+   },
+   {
+    "t": "Broad-Based Technical Strength Lifts Aditya Infotech Ltd to 52-Week High of Rs 4700",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOUp3dURLOW15QklMSDVRajFmeDBEWmtLdkFhNFd3UmJVejk1NWhMY2J3S0lzdllZTjZuLTFOQkhGZmFfRmIxOHJTcFJNWDR0LW05VjFjZ2dNbko0bFVEU0FlQnl5N3lyM1Z6WGJRclUwR0w3bjYxMi1pTzlMZWpEckNqS0ZJUm9QSVNRbTNlX2NXSk12VmEwTy1pN0N2WlYxN0tjSWNGcUJQaE5jeEp6OE8zOGkxTW9yUW5GUW8xdkRCMndGdjRWa2tOOFBJTnY3LUE5LVJJaw?oc=5",
+    "at": "2026-12-30T14:40"
+   },
+   {
+    "t": "Strong Momentum Meets Stretched Valuations as Aditya Infotech Ltd Reaches All-Time High",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTDVEX2tMOEMzaE0wQW9ENWFxWGlFczhBSUUyMzdDT21aaV83X1AzUkcwMk5vOHRYX0s1azVoTEZoeHpxZ1Vodzc0QXV0VDd6enhWZUI1UjVRdGMzZDRPSlVsUk1QVEUtR2t3ejNvSHYtcnRnRzhiaDcxaGtrMWpQcTZjYUNEUlFja3A5V0xWNjRWcDJ1d0MyaFJ2R2lhdF9IX0EwRjAtbFBfWm5zdU5KVk1iT3BlR09FWThVYlB4Y3hXZEhFcHR4NDdRMnJUeF9KN3c?oc=5",
+    "at": "2026-12-30T14:34"
+   }
+  ]
+ },
+ {
+  "symbol": "CLEANMAX",
+  "name": "Clean Max Enviro Energy Solutions Ltd.",
+  "industry": "Power",
+  "date": "2026-12-30",
+  "ret": 0.0386,
+  "market": -0.0131,
+  "z": 2.3943,
+  "volx": 7.2184,
+  "close": 1315.9,
+  "state": "traded",
+  "type": "deal",
+  "score": 52,
+  "parts": {
+   "price": 14,
+   "volume": 19,
+   "buzz": 2,
+   "event": 17
+  },
+  "news_n": 1,
+  "news_usual": 0.5,
+  "record": "",
+  "links": [
+   {
+    "t": "Clean Max Enviro Energy Solutions incorporates subsidiary with INR 2,10,00,000 issued capital",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMHpVb1NfWnZudVZQcEJkbGlJYUxrUTVZdThaQ2hXQjhnX25HcnBpQTNvRmwyenBiSmlvR1IwY09FYWdnSVB5YVBzUENhRlNZUTJlMlZaOUhMbHd2ZjZ6aW9WR25PRldTTnVhclhjRmtmWnEySG43YTNJX0t3MTl1RW51cTVNOW95dzdfckpiZ3l6UHdKbExGRVR2QWRaNE5QMnh5UFRqSGFyV2g4RV9xdGxsMlhQcS1uZktkRjJtYlV6dk9xMENVMVF3?oc=5",
+    "at": "2026-12-29T20:48"
+   },
+   {
+    "t": "Acquisition",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/CLEANMAX_29122026204230_Reg_30_Intimation_Final.pdf",
+    "at": "2026-12-29T20:42"
+   }
+  ]
+ },
+ {
+  "symbol": "KAYNES",
+  "name": "Kaynes Technology India Ltd.",
+  "industry": "Capital Goods",
+  "date": "2026-12-30",
+  "ret": -0.0994,
+  "market": -0.0131,
+  "z": -2.8269,
+  "volx": 7.4815,
+  "close": 2328.0,
+  "state": "traded",
+  "type": "other",
+  "score": 50,
+  "parts": {
+   "price": 18,
+   "volume": 19,
+   "buzz": 8,
+   "event": 5
+  },
+  "news_n": 3,
+  "news_usual": 1.0,
+  "record": "",
+  "links": [
+   {
+    "t": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQnB4Vkc1THh1eEprdjZOekVYMXd3dGRUY20wTzFjS2Q2enYzdFg5LXNqQkN4c0o2c0tIQlh4YllCLUpKZlVrRzlMRllSV1RWaHNaa1lrN3BDNzQwT2x6cXhuOGF0UF9pSWlWaDhTSUhidTkxTFRHY3N2WGl3T0ptcG5YaXRaTndRNnNCSGZoZ2hCcnJ2Q2hqbkVRb2JPV3I3U2xZMVBUZDBCSDRaZ0dSeEpYckRnMDVzd0pSZEhHOFdENHdSLWlDbkdib05BTHV5cVM4c2diUFN5NUpFbjVDQlBuQmhBaWZKNjF6SWl6R0xWN0wyU0wwMFVyWlpydlJBMDhwT3ZR0gGLAkFVX3lxTE5KQkZRR3NDVjdqT1ZCQXRuNkZ0MWpfWms4T0hPa2JBNjkyZnZ1bWVIbFFFSk1idGZFYzBqWjdQdVlPRnhtc3MxT2FnRC1NRXJzZFdPdjgzT0tuM2tDMS10a0h6QzdmUlRGSkNWME5DakxrVTlwRlpWTERONTZQUFIydmxOVlc4VTdSN2hyNXFJNHlKemMtOXQtalpVT3NXTy1nSVVHVGtGOVNMOHpQVHRZajJTeHJSRzRNSmNNN2l1OVpaakdPeURCUmxmWVpPVmgwZVZMRnAyN25vSXlEQ1VMMEFpRnl3a1puQkx0THdhVHV0R1MySi1PcnVMVDJoLU1VM2FIT1c0TWJpMA?oc=5",
+    "at": "2026-12-30T13:02"
+   },
+   {
+    "t": "Defence stocks today, December 30: Kaynes Technology plunges 7.08%, Premier Explosives falls 2.26%, MTAR Technologies down 1.35%",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLUF5VlJ4UmJJeGFlQ0RPNk9JTnlWQjNMeE43enE5dVE1dzhBZWhhR0FVRnlpcEwzMUNNeHRSVkpzQlU2Vl9Vc0ZZdEx5NWlDQ3R3RHNheUd2NjRfNzRwTXRmSEVLYTZ1RW9hTlNQOXhNTlpQMi1jaHBVYXNTUmh3a0xwYlg5MWRUMW9zOGlsQ0Q3R1JYU0xNZmNCam1ncVZDdEVkZEl1UnlMSVpWRzhjdzU4SGE4WVNNTmx2SlA3dkRONjFCZTllOVpVUUp0YzVYWmFZLTNuOXpVb08yMTYzQUtOR1pEbTk5X3M4MXpwU0NGOGZobXZTWXE1bmtxVGo3bHcyQg?oc=5",
+    "at": "2026-12-30T10:25"
+   }
+  ]
+ },
+ {
   "symbol": "EMAMILTD",
   "name": "Emami Ltd.",
   "industry": "Fast Moving Consumer Goods",
@@ -19,7 +326,7 @@
    "event": 5
   },
   "news_n": 10,
-  "news_usual": 0.5,
+  "news_usual": 0.6,
   "record": "biggest one-day gain since 5 Jun 2024",
   "links": [
    {
@@ -60,15 +367,15 @@
   "close": 153.96,
   "state": "traded",
   "type": "other",
-  "score": 58,
+  "score": 59,
   "parts": {
    "price": 20,
    "volume": 20,
-   "buzz": 13,
+   "buzz": 14,
    "event": 5
   },
   "news_n": 8,
-  "news_usual": 2.0,
+  "news_usual": 1.9,
   "record": "",
   "links": [
    {
@@ -123,7 +430,7 @@
    {
     "t": "Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?",
     "src": "Livemint",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRnJDd1NCZF8xWnhEZk5mX29BaFgtWm13QjZYd2lRN242ZTA4TmhISjlPSFRDdnRZeUlNaUZKUTRWLTBKM2V3YW5JTXpjSU9DQ2kxaXMzZ0t2WUJHaERHU3pmY0hrT0FILW83SkxvXzI3WHNjQUFqMGNYNUJaWnFSX2dLeVNFWW5qaGV0ZVRTazQtc3ZaV1VLd0kwdzA1SEZGYnd4QVM2WHIzNHh5QWNRSWg3REhNcW53RThha3dIOURTSjBQTFMyZzZoUWVRb0o2d0QxWlJiVkR1U25DRkhyb2NuSGVZOVpEdm5yS1VfaTJrWHFO0gH0AUFVX3lxTE9GckN3U0JkXzFaeERmTmZfb0FoWC1abXdCNlh3aVE3bjZlMDhOaEhKOU9IVEN2dFl5SU1pRkpRNFYtMEozZXdhbklNemNJT0NDaTFpczNnS3ZZQkdoREdTemZjSGtPQUgtbzdKTG9fMjdYc2NBQWowY1g1QlpacVJfZ0t5U0VZbmpoZXRlVFNrNC1zdlpXVUt3STB3MDVIRkZid3hBUzZYcjM0eHlBY1FJaDdESE1xbndFOGFrd0g5RFNKMFBMUzJnNmhRZVFvSjZ3RDFaUmJWRHVTbkNGSHJvY25IZVk5WkR2bnJLVV9pMmtYcU4?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVGZkZnprcE5HbDVyeTFPUVhKOXNNQ1Jkd3hNMmxQNkNtcHg1MktHLWJIay1tUUVZUnRSTEhZdU85SFFsVmpZZlo0VzlKdy1OZ2hEQUtjS2c2bHFWOGRHYVpPVGNyaUx1c1VFZ3daaXRrbzVhYzZTVGotSUp6SHR1S3gxNEtwTmc3TnVKeXVQM0tzcHBqWkxxRjk0OUVCUUV4NnVXX1ZqZ015MmhfYzd5VDNKaExfSUo3c0JCOUs4NkRMWGs1RnJpNVZVeDVzb3VkemViaVdzZXRLYTE4UlFNblFkaDlmVWJtb1IwdzhQMNIB9AFBVV95cUxPRnJDd1NCZF8xWnhEZk5mX29BaFgtWm13QjZYd2lRN242ZTA4TmhISjlPSFRDdnRZeUlNaUZKUTRWLTBKM2V3YW5JTXpjSU9DQ2kxaXMzZ0t2WUJHaERHU3pmY0hrT0FILW83SkxvXzI3WHNjQUFqMGNYNUJaWnFSX2dLeVNFWW5qaGV0ZVRTazQtc3ZaV1VLd0kwdzA1SEZGYnd4QVM2WHIzNHh5QWNRSWg3REhNcW53RThha3dIOURTSjBQTFMyZzZoUWVRb0o2d0QxWlJiVkR1U25DRkhyb2NuSGVZOVpEdm5yS1VfaTJrWHFO?oc=5",
     "at": "2026-12-29T12:00"
    },
    {
@@ -214,7 +521,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 40,
+  "news_n": 35,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 6 May 2026",
   "links": [
@@ -237,10 +544,10 @@
     "at": "2026-12-28T12:29"
    },
    {
-    "t": "Yes Bank shares jump 5% today on fundraise plan, Japan's SMFG stake hike | Is it time to book profits? Target, returns",
-    "src": "Livemint",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeFc0VlN1TVR2azhhSmExWjA3XzVaMVJmcHM4NmNXWmlZRk81Yk5IUGJ6eFl5bnplazlRYmlCZndhZTZKM1hzYkhpTlE5SEJzTnRiampNQlVrWTJQU2JqN1NOWm0wUjJmdkZ0Zlg0enNYaGFBYkoxNWZ1dmVOaDFjM3RrNXFZczJkUmVvcThZSGxhT3B3MGozdGo3dk9DLTJaZmdhZ0pMVHphMURLNEhIemFLNEpJMElCa2o0emU4emZxdGtRaU1BbDd2ZUVWYXFQa3cwVG1EMFA2dmF3RDVfSGFycm5Idi1aRnBWeXEyUmR0a0FPb3NUUjNXa2Z1d05iNWtmMmZScG9IYkdwb2fSAZMCQVVfeXFMTTJzUjZodVc3UXRsX2JRc1JQTW84RjhnZFdLb2Nod0tocmttSEhBdXRkX0U5cjlSMXZhVnB4cDRFOE9ZcklaRWY2ZVZOVFl3aXlVQ0RmUThxdFFjZF8xYjJwNS1Ja2IxVHZITklpRkRJdVd4dDBYLW5vMENUQ3kwQVhjTWFvWVhYYlJRLTkwWkhMbzJpaEd4T0U0SUh1dFdoaTlZVFRWY2Q2dlAwYWdBWmpPWWxDVjJlYURqWXpGMTVrdHdBUzc4VVhKZHVkWnNPNmdHa3FVZnp6eWJkbEZkY2liWjQ1S0YwT2RfcXh1NXFsb3VROXBUMHYzenZITXU5d2Y4M2FKR2E5aDlsWGJQWHBUVE0?oc=5",
-    "at": "2026-12-28T09:59"
+    "t": "Yes Bank Jumps as SMFG Weighs Open Offer, $8 Billion India Push",
+    "src": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51T2NxVzVCRE9kTVVOWGxYdG5ta19zV3ZsQmE0MXdrSHVRUDJMYWg2d2Q2aVpERU1KSG0xaGM0QzEzT1cwUkVMcm1fYm85cXIwTzBjVjU1TzZuV09SNEM5Y2wtMWtIWHVlREhpUVg5ei1CMzVFeHc?oc=5",
+    "at": "2026-12-28T11:35"
    }
   ]
  },
@@ -360,7 +667,7 @@
   "close": 572.0,
   "state": "traded",
   "type": "approval",
-  "score": 57,
+  "score": 56,
   "parts": {
    "price": 20,
    "volume": 10,
@@ -409,15 +716,15 @@
   "close": 2900.0,
   "state": "traded",
   "type": "capital",
-  "score": 51,
+  "score": 52,
   "parts": {
    "price": 22,
    "volume": 16,
-   "buzz": 0,
+   "buzz": 1,
    "event": 12
   },
   "news_n": 15,
-  "news_usual": 15.0,
+  "news_usual": 13.0,
   "record": "biggest one-day fall since 23 Mar 2020",
   "links": [
    {
@@ -563,7 +870,7 @@
    "buzz": 20,
    "event": 12
   },
-  "news_n": 18,
+  "news_n": 16,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 28 Jul 2005",
   "links": [
@@ -605,15 +912,15 @@
   "close": 1029.4,
   "state": "traded",
   "type": "policy",
-  "score": 86,
+  "score": 89,
   "parts": {
    "price": 40,
    "volume": 20,
-   "buzz": 11,
+   "buzz": 14,
    "event": 15
   },
   "news_n": 9,
-  "news_usual": 3.0,
+  "news_usual": 2.0,
   "record": "biggest one-day gain since 18 Mar 2026",
   "links": [
    {
@@ -711,7 +1018,7 @@
    "event": 15
   },
   "news_n": 19,
-  "news_usual": 1.6,
+  "news_usual": 1.5,
   "record": "",
   "links": [
    {
