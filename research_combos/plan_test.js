@@ -18,4 +18,5 @@ r=run([[100,100.5,97.5,98]],{who:"second",chk:{green:true}});A.equal(r.fills.len
 const S={d:-1,e:[100,102],sl:105,t1:1,t2:2,be:true,rev:false,chk:{},who:"both",exp:10};
 r=run([[100,102.5,99.5,102],[102,102,96.5,97],[97,98,92.5,93]],S);A.equal(r.r,(3+9)/8);A.ok(Math.abs(run([[100,102.5,99.5,102],[102,106,101,105]],S,{}).r+1)<1e-9);
 r=run([[100,100.5,97.5,98],[98,103.5,98,103],[103,106,102,105],[105,106.5,101,102]],{t2:"trail"});A.equal(r.exits.length,2);
+r=run([[100,103.2,99,103],[102,102,97.5,98],[98,99,97.8,98.5]],{e:[98,97],sl:95});A.equal(r.fills.length,1);A.equal(r.fills[0].p,98);A.equal(r.fills[0].i,4); // reaching the first target early keeps the orders open
 console.log("plan tests pass");

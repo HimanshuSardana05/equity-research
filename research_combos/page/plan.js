@@ -28,7 +28,6 @@ const Plan={
         else if(past(b.o[i],x)&&from==null){at=b.o[i];op=true}else if(past(best(i),x))at=x;
         if(at!=null){pos.push({k:q.k,p:at,i,op});fills.push({k:q.k,i,p:at});pend.splice(pend.indexOf(q),1)}}
       if(past(stop,worst(i))){if(pos.length)all(i,stop,first&&stop!=p.sl?(p.t2=="trail"?"trail":"entry"):"stop");else why="early";break}
-      if(!pos.length&&past(best(i),T1)){why="missed";break}
       const can=pos.filter(q=>q.i<i||q.op);
       if(!first&&can.length&&past(best(i),T1)){first=true;pend.length=0;out(can.shift(),i,d*(b.o[i]-T1)>0?b.o[i]:T1,"target");
         if(p.be&&pos.length){const a=fills.reduce((s,f)=>s+f.p,0)/fills.length;if(d*(a-stop)>0)stop=a}}
