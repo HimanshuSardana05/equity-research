@@ -849,10 +849,10 @@
    {
     "k": "news",
     "ty": "capital",
-    "t": "Adani Enterprises shares fall 6% after equity worth ₹10,682 crore changes hands in block deal",
-    "src": "CNBC TV18",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWNNeExHUDJlbUpQNkRVSlJlblBSc1czbWJaSFVybFpMa1BSQnN0bU9tUnB0VnItQWZoc25RbVFUM2V0UENteHhkdVZaQno5Z1V4RUFUMkJhbE5fbkRjc1VOSFJReEpFMmNzUzJzUGdlR2pkV3N6LWI1QWNMenpMeWs5c2JEV0p4RzVpblloUm5lX19NZGJpZGhEQXg1MTZlR1JJaVc5Y04yOVpFaTNvWXgyYzZweUZuM3FESTRFMmpNaHMyQ2l5RmY3T1lnc0NuX1hyUWFKWDBvTzA5ZnIxS2ZOQmRXWknSAewBQVVfeXFMUHpJTHVBa2trM1llTUppT2x4MmhCUF9lRWJDblI3WG9EeW1YbGZwZDczU18xTnNvYkl3bEtodkE4WWI2NnhDQ2dhMVEwdU1LTEpldS1nZGNudzdsMHk2NU1FcVpvdllMYnZ0ZklQbE02T2FuaU9BTi1VUTdMMFNqbXE1SUwteVBWSjJBTzBlYmpTZXRqaG11M0pSUHlFTlJQdl9GaDdWRTdUUXc1bDR0ZXB1UFdDZTItZDVvbWo4Ni16elRqZnltZEhwdzhlR2ltQmdGVmNWeFJyUnd4WmYyRkY5ZURjT2gyTFh4UUo?oc=5",
-    "at": "2026-12-21T13:30"
+    "t": "Adani Enterprises shares drop 9% intraday after a ₹10,682 crore block deal",
+    "src": "Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzZBUjE5MWtQRnVtTjRwUlRtYjhqdzNKWHlUZm9WQ0l0YXR4a2hOb0FDRUtEQUV6QVFuN2lDUGwxRmI0TXB5WTFQbUoyV0JZeHVFcU9zSFNQdG8yei10WjNFYV81MEFId3I0MU9WT1dyRFprZ3dzUE9GS09CX1Y0NThXVWd5R1dNTE1jOXZEQ0M3UFVnR3hUWC1NeFptMkRv?oc=5",
+    "at": "2026-12-21T16:47"
    },
    {
     "k": "news",
@@ -5535,6 +5535,16 @@
     "src": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObEpKYzhfcUJXRFZITHgxMFAxbUNQWlRSTUhuZTk5MHNSRXVXcGZmU0t0VWFnblgwQ2R4R3puNUM4eE1HclJyakRyUFdobmJPVXVwc0VKNkRoS2ZWQ1VEZFp2MV96SGJzYmNiX0Y3QkRzem95YkRCQzIxNmw4R3JIYjdlS1dKdFJxMGY2QUtIX2Qtbm53VVRmNjI3YW9RUHNNM1JkQllWYmFjVmtLdGV1VTFEOW1TcjNKeGlJSC1IR3Nsamg2MkdQNUk3NXFaLVI3UFo1eFFtVmdtY3NGY1NSNW5mWFZmS2tBY0p4TjZCNFlMQdIB9wFBVV95cUxOZ3k4eEpBVk1rNmZnYnBCYXV6ZDlEOWpSYkI0b0doYUxzZDhvbUdJWTNseE82aUJpZkZ2ZFNPZEl1UXlyUkl3d3QxNkV1N2Jpc3c4MWhtbXlYckdrV3M5R2l3dnkyczRCbG4xMTc3Xy1YNjR2YWNHdVAyOEl1WU1SUXBoSUYzU3A3TnFoX19GbVRNRjRxTXp2ZzRFWDVUcTd3X0tHbFFKOG5KWkRGdi1KUjZKU24wU2YtcDdLVTBnZmFiRWRtS0p3ejdwQWZ0bDJ2S195Rk01dEoyTExGVFduN1FjRC02Y29nOWo1UVcyY05nZlJ2RkhZ?oc=5",
     "at": "2026-10-15T12:30"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "k": "news",
+    "ty": "results",
+    "t": "BHEL Shares Tank 13% On Weak March Quarter Earnings",
+    "src": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZk1IOFZHeXV3VzJZcVJHa0YwMlp4OTdyc0p1N1A4MTlZVmhIOG84TlJXMUZQOFpZc3BYSkNLWFF2cmtwV3dReks0YTlWUDNkM09EVFFjSklJdGZNRGY1RjZiVC1ySl8yTFptYUExTlVTVk01aVF1QWowVG14NDRrc2tDbW1SS3NKTi1naDNPTjZuZE1kN29vY25zVmQtOXhaaHhmX053?oc=5",
+    "at": "2026-12-30T23:04"
    }
   ]
  },
@@ -10329,6 +10339,7 @@
     "at": "2026-12-07T17:03"
    }
   ],
+  "2026-12-11": [],
   "2026-12-21": [
    {
     "k": "news",
@@ -13077,6 +13088,16 @@
     "src": "Upstox",
     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbjNNTi1Ibm03OUxYcUc2Ql9Bb3FXNGRXSXByMTZLdURaOXo3Ti1GbDU3NXJNMVVFMngxZE9UTjlxSUxTMHpZcGdKUW1XNDVXZjRka2lmeUVMNkQ4X3UyTWZMZDl3N1pzQVl4Qkh2R3JPYzBwWmYyT1NncEVyMk56dXRfNzFNSnFOSTgyXzNnR242cTZMVzl6ekFYR2NIUmZkQVhDaWVDM3c1MGVEZVFGS3JwV21KQy14TXV4Xy1QSWU4U1dwVXdCeXY0cXFLNHVXWGF5dVp0aWxwWXlhWVk1NHVOTzJ0ZW0zMWItNkVGaG5SMWdxa3B0N3ZSZVRuc1lYQUxLTg?oc=5",
     "at": "2026-11-13T13:30"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "k": "news",
+    "ty": "results",
+    "t": "GE Vernova T&D Q2FY27 results: Net profit up 44% YoY to ₹431 crore",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYl9FNUpMY0tpNDFvZ2RzeVJMWW8tVUhxTU9fV0VUcExCYnVPVFpGQmVMR3p6MUdqQ2hfTG14SGpnVXJuaFF3U1k1NUp2OVVQX3VpNS00UXFvZ2JNaTNHYmk1YWRnQmFkQU1ncUJxUUx1VVF0N2k0UWhlaEp0TGRRNzVqNGhBQkZxb1hCek1EcWtyQzNzNXUzM1BPTlZKX1o3ZUZXSjNRUDhuenltaDlMSw?oc=5",
+    "at": "2026-12-30T05:16"
    }
   ]
  },

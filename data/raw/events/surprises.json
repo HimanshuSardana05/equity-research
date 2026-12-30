@@ -387,7 +387,7 @@
    "event": 5
   },
   "news_n": 10,
-  "news_usual": 0.6,
+  "news_usual": 0.5,
   "record": "biggest one-day gain since 5 Jun 2024",
   "links": [
    {
@@ -1079,7 +1079,7 @@
    "event": 15
   },
   "news_n": 19,
-  "news_usual": 1.5,
+  "news_usual": 1.2,
   "record": "",
   "links": [
    {
