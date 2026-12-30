@@ -20,3 +20,8 @@ Classification page (`classify/`, its own artifact, answers in db collection `la
 every past case and what followed, then `pick_classes.py` writes 10 rounds of 10 charts and past.json. The code layout of a
 past.json row is in pick_classes.py. On the trading page the coach runs only when asked, and saves the plan as it was before.
 It uses past cases that ended before the chart's last candle, so it can't know what followed.
+
+Third set (b3): run `classes.py`, then `pick_next.py`, which adds 20 charts to page/examples.json and leaves b1 and b2 as they are.
+For another set, change BATCH and SEED there, and SETN and the load order at the end of page/index.html. `join_classes.py` and then
+`node lessons2.js` test what the first 70 calls suggested. Best lead: after the daily range has shrunk (below 85% of the 60 days
+before), going with strength and selling both at 1.5 times the risk. The `half` check in plan.js is Himanshu's half-candle idea.

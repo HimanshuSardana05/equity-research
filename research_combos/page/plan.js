@@ -1,15 +1,17 @@
 /* Runs one staggered trade plan on daily candles. Used by the page and by plans.js (the full-history test).
    b: {o,h,l,c,v} arrays (v = volume against its 20-day average), n = first candle after the signal, last = last candle, lo/hi = the level.
-   p: {d:1|-1, e:[first,second], sl, t1, t2 (multiples of the risk, t2 may be "trail"), be, rev, chk:{green,prev,vol,level}, who:"both"|"second", exp}
+   p: {d:1|-1, e:[first,second], sl, t1, t2 (multiples of the risk, t2 may be "trail"), be, rev, chk:{green,prev,vol,level,half}, who:"both"|"second", exp}
    cost(price) = cost of one quantity. Where a daily candle can't show which price came first, the worse order is used. */
 const Plan={
   strong(b,i,d){const r=b.h[i]-b.l[i];if(!(r>0))return false;const pos=(b.c[i]-b.l[i])/r;return d*(b.c[i]-b.o[i])>=.5*r&&(d>0?pos>=.7:pos<=.3)},
   prev(b,i,d){return d>0?b.h[i]>b.h[i-1]:b.l[i]<b.l[i-1]},
-  ok(b,i,p){const k=p.chk,d=p.d;return(!k.green||Plan.strong(b,i,d))&&(!k.prev||Plan.prev(b,i,d))&&(!k.vol||b.v[i]>=1.2)&&(!k.level||(d>0?b.c[i]>b.hi:b.c[i]<b.lo))},
+  /* a later day closes on the trade's side of the middle of the signal candle */
+  half(b,i,d){return i>=b.n&&d*(b.c[i]-(b.h[b.n-1]+b.l[b.n-1])/2)>0},
+  ok(b,i,p){const k=p.chk,d=p.d;return(!k.green||Plan.strong(b,i,d))&&(!k.prev||Plan.prev(b,i,d))&&(!k.vol||b.v[i]>=1.2)&&(!k.level||(d>0?b.c[i]>b.hi:b.c[i]<b.lo))&&(!k.half||Plan.half(b,i,d))},
   risk:p=>Math.abs((p.e[0]+p.e[1])/2-p.sl),
   target:(p,m)=>(p.e[0]+p.e[1])/2+p.d*m*Plan.risk(p),
   run(b,p,cost=()=>0){
-    const{d,e}=p,D=Plan.risk(p),any=p.chk.green||p.chk.prev||p.chk.vol||p.chk.level,only=p.chk.prev&&!p.chk.green&&!p.chk.vol&&!p.chk.level;
+    const{d,e}=p,D=Plan.risk(p),any=p.chk.green||p.chk.prev||p.chk.vol||p.chk.level||p.chk.half,only=p.chk.prev&&!p.chk.green&&!p.chk.vol&&!p.chk.level&&!p.chk.half;
     const T1=Plan.target(p,p.t1),T2=p.t2=="trail"?null:Plan.target(p,p.t2),past=(x,y)=>d*(x-y)>=0,best=i=>d>0?b.h[i]:b.l[i],worst=i=>d>0?b.l[i]:b.h[i];
     const pend=[0,1].map(k=>({k,wait:any&&(p.who=="both"||k==1),type:null})),pos=[],fills=[],exits=[];
     let stop=p.sl,conf=any&&Plan.ok(b,b.n-1,p),when=conf?b.n-1:null,first=false,flag=false,pnl=0,why="";
