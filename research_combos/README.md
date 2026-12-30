@@ -12,3 +12,6 @@ New setups view: download the futures lot sizes (nsearchives.nseindia.com, fo_mk
 (setups of the last two sessions) and `node live_odds.js` (what similar past cases did, writes page/live.json). Run `live.py` before
 `pick.py`, which now writes two sets: b1 (first 50) and b2 (20 more). `node review.js calls.txt` reviews saved calls in rupees and
 `node lessons.js` tests what those calls suggested on every past case. Saved calls stay out of this repository.
+
+The coach in page/index.html (functions coach, coachFirst, alike) comments on each step of a plan from the saved calls and from
+similar cases in page/cases.json. A call saves `coach`: open (notes ignored), fixed (notes corrected), first and last side.
