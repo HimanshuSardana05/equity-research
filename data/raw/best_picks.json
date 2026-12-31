@@ -1,0 +1,222 @@
+{
+ "version": 3,
+ "as_of": "2026-12-30",
+ "picks": [
+  {
+   "date": "2026-12-30",
+   "sym": "FINCABLES",
+   "combo": "zone_swing",
+   "second": "swing",
+   "at": -1,
+   "close": 935.4,
+   "e": [
+    935.4,
+    914.85
+   ],
+   "sl": 822.3,
+   "atr": 41.13,
+   "lv": [
+    956.2,
+    993.8
+   ],
+   "range": 0.666,
+   "crore": 54.9,
+   "rank": 0.908,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "AEGISLOG",
+   "combo": "flip",
+   "second": "zone",
+   "at": -1,
+   "close": 1560.6,
+   "e": [
+    1560.6,
+    1529.9
+   ],
+   "sl": 1391.8,
+   "atr": 61.39,
+   "lv": [
+    1497.8,
+    1528.7
+   ],
+   "range": 0.857,
+   "crore": 97.5,
+   "rank": 0.953,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "KARURVYSYA",
+   "combo": "flip",
+   "second": "zone",
+   "at": 1,
+   "close": 313.8,
+   "e": [
+    313.8,
+    307.4
+   ],
+   "sl": 278.5,
+   "atr": 12.84,
+   "lv": [
+    311.4,
+    322.0
+   ],
+   "range": 0.988,
+   "crore": 146.2,
+   "rank": 0.904,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "ENGINERSIN",
+   "combo": "flip",
+   "second": "zone",
+   "at": -1,
+   "close": 333.65,
+   "e": [
+    333.65,
+    327.3
+   ],
+   "sl": 298.85,
+   "atr": 12.66,
+   "lv": [
+    321.4,
+    323.65
+   ],
+   "range": 0.979,
+   "crore": 104.3,
+   "rank": 0.902,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "AEGISLOG",
+   "combo": "zone_swing",
+   "second": "swing",
+   "at": 1,
+   "close": 1574.1,
+   "e": [
+    1574.1,
+    1545.4
+   ],
+   "sl": 1416.25,
+   "atr": 57.4,
+   "lv": [
+    1497.8,
+    1528.7
+   ],
+   "range": 0.798,
+   "crore": 91.6,
+   "rank": 0.912,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "BHEL",
+   "combo": "flip",
+   "second": "zone",
+   "at": -1,
+   "close": 455.7,
+   "e": [
+    455.7,
+    449.5
+   ],
+   "sl": 421.65,
+   "atr": 12.38,
+   "lv": [
+    438.3,
+    446.5
+   ],
+   "range": 0.872,
+   "crore": 361.7,
+   "rank": 0.916,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "INOXINDIA",
+   "combo": "zone_swing",
+   "second": "swing",
+   "at": 1,
+   "close": 2310.2,
+   "e": [
+    2310.2,
+    2260.85
+   ],
+   "sl": 2038.9,
+   "atr": 98.66,
+   "lv": [
+    2336.0,
+    2339.5
+   ],
+   "range": 1.083,
+   "crore": 30.9,
+   "rank": 0.947,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "BALRAMCHIN",
+   "combo": "zone_swing",
+   "second": "swing",
+   "at": 1,
+   "close": 697.2,
+   "e": [
+    697.2,
+    684.6
+   ],
+   "sl": 627.95,
+   "atr": 25.19,
+   "lv": [
+    736.0,
+    742.0
+   ],
+   "range": 0.794,
+   "crore": 30.4,
+   "rank": 0.906,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "GESHIP",
+   "combo": "flip",
+   "second": "zone",
+   "at": -1,
+   "close": 1647.0,
+   "e": [
+    1647.0,
+    1623.0
+   ],
+   "sl": 1514.95,
+   "atr": 48.01,
+   "lv": [
+    1598.9,
+    1647.0
+   ],
+   "range": 1.051,
+   "crore": 95.5,
+   "rank": 0.92,
+   "version": 3,
+   "found": "2026-12-30",
+   "live": false
+  }
+ ]
+}
