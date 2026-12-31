@@ -864,6 +864,12 @@
   "isin": "INE872J01023"
  },
  {
+  "symbol": "DHOOTTRANS",
+  "name": "Dhoot Transmission Ltd.",
+  "industry": "Automobile and Auto Components",
+  "isin": "INE01NH01023"
+ },
+ {
   "symbol": "DIVISLAB",
   "name": "Divi's Laboratories Ltd.",
   "industry": "Healthcare",
@@ -1204,12 +1210,6 @@
   "name": "HDFC Life Insurance Company Ltd.",
   "industry": "Financial Services",
   "isin": "INE795G01014"
- },
- {
-  "symbol": "HEGAM",
-  "name": "HEG Advanced Materials Ltd.",
-  "industry": "Capital Goods",
-  "isin": "INE545A01024"
  },
  {
   "symbol": "HFCL",

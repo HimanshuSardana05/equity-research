@@ -1,7 +1,31 @@
 {
  "version": 3,
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "picks": [
+  {
+   "date": "2026-12-31",
+   "sym": "APARINDS",
+   "combo": "zone_swing",
+   "second": "swing",
+   "at": -1,
+   "close": 14449.0,
+   "e": [
+    14449.0,
+    14137.95
+   ],
+   "sl": 12738.1,
+   "atr": 622.14,
+   "lv": [
+    13282.0,
+    13780.0
+   ],
+   "range": 0.857,
+   "crore": 220.6,
+   "rank": 0.929,
+   "version": 3,
+   "found": "2026-12-31",
+   "live": true
+  },
   {
    "date": "2026-12-30",
    "sym": "FINCABLES",
