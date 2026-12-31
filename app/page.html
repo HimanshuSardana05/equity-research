@@ -273,7 +273,8 @@ body.feed-on main{padding:0;max-width:1000px}body.feed-on footer,body.feed-on .h
 <main class="wrap" id="view"><div class="empty">Loading Nifty 500 data…</div></main>
 <footer class="wrap">Research tool for personal use. It is not investment advice. Data: NSE public archives and RSS feeds, Yahoo Finance, and your own Screener.in exports. Figures can be wrong or late; check filings before acting.</footer>
 
-<script src="assets/nav.js?v=2"></script>
+<script src="assets/nav.js?v=3"></script>
+<script src="assets/plan.js?v=1"></script>
 <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
 "use strict";
@@ -421,6 +422,7 @@ function routeView(h){
   if(h==="factors")return viewFactors();
   if(h==="charts")return viewCharts();
   if(h==="today")return viewToday();
+  if(h==="best")return viewBest();
   if(h==="setups")return viewSetups();
   if(h==="surprises")return viewSurprises();
   if(h==="ranges")return viewRanges();
@@ -1048,7 +1050,7 @@ async function viewSetups(){
    .cset{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.cset fieldset{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0}
    .cset legend{font-weight:600;font-size:13px;padding:0 4px}.cset label{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:13px;margin:4px 0}</style>
   <div class="grid" style="gap:var(--s3)">
-   <div class="row between" style="flex-wrap:wrap;gap:8px"><h1 style="margin:0">Setups</h1><div class="row" style="gap:8px">
+   <div class="row between" style="flex-wrap:wrap;gap:8px"><div><h1 style="margin:0">Setups</h1><a href="#best" style="font-size:14px">See Best setups, from your own trade logic</a></div><div class="row" style="gap:8px">
      <select id="c-days" aria-label="Days">${opt([[1,"Latest day ("+(dates[0]||"")+")"],[3,"Last 3 days"],[5,"Last 5 days"]],C.days)}</select>
      <select id="c-need" aria-label="Evidence needed">${opt([[1,"1+ reasons"],[2,"2+ reasons"],[3,"3+ reasons"],[4,"All 4 reasons"]],C.need)}</select>
      <div class="cseg" id="c-view" role="group" aria-label="Show on each card">${[["chart","Chart"],["text","Text"]].map(([k,l])=>`<button data-view="${k}" class="${C.view===k?"on":""}" aria-pressed="${C.view===k}">${l}</button>`).join("")}</div></div></div>
@@ -1541,19 +1543,20 @@ async function viewNews(){
 /* ================= SURPRISES: unexpected news with an unusual move ================= */
 // price chart with today's levels, drawn as on the Company tab; mark = {date,dir,text,color} puts an arrow on that day.
 // opt.bars: show exactly that many candles, with no dragging or zooming; opt.level = {lo,hi}: the level a setup formed at,
-// drawn too when it is no longer one of today's levels
+// drawn too when it is no longer one of today's levels; opt.lines = [{p,color,title}]: order prices, always in view
 function levelChart(el,c,mark,opt={}){
   el.classList.toggle("still",!!opt.bars);el.innerHTML='<div class="zlayer"></div><div class="ztags"></div>';const zl=$(".zlayer",el),tl=$(".ztags",el);
   const P=c.price,IDX=candleIndex(P),D=candleData(P),LV=c.levels||{},LS=levelSettings(),L=levelSet(LV,LS.set),H=levelChains(L.history,IDX),asOf=LV.as_of,last=D.length?D[D.length-1].close:null;
   const zs=(L.zones||[]).map(z=>({...z,kind:z.side==="above"?"res":z.side==="below"?"sup":"in"})),swings=L.swings||[];
   const words=zs.slice(),sl=opt.level;if(sl&&!zs.some(z=>z.low<=sl.hi*1.002&&z.high>=sl.lo*0.998)&&!swings.some(w=>w.price>=sl.lo*0.998&&w.price<=sl.hi*1.002))
     zs.push({low:sl.lo,high:sl.hi,mid:(sl.lo+sl.hi)/2,kind:"set"});
-  const R=opt.range?{lo:Math.min(opt.range.bottom[0],opt.range.top[0]),hi:Math.max(opt.range.top[1],opt.range.bottom[1])}:levelRange(zs,swings,last);
+  const R=opt.lines?{lo:Math.min(...opt.lines.map(x=>x.p)),hi:Math.max(...opt.lines.map(x=>x.p))}:opt.range?{lo:Math.min(opt.range.bottom[0],opt.range.top[0]),hi:Math.max(opt.range.top[1],opt.range.bottom[1])}:levelRange(zs,swings,last);
   // a page of charts: the wheel and vertical swipes scroll the page, sideways drags move the chart
   const pc=mkChart(el,{extra:opt.bars?{handleScroll:false,handleScale:false}:{handleScroll:{mouseWheel:false,vertTouchDrag:false},handleScale:{mouseWheel:false}}});el._pc=pc;
   pc.timeScale().applyOptions({fixRightEdge:false,rightOffset:4});pc.priceScale("right").applyOptions({scaleMargins:{top:0.12,bottom:0.08}});
   const pl=pc.addCandlestickSeries({...candleStyle(),autoscaleInfoProvider:orig=>{const r=orig();return r&&r.priceRange&&R?{...r,priceRange:{minValue:Math.min(r.priceRange.minValue,R.lo),maxValue:Math.max(r.priceRange.maxValue,R.hi)}}:r}});
   pl.setData(D);
+  (opt.lines||[]).forEach(x=>pl.createPriceLine({price:x.p,color:css(x.color),lineWidth:2,lineStyle:x.dash?2:0,axisLabelVisible:true,title:x.title}));
   if(mark&&IDX[mark.date]!=null)pl.setMarkers([{time:mark.date,position:mark.dir>=0?"belowBar":"aboveBar",color:css(mark.color||"--accent"),shape:mark.dir>=0?"arrowUp":"arrowDown",text:mark.text??"news"}]);
   const on=x=>x.from<=asOf&&x.to>=asOf;
   const zStart=z=>{const m=z.kind==="set"?null:H.zones.find(h=>on(h)&&h.side===(z.side==="above"?1:z.side==="below"?-1:0)&&!h.m5===!z.m5&&h.lo<=z.high&&h.hi>=z.low);return m?m.start:z.firstPivotTime};
@@ -1747,6 +1750,49 @@ async function viewCharts(){
   $("#ch-days").onclick=e=>{const b=e.target.closest("button");if(!b)return;C.days=b.dataset.x;save();$("#ch-days").querySelectorAll("button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});draw()};
   [["ch-ev","ev"],["ch-who","who"],["ch-why","why"]].forEach(([id,k])=>$("#"+id).onchange=e=>{C[k]=e.target.value;save();draw()});
   draw()}
+
+/* ================= BEST SETUPS: what the current trade logic picks, with order prices ================= */
+// rules and picks come from pipeline/best_setups.py; assets/plan.js works out what filled, as on the Long or short charts page
+const BS_KIND={zone_swing:"Zone + swing level",range:"Range edge + level",channel:"Channel edge + level",flip:"Broken level + zone",break:"Breakout"};
+function bestState(x,R,amt){
+  const off=x.e[0]+x.e[1],sh=Math.max(1,Math.floor(amt/off)),K=R.costs,p={d:R.side,e:x.e,sl:x.sl,t1:R.t1,t2:R.t2,be:true,rev:false,chk:{},who:"both",exp:R.order_days},i0=x.d.indexOf(x.date)+1,n=x.c.length-i0;
+  const o={p,sh,n,money:sh*off,target:Math.round(Plan.target(p,R.t2)*20)/20,loss:sh*(2*Plan.risk(p)+off*K.charges+2*x.sl*K.slip)};o.gain=sh*(2*Plan.risk(p)*R.t2-off*K.charges);
+  if(n<=0)return{...o,k:"new",t:"New",s:"No session has traded since."};
+  const q=Plan.run({o:x.o,h:x.h,l:x.l,c:x.c,v:x.c.map(()=>1),lo:x.lv[0],hi:x.lv[1],n:i0,last:i0+Math.min(n,R.hold_days)-1},p,v=>K.charges*v,{thru:v=>K.through*v,slip:v=>K.slip*v}),f=q.fills.length;o.q=q;
+  const out=q.exits.filter(e=>e.why!=="time"),pnl=f?q.pnl*sh:null,left=R.order_days-n;
+  if(!f){if(q.why==="early"||q.why==="gap")return{...o,k:"off",t:"Cancelled",s:"Price hit the stop level before any order filled."};
+    if(x.retired)return{...o,k:"off",t:"Dropped",s:`It no longer meets the rules since version ${x.retired}.`};
+    return left<=0?{...o,k:"off",t:"Expired",s:`No order filled in ${R.order_days} sessions.`}:{...o,k:"new",t:"Waiting",s:`No order has filled. Keep them for ${left} more session${left===1?"":"s"}.`}}
+  if(out.length<f&&n<R.hold_days)return{...o,pnl,k:f===2||left<=0||x.retired?"run":"part",t:f===2?"Both filled":"Half filled",s:`Day ${n} of ${R.hold_days}.${f===1&&left>0&&!x.retired?` Order ${2-q.fills[0].k} can still fill for ${left} more session${left===1?"":"s"}.`:""}`};
+  const w=out.map(e=>e.why);return{...o,pnl,k:"done",t:w.length&&w.every(z=>z==="target")?"Target reached":w.includes("stop")?"Stopped out":"Closed",s:w.length?"":`Closed after ${R.hold_days} sessions.`}}
+async function viewBest(){
+  const v=$("#view");v.innerHTML='<div class="empty">Loading best setups…</div>';let D;
+  try{D=await getJSON("data/best.json")}catch(e){v.innerHTML='<div class="empty">Best setups appear after the next data update.</div>';return}
+  if(location.hash.slice(1)!=="best")return;
+  const R=D.rules,M={amt:100000,show:"open"};try{Object.assign(M,JSON.parse(localStorage.getItem("his.best")||"{}"))}catch(e){}
+  const keep=()=>{try{localStorage.setItem("his.best",JSON.stringify(M))}catch(e){}},m=(x,s)=>(s&&x>0?"+":x<0?"−":"")+"₹"+Math.round(Math.abs(x)).toLocaleString("en-IN"),px=x=>"₹"+x.toLocaleString("en-IN",{maximumFractionDigits:2}),col=x=>x>0?"var(--good)":x<0?"var(--bad)":"inherit";
+  v.innerHTML=`<style>.bs-o{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}.bs-o td{padding:7px 0;border-bottom:1px solid var(--line)}.bs-o td:last-child{text-align:right;font-weight:600;white-space:nowrap}.bs-c{height:300px;cursor:pointer}.bs-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:var(--s4);align-items:start}</style>
+  <div class="grid" style="gap:var(--s4)"><div><h1>Best setups</h1><p class="muted" style="margin:4px 0 0">Picked by your trade logic, version ${R.version}, from the Long or short charts page. Prices to ${esc(dayName(D.as_of))}.</p></div>
+   <div class="row"><select id="bs-w" aria-label="Which setups">${[["open","Can still be entered"],["run","Already running"],["done","Finished or cancelled"],["all","All"]].map(([k,l])=>`<option value="${k}"${k===M.show?" selected":""}>${l}</option>`).join("")}</select>
+    <label class="row" style="gap:6px">₹ for each trade <input id="bs-a" type="number" inputmode="numeric" min="1000" step="10000" value="${M.amt}" style="width:120px"></label></div>
+   <p id="bs-n" style="margin:0"></p><div class="bs-l" id="bs-l"></div>
+   <div class="card"><h2 style="margin-top:0">How the list has done</h2><div id="bs-r"></div></div>
+   <div class="card"><h2 style="margin-top:0">The rules</h2><ul style="padding-left:1.2em;margin:0;line-height:1.6"><li>Buy only, in the strongest ${Math.round((1-R.rank_min)*100)}% of the Nifty 500, by the return from 12 months ago to 1 month ago.</li><li>Price reaches a place where two chart markings meet. Breakouts are skipped.</li><li>The daily range has not grown more than ${Math.round((R.range_max-1)*100)}% over the 60 days before, and at least ₹${R.turnover_min_cr} crore trades in a day.</li><li>Half at the last close and half ${R.second_entry} of a daily range lower, with limit orders for ${R.order_days} sessions.</li><li>Stop ${R.stop} daily ranges below the average entry. Sell all at ${R.t2} times the risk, or after ${R.hold_days} sessions.</li></ul>
+    <p class="note" style="margin:10px 0 0">In ${R.past.cases} past cases these rules made about ${Math.round(R.past.avg_r*100)}% of the amount risked per trade, after live-market costs, and were positive in ${R.past.good_years} of ${R.past.years} years. They were chosen after seeing that history, so they are not proven. Research only, not advice.</p></div></div>`;
+  let io=null;const draw=()=>{clearCharts();if(io)io.disconnect();const A=D.picks.map(x=>({x,s:bestState(x,R,M.amt)})),of=k=>A.filter(({s})=>k==="all"||(k==="open"?s.k==="new"||s.k==="part":k==="run"?s.k==="run":s.k==="done"||s.k==="off")),L=of(M.show),nOpen=of("open").length,nRun=of("run").length;
+    $("#bs-n").innerHTML=`<b>${nOpen}</b> can still be entered and <b>${nRun}</b> ${nRun===1?"is":"are"} already running.`;
+    const G=A.filter(({s})=>s.pnl!=null),lv=G.filter(({x})=>x.live),sum=l=>l.reduce((a,{s})=>a+s.pnl,0),line=(t,l)=>`<p style="margin:0 0 8px"><b>${t}:</b> ${l.length?`${l.length} filled, ${l.filter(({s})=>s.pnl>0).length} in profit, <b style="color:${col(sum(l))}">${m(sum(l),1)}</b> in total.`:"none has filled yet."}</p>`;
+    $("#bs-r").innerHTML=line("Picks shown on the day",lv)+line("Picks worked out afterwards",G.filter(({x})=>!x.live))+'<p class="note" style="margin:0">After charges, with open trades at the last close. Only the first line is a real record.</p>';
+    $("#bs-l").innerHTML=L.map(({x,s},i)=>{const live=s.k==="new"||s.k==="part",dup=D.picks.find(y=>y.sym===x.sym&&y.date<x.date),hit=k=>s.q&&s.q.fills.find(f=>f.k===k);return`<article class="card"><div class="row between" style="flex-wrap:nowrap;align-items:baseline"><div><a class="sp-nm" href="#company-${enc(x.sym)}">${esc(x.name)}</a> <span class="mono note">${esc(x.sym)}</span></div><b class="mono">${px(x.last)}</b></div>
+      <div class="row" style="margin:6px 0 8px"><span class="pill ${s.k==="done"?(s.pnl>0?"p-good":"p-bad"):live?"p-good":"p-neutral"}">${s.t}</span><span class="pill p-neutral">${BS_KIND[x.combo]||""}</span>${s.pnl!=null?`<b style="margin-left:auto;color:${col(s.pnl)}">${m(s.pnl,1)}</b>`:""}</div>
+      <p class="note" style="margin:0 0 8px">Picked at the close of ${esc(dayName(x.date))}. ${s.s}</p><div class="chart sp-c bs-c" data-i="${i}"></div>
+      <table class="bs-o" style="margin-top:8px"><tbody>${[0,1].map(k=>`<tr><td>Buy ${k+1}, limit${hit(k)?", filled":""}</td><td>${s.sh.toLocaleString("en-IN")} at ${px(x.e[k])}</td></tr>`).join("")}<tr><td>Stop, for all you hold</td><td>${px(x.sl)}</td></tr><tr><td>Sell all, limit</td><td>${px(s.target)}</td></tr><tr><td>Money needed</td><td>${m(s.money)}</td></tr><tr><td>Loss at the stop, with charges</td><td style="color:var(--bad)">${m(-s.loss)}</td></tr><tr><td>Profit at the target, with charges</td><td style="color:var(--good)">${m(s.gain,1)}</td></tr></tbody></table>
+      ${live?`<p style="margin:8px 0 0;font-size:14px">Cancel unfilled orders if price trades at ${px(x.sl)}. Don't raise the price to chase it.${x.due?` <b>Results are due on ${esc(dayName(x.due))}.</b> A stop can't protect you from a gap that day.`:""}${dup?` <b>Also picked on ${esc(dayName(dup.date))}.</b> Hold only one.`:""}</p>`:""}
+      <p class="note" style="margin:8px 0 0">Stronger than ${Math.floor(x.rank*100)}% of the Nifty 500. Daily range ${Math.round(x.range*100)}% of the 60 days before. ₹${Math.round(x.crore).toLocaleString("en-IN")} crore traded a day.</p></article>`}).join("")||`<div class="empty">${M.show==="open"?"Nothing to enter right now. New picks appear after a market close.":"None right now."}</div>`;
+    io=new IntersectionObserver(es=>es.forEach(async e=>{const el=e.target;if(!e.isIntersecting){dropChart(el);return}if(el._pc)return;const {x,s}=L[+el.dataset.i];let c;try{c=await company(x.sym)}catch(_){el.innerHTML='<div class="empty">Chart not available.</div>';return}
+      if(!el.isConnected||el._pc)return;levelChart(el,c,{date:x.date,dir:1,text:"Picked",color:"--accent"},{bars:60,lines:[{p:s.target,color:"--good",title:"Sell"},{p:x.e[0],color:"--accent",title:"Buy 1"},{p:x.e[1],color:"--accent",title:"Buy 2"},{p:x.sl,color:"--bad",title:"Stop"}]})}),{rootMargin:"300px"});
+    document.querySelectorAll(".bs-c").forEach(e=>{io.observe(e);e.onclick=()=>goCompany(L[+e.dataset.i].x.sym)})};
+  $("#bs-w").onchange=e=>{M.show=e.target.value;keep();draw()};$("#bs-a").onchange=e=>{const a=+e.target.value;if(a>=1000){M.amt=a;keep();draw()}else e.target.value=M.amt};draw()}
 
 /* ================= RANGES: stocks in a range or channel, or just out of one ================= */
 async function viewRanges(){

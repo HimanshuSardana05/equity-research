@@ -3,7 +3,7 @@
   "use strict";
   // [name, icon path, [[page, label], ...]]; the first page opens when the section is tapped
   const NAV = [
-    ["Charts", "M7 4v4M7 16v4M5 8h4v8H5zM17 3v5M17 14v6M15 8h4v6h-4z", [["charts", "At a level"], ["setups", "Setups"], ["surprises", "Surprises"], ["ranges", "Ranges"], ["zones.html", "Zones"]]],
+    ["Charts", "M7 4v4M7 16v4M5 8h4v8H5zM17 3v5M17 14v6M15 8h4v6h-4z", [["charts", "At a level"], ["best", "Best setups"], ["setups", "Setups"], ["surprises", "Surprises"], ["ranges", "Ranges"], ["zones.html", "Zones"]]],
     ["Movers", "M4 17l6-6 4 4 6-8M15 7h5v5", [["today", "Movers"], ["news", "Filings"]]],
     ["Company", "M5 21V4h9v17M14 9h5v12M3 21h18M8 8h3M8 12h3M8 16h3", [["company", "Chart"], ["scrip", "News"], ["sector", "Peers"]]],
     ["Screen", "M4 5h16l-6 8v6l-4 2v-8z", [["screen", "Screen"], ["factors", "Compare factors"]]],

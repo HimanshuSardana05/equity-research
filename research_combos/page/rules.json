@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "made_live": "2026-12-30",
+  "first_day": "2026-12-02",
+  "side": 1,
+  "skip_combos": ["break"],
+  "rank_min": 0.9,
+  "range_max": 1.15,
+  "turnover_min_cr": 5,
+  "second_entry": 0.5,
+  "stop": 2.5,
+  "t1": 2,
+  "t2": 2,
+  "order_days": 10,
+  "hold_days": 20,
+  "costs": {"charges": 0.0025, "through": 0.001, "slip": 0.0015},
+  "past": {"cases": 789, "avg_r": 0.088, "won": 0.515, "good_years": 9, "years": 11}
+}

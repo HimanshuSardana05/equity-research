@@ -136,6 +136,11 @@ def main():
         print("movers:", build_movers(uni), flush=True)
     except Exception as e:
         print("movers failed:", repr(e), flush=True)
+    try:  # stocks that meet the current trade logic (config/best_setups.json), with order prices
+        from best_setups import build as build_best
+        print("best setups:", build_best(uni), flush=True)
+    except Exception as e:
+        print("best setups failed:", repr(e), flush=True)
     try:  # what unusual candles did at a level, and the possible reasons (needs the company files from build_all)
         from reasons import build as build_reasons
         minutes = {"daily": 8, "full": 10, "weekly": 5}.get(a.mode, 0)  # for searching headlines of older candles

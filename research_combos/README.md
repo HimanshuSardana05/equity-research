@@ -29,5 +29,9 @@ before), going with strength and selling both at 1.5 times the risk. The `half` 
 Live-market conditions and version 3: `extra.py`, then `node real.js` (0.25% charges, 0.1% trade-through for limits and targets, 0.15%
 slippage on stops and closes; the third argument of Plan.run in plan.js is the cost and the fourth these conditions). `node real.js page`
 writes page/plans.json. Don't run `plans.js page` after it.
-Best setups view, after new prices: `market.py`, `live.py`, `live_odds.js`, `best.py`, `best_odds.js`, then update the page's live.json and
-best.json. Picks start on 2 Dec 2026 and stay on the list, so it builds a record; picks after 30 Dec 2026 are the live ones.
+Best setups is a page of the research site, not of this one: `pipeline/best_setups.py` runs in every site build with the rules in
+`config/best_setups.json`, and keeps each pick in `data/raw/best_picks.json`. When the calls change the logic: edit that file, raise
+`version`, set `made_live` to the day and `past` to the new test result, copy it to page/rules.json, and merge to main. The merge
+rebuilds the site, so Best setups follows at once. Then update the charts page (Trade logic text, plans.json). A rule of a new kind
+also needs code in best_setups.py, viewBest in app/page.html and `rule` in page/index.html. page/plan.js and app/assets/plan.js
+must stay the same file; tests/test_best_setups.py checks both copies. New setups view: `market.py`, `live.py`, `live_odds.js`.
