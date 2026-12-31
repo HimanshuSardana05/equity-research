@@ -165,8 +165,8 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 44,
-  "news_usual": 4.0,
+  "news_n": 45,
+  "news_usual": 3.0,
   "record": "",
   "links": [
    {
@@ -188,10 +188,10 @@
     "at": "2026-12-31T09:51"
    },
    {
-    "t": "Yes Bank share price: Technical analysts give strategy as private lender’s stock crashes 7% after SMBC dea",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNblB1enVMQXAzSjk2cURyZ2lYMTRSN0pORGhHTWx2dTJZaXVXeWFkQV81cFl5dU9lWWo2Y182dG0wVVRsVGFXOHJjbGw4clZaUmNIeFlHN1ZmaFMwbWE3NW5YbnNwd1dodFFaaFNUc0pRVzRiUXBvLTdBRmw0eTBPUWpraFBRQ01oQ1BlYlpJTk81VTc3V3Y0U3o0VEF5bTFiaFlfVGRPVElHVEdmY0k0eG54bVBrTXFFaVRuSXNqdFZoMmRvWDVXTURmWGRXWmc3YW92azRZaWN0S3pFOEhNdGlqM1MwWDAySkJIM3YzWHJOMmgyQmdTd1RWRTgzZUVZaWxxT1A3SGZ5UdIBjwJBVV95cUxQdEVSRy1aNkFnWlBJSFJ0Ul9HbHVJQzFuT09aeVcxOEQ0TDN2N3lHWk0ycWVGUjZjby1VU2k2TEk1aW5tbGQyNmFVd1k5Vk14VjNVUk5tY2ZYYS1JTmhJclF0M2ZuLXo2NktFZ1dLaG5xd0p3WVRQUlpheDctNm1ZenpPbnh3ZWZRQnJfYWVJeTFOU2JFc0lDbEhTR3J6Tld3Mlg0NllWaE9PTWozaUlmeVdUbG93eFFZZmx3NjRlQ3phRnJDY0ttZV9acDZUczd2c014QUZhd0VCZklnalV3Q3ViaTNXTzZJWVlUWVpKZ0NJT09sa3k2eWdNT3YtekNkaXhXYVVWeHRfYUZOM1VR?oc=5",
-    "at": "2026-12-31T12:55"
+    "t": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
+    "at": "2026-12-31T23:13"
    },
    {
     "t": "J P Morgan India Private Ltd has submitted to the Exchange a copy of Public Announcement for the attention of the public shareholders of the company under regulation 3(1) and Regulation 4 Read with Re",
@@ -336,7 +336,7 @@
    "buzz": 20,
    "event": 11
   },
-  "news_n": 25,
+  "news_n": 23,
   "news_usual": 0.5,
   "record": "biggest one-day fall in its price history",
   "links": [
@@ -795,15 +795,15 @@
   "close": 153.96,
   "state": "traded",
   "type": "other",
-  "score": 59,
+  "score": 60,
   "parts": {
    "price": 20,
    "volume": 20,
-   "buzz": 14,
+   "buzz": 15,
    "event": 5
   },
   "news_n": 8,
-  "news_usual": 1.8,
+  "news_usual": 1.7,
   "record": "",
   "links": [
    {
