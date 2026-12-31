@@ -7,7 +7,7 @@
   "ret": 0.0816,
   "market": 0.0092,
   "z": 3.9617,
-  "volx": 11.5301,
+  "volx": 11.4963,
   "close": 7300.0,
   "state": "traded",
   "type": "other",
@@ -18,7 +18,7 @@
    "buzz": 20,
    "event": 5
   },
-  "news_n": 5,
+  "news_n": 6,
   "news_usual": 0.6,
   "record": "biggest one-day gain since 19 Mar 2025",
   "links": [
@@ -56,7 +56,7 @@
   "ret": 0.0691,
   "market": 0.0092,
   "z": 2.8402,
-  "volx": 22.2693,
+  "volx": 22.2718,
   "close": 372.1,
   "state": "traded",
   "type": "policy",
@@ -67,8 +67,8 @@
    "buzz": 20,
    "event": 15
   },
-  "news_n": 28,
-  "news_usual": 1.5,
+  "news_n": 34,
+  "news_usual": 1.8,
   "record": "biggest one-day gain since 17 Aug 2026",
   "links": [
    {
@@ -78,22 +78,22 @@
     "at": "2026-12-31T11:29"
    },
    {
-    "t": "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring",
-    "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc3QzNTNHM0UyYTM0QkY4bF83OXRqRDZOX19OV3lnVWVDbGgzSVNMbVRsWmpFTnFwOTNzTTlRV3lpLWk2RmtERFMyUUlVemo5d2J1WEJwckNXdTRnUGlGOUxySVY3alZJLUMzVUlEUHJsTTAtOUVTWXhVcVptS3RBODQxazQxTEpGSHZkSXJHVUZyTjVvMWxQMUhjTmktaHpmRzhTUjE1R1Fmb293bFllX1RYbU1oamlUUkEzSkhKaFZaVFdobHhoN1NYNUJRN3VWNGk0OEZocmlwRXlPZnJJMzdRMjFGUWttd3ZhM3dkTXNnZ9IB9wFBVV95cUxNbkl5SnIyd2N3MGV4dHh4c0JGMVY5Rk9QZGJ5elNvOVlBT0Z2VUtkRkRWVEQ2SFZCeml0NEEyM0dPWC1jVzFUdlZfYWhyWDhqZXlOa29Cdk9ZNnl5WlpKYWRZT2JJaGhLUmdQcDVUNTUwVHJaTXo1aVFxWGNxbUlwd1FOdGFzbHBaTzB0NFQxWVRMdmt4MzZ3M09GVFB0VHF3WU5ITTQyMV9VV3BqS3Z6VGhDb3pSSkJDVFVBbXZ4eGRLMXZ6NzZCcHRFUWdDSGdHSjVkb1RNeE03RmpZZ3RBM2FtWFo1b3JWcTFjeTc1MVpleGNzR1pr?oc=5",
-    "at": "2026-12-31T10:06"
-   },
-   {
     "t": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
     "src": "Livemint",
     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWWRMY2tpcTduSl9FOFZkRnNteUVEdTFDOFRtN294YXk3TjIycjdOMGtBeGxMQllDX2VqX0tuaWtJamNuT0JnRXdiMTBfdUNidXBmNEdKdndCc0lVVjhKNnlaZmpNLWk2dkNtcXZSLVFhMkUxcGZhVWMxRWN0RFJJWlpRYUk3ZE5BbEV3OWdPQ3ZUcGxEVnNrdmk5dkxrNDZVd0lTNG13b2NkdkxqSlN2a3EybFRkLVAxZE1FRDRhbTdROFMtWUdSS3lrRWNWUV9vYzNvTExxVkYzVWFSaWQzeXBJLUR6bi1pdzZfMGczdk1kRFg3MVdPUDItSXp2Um0wSFBYa3ZWRHFKLTFucnVMOTNEY2dsUdIBmwJBVV95cUxPbzNPcFI0dTZqTFoxcjhmUDVCenNpN0pKZklkVzBpS2V5TW9OWGQzNFdPN2N4and0YjExM2pvd0xvOTNuYTRnUXB3Z0UyQXp5c28zd1ZCamJKLWRCdXlmZHh4TjQ5ekt2dmo3SzFnT3BvUTk0X3JsNWU0YnNDNlJGdGFGZlJQaWVudl9SdzluVlpVODRmSHMzWFFiWE1DU3VENFZrM2ZiZXRyMVE0b1NqTEo5VmNzbzJ3a1YwZnhJNkp4WXlwV29ZZ3g5ZWJEQmhvQlBnQWdjWkl1cE9mTkIwcVFBVzdNdUZ3MDRxVllkcmtSeEVKSUxWRDQ2VTljcm41NUdKUUhCVGRqbEFNbUNMNUstR3Q0bFJlQ3Zv?oc=5",
     "at": "2026-12-31T09:52"
    },
    {
-    "t": "Polycab, Hindustan Copper, KEI shares gain as metal price soar on Trump's 15% tariff move",
-    "src": "India TV News",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYmExQTFXUFQ4blZqSmFsSFhwNmdEcWU3SWVzbVBLU3oxYUVfdndjQ19ycVdPZ1JrSTAxSk9WQWZNR1FFbjV3aEZ6MHZaMUg4aVlqSVcya1FmSkZFeU5wWWtJS2pMbWF5YTQ5ZzVUcmhPYmZ0UXJyY0xmZS1tTllrRG5uVlQ0dXhKdnRxMUVuQ2lLVlRJalBWNEpENmx4emhONkVOMUdzWENOc045NC0xQXo5NVR5Yk5rUVZ3cWoyOHE2bVJRUnFYM05iOVhmbUFuZ01JUkZfcDVmSjEyamtTNUI0RFNFUF9QRmfSAe8BQVVfeXFMUFVrUy1rTXhjMG1uX2ZRWmtsMnRGNzFwSVZaUnVhNl9IZHYya2diTG5iWGlIWDdJQ1poRHBEd21QeUtzdzJNa2wxMGpfQWZSejh6UDNtUl9kenh1U3RyYkJEUWxIM210RU9KcnFQS09RakI5M3RTcEs4SWFsNkkyV2thVkI3cnRxbW5mT0FBRVFkU2VzWEU0NElKMENsVEJac0JwQXVxVkIxYVFqQjRWbkNubVdCWWRUTHNqOWlzVC1hN2RQTEt6RUVTNGVBMlFFV18xNmx1eUVNZ2NDRzcxb0lENHZOMTlDaXVncmV2NG8?oc=5",
-    "at": "2026-12-31T11:32"
+    "t": "Metal Stocks Rally: Hindustan Copper Surges on US Copper Tariffs",
+    "src": "Rediff MoneyWiz",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUJXQWJFZEh0R2NwNFRPMDBoT0lfbHpxZkJOak1qLURLSE1EY2NyNkFwRHgwQldoV0xfN0lzYmd3WmYxWUxBbW5Za2gtYmlST0x3UHcydGJkRmFIM3dvSG12eHNST0pUckw4MWpYUFBLd1ZySS1KQmk0UzRnMURIQ05NMy1nOW1BNV8xVEM3REJ6Snl0M0MzME1PYnJ1alBvTlBLYy1SRjR0V1cyYklnaE9mNlZIZ9IBuwFBVV95cUxNbm5lQzRPNjk0UFFyT2tGSUo3WFZDMmlGWVNqWGpUbzNad2NvYkFwaHlvaGlCR0puSkRZWUpoMjJ4Y3FxVVdITFh3YVB4NU1JWW9wOFRMVEhqTWdUUG4zaHgtQnlQNl9NS1ZsUTFhbkgwakpGOERaVTd0ZFZUTV9sUGVmanNOdEN5YzlDSE9oZlB5RTJnMjlRZ3p0X0pQQ21Ya0o1dFY3VjR3Y29ET0x1RktBTWtXUkNSbmhR?oc=5",
+    "at": "2026-12-31T18:51"
+   },
+   {
+    "t": "Copper prices soar on Trump tariffs; Hindustan Copper, Hindalco shares rally",
+    "src": "FlipItMoney",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaElzNlRIRWdIUzAzazZrYURITTNJV18zRDk0em5QWkFwbUg1MDhSLUZzRWsxam5pVEkwa2lydzlHSS03cl9EMjdXbGJRNE9YRmZYdU13NnF4Q0h3ZVYxbFdEWHNNMEhaYzlPdEtYLU8wTGV4RkhZSk1zQ3AtdXpvVk45cGtnY1FucnhzY29NaWNjVnlKYlNNOXY4bk1fa18yb3JV?oc=5",
+    "at": "2026-12-31T14:49"
    }
   ]
  },
@@ -105,7 +105,7 @@
   "ret": 0.0763,
   "market": 0.0092,
   "z": 2.8889,
-  "volx": 5.237,
+  "volx": 5.2162,
   "close": 3718.0,
   "state": "traded",
   "type": "policy",
@@ -116,7 +116,7 @@
    "buzz": 20,
    "event": 15
   },
-  "news_n": 14,
+  "news_n": 15,
   "news_usual": 0.5,
   "record": "biggest one-day gain since 4 Aug 2026",
   "links": [
@@ -154,19 +154,19 @@
   "ret": -0.0454,
   "market": 0.0092,
   "z": -1.8354,
-  "volx": 5.9977,
+  "volx": 5.9557,
   "close": 21.02,
   "state": "traded",
   "type": "deal",
-  "score": 58,
+  "score": 63,
   "parts": {
    "price": 8,
    "volume": 17,
-   "buzz": 16,
+   "buzz": 20,
    "event": 17
   },
-  "news_n": 40,
-  "news_usual": 7.9,
+  "news_n": 44,
+  "news_usual": 4.0,
   "record": "",
   "links": [
    {
@@ -215,19 +215,19 @@
   "ret": 0.0416,
   "market": 0.0092,
   "z": 2.1019,
-  "volx": 7.9493,
+  "volx": 7.9497,
   "close": 127.44,
   "state": "traded",
-  "type": "rating",
-  "score": 53,
+  "type": "order",
+  "score": 58,
   "parts": {
    "price": 11,
    "volume": 20,
-   "buzz": 12,
-   "event": 10
+   "buzz": 14,
+   "event": 13
   },
-  "news_n": 4,
-  "news_usual": 1.1,
+  "news_n": 5,
+  "news_usual": 1.2,
   "record": "",
   "links": [
    {
@@ -237,16 +237,83 @@
     "at": "2026-12-30T22:56"
    },
    {
+    "t": "JSW Cement receives order confirming ₹30.24 crore GST demand for FY23",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXNYY0pXOGc1VF9lYUxQdVhjTkdlQWdZaXdZOFlLV29ISXhSenFULW5IcC1QVDhQUV9ycXFhcnFKaENLdHpfTkxVRDlyckNvTTZGaEVRSUxGTEtDZVAyZlRlMGpXY1JTVEkyZHR4aVRmczFhc2l5cFRxZUNseXd1MWk5dlJleVkzdnNFQlMyNW45WWFkNU9faXl0ZmY0VV94TWRnV1hjVHF2VFZYRlRYZTd4ZjVQQm1UUzdocC13?oc=5",
+    "at": "2026-12-31T19:31"
+   },
+   {
     "t": "JSW Cement Share Price Target at Rs 145: Motilal Oswal Stock Research",
     "src": "TopNews",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmNkR3BsbmRHM2JETXZEa092bnAwLUFPczNMdHkxbjFhWmZEUWY1eUtMei1VOUl2VVhyUUFkTmJwOXV2eEFvMGZvTDlILU5HWk5LaUJvOWx1eHd2R2hvS3VqT1lMelB0S2RPR1drcGFxeG53TS1QS0V6cVAtR3hfM28zWXNSa3BFTFRvaXY0YVVrMEMxdUNr?oc=5",
-    "at": "2026-12-31T11:24"
+    "at": "2026-12-31T13:34"
    },
    {
     "t": "JSW Cement says GST authorities drop ₹229.85 cr demand",
     "src": "ET Manufacturing",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFRpeVRvbEZ0THpKaWdLd3l1cFVSYmswZUVxdWgyWWhfTjVzTEVoc3dlaHQ4QV9xQV84UVQ3SnAyZkRMbEFSOERFdUNKVnhnZmd4MFNOcWxVb01IRGRKRXhWLVFGUnhaYzJINTRLZS12VVotLUxrV2tRQmRsN0JiSFVNZHp2dVpsVTR5M0hsTGhBYWFOOHJsMHRkSG52dVpVQnVyWU1RLVljOTk0dXNaNlFIeU1FemVndTdyaXpLMlRzRk56SURR0gHMAUFVX3lxTE5HZ2hXb3YxaEVkVkhXa0N6THI1bU5tTTJNX1F1RWdKUFpCQ3NwS3RYTGp1RUw2TkJER2pfemNST1JZckhCUS1BeXFHekpybnNBcU13M3NkSllzOHR4ZWs2UDZmNlFjTGpEQnZrQm5lYmhGV0RQYlhDenA1NTNpZE9ENHVfXzlINVRLa1YzWDdwN3QxenR1d2FzTnkwT1BEdTVRSUhpTFZJU3RXRS1EMWxKS3llN3hXNU13VkdDc3I0Qy04bVk1RFpVckR0bQ?oc=5",
     "at": "2026-12-31T15:29"
+   }
+  ]
+ },
+ {
+  "symbol": "ULTRACEMCO",
+  "name": "UltraTech Cement Ltd.",
+  "industry": "Construction Materials",
+  "date": "2026-12-31",
+  "ret": -0.0338,
+  "market": 0.0092,
+  "z": -2.7321,
+  "volx": 1.7487,
+  "close": 11590.0,
+  "state": "traded",
+  "type": "raid",
+  "score": 56,
+  "parts": {
+   "price": 17,
+   "volume": 5,
+   "buzz": 15,
+   "event": 18
+  },
+  "news_n": 9,
+  "news_usual": 1.9,
+  "record": "biggest one-day fall since 23 Mar 2026",
+  "links": [
+   {
+    "t": "UltraTech Cement Shares Drop Over 3% Amid Sector Concerns",
+    "src": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1WTlFSjJfYlRJX2N5MEZXdElhOXpyc1MzZi1JckwtY0hGRTVNMngtUUxNUnNEM0dwc0pGNkNWRXNGUktNMjE2QmhYc2ZySnBNdDQzTThLcFFyNEl0SnBKUXhB?oc=5",
+    "at": "2026-12-31T16:52"
+   },
+   {
+    "t": "UltraTech Cement observes material price movement in shares on 31st December 2026",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV3ZXb0c1TU9fRjRFZEg2eEtzdGNhQmxPMlFhMmZoN1dzSTN4Ny02NF91dkJubFRpQklaSXNhOUMzVXlleVV0dV9kNUxTV2NQWnVWYWE2U2ZYdUY5RVhwZnpsaTZzOW8zTktpdkZBY2Yzb1BtZGM1RGhkZUdKS3QwSkhSVWhUcElHaDVvaDNJS3lGYnZaWGpRNDBZUWpxQXR4SnF1S3p5Qk90VU1hcDlIQzRBTUJFdG5BNGc?oc=5",
+    "at": "2026-12-31T16:57"
+   },
+   {
+    "t": "UltraTech Cement Shares Slide as Sector Worries Linger",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdnd6UGJTUnptdnlHcFdYM2k2VXFhYllrNGlFUm01ZXZIeTlPMW9oUThjUzh3NURNVjZ6c0ljb3IzRng3UDRRWkJiZWVXY1dlc2tkb2FTc3Q4U0JLbjJCVzN6eXR1U1Jqa2F1R1VwTzRvTzF0czBIUEg3OFY5NjB3b0RzT3ltelR2b0drUQ?oc=5",
+    "at": "2026-12-31T14:40"
+   },
+   {
+    "t": "UltraTech Cement closed up 2.39% on the Indian stock market",
+    "src": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FZ2U1NGxEMGJMVzZLMVNDUU5vOWhXY0RpM2ExMnlPWDV6VGxzYXI2Z0UtQzYxR0s2Q1d2QmN5emxYa0J1MDZhMjBrU21vMG9KNm5ROUoyZENRdjBRRTVSNGF3?oc=5",
+    "at": "2026-12-31T08:41"
+   },
+   {
+    "t": "Action(s) taken or orders passed (sub-para 20)",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_2210_WebXMLFile_20261231_145739173.xml",
+    "at": "2026-12-31T14:57"
+   },
+   {
+    "t": "order passed by Joint Commissioner CGST & Central Excise, Ujjain Commissionerate, Madhya Pradesh",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf",
+    "at": "2026-12-31T14:38"
    }
   ]
  },
@@ -269,7 +336,7 @@
    "buzz": 20,
    "event": 11
   },
-  "news_n": 33,
+  "news_n": 25,
   "news_usual": 0.5,
   "record": "biggest one-day fall in its price history",
   "links": [
@@ -595,7 +662,7 @@
    "event": 11
   },
   "news_n": 6,
-  "news_usual": 0.7,
+  "news_usual": 0.5,
   "record": "",
   "links": [
    {
@@ -736,7 +803,7 @@
    "event": 5
   },
   "news_n": 8,
-  "news_usual": 1.9,
+  "news_usual": 1.8,
   "record": "",
   "links": [
    {
