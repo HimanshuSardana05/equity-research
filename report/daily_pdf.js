@@ -24,6 +24,17 @@ function library(url) {
   return fs.readFileSync(f);
 }
 
+// the same pictures in fewer bytes: about 8% smaller with every pixel unchanged, so the PDF fits the mail connector's limit
+function pack(jpgs) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "jpg-")), lib = path.join(os.tmpdir(), "py-mozjpeg-1.3.3");
+  try {
+    if (!fs.existsSync(lib)) execFileSync("python3", ["-m", "pip", "install", "-q", "--no-deps", "--target", lib, "mozjpeg-lossless-optimization==1.3.3"], { stdio: "ignore" });
+    jpgs.forEach((b, i) => fs.writeFileSync(path.join(dir, i + ".jpg"), b));
+    execFileSync("python3", ["-c", "import sys,glob,mozjpeg_lossless_optimization as m\nfor f in glob.glob(sys.argv[1]+'/*.jpg'):\n d=open(f,'rb').read();o=m.optimize(d);open(f,'wb').write(o)", dir], { env: { ...process.env, PYTHONPATH: lib } });
+    return jpgs.map((b, i) => fs.readFileSync(path.join(dir, i + ".jpg")));
+  } catch (e) { console.error("charts not packed: " + e.message); return jpgs } finally { fs.rmSync(dir, { recursive: true, force: true }) }
+}
+
 // runs in the page: which charts go in, in order, with the words under each
 async function plan(MAX) {
   const [R, SP, B, LV] = await Promise.all(["ranges", "surprises", "best", "levels/levels"].map(f => getJSON(`data/${f}.json`)));
@@ -122,10 +133,10 @@ function html(P, shots) {
     const shots = [], bare = [];
     for (const x of P.out) {
       const d = await page.evaluate(draw, x); if (!d.zones && !d.swings) bare.push(x.sym); if (d.bars !== P.as_of) errs.push(`${x.sym} ends on ${d.bars}`);
-      shots.push("data:image/jpeg;base64," + (await page.locator("#rp").screenshot({ type: "jpeg", quality: +opt("--quality", 82) })).toString("base64"));
+      shots.push(await page.locator("#rp").screenshot({ type: "jpeg", quality: +opt("--quality", 82) }));
     }
     if (errs.length) console.error("page errors: " + [...new Set(errs)].join("; "));
-    const pdf = await br.newPage(); await pdf.setContent(html(P, shots), { waitUntil: "load" });
+    const pdf = await br.newPage(); await pdf.setContent(html(P, pack(shots).map(b => "data:image/jpeg;base64," + b.toString("base64"))), { waitUntil: "load" });
     fs.mkdirSync(path.dirname(path.resolve(OUT)), { recursive: true });
     await pdf.pdf({ path: OUT, preferCSSPageSize: true, printBackground: true });
     const syms = k => P.out.filter(x => x.part === k).map(x => `${x.sym} (${x.tag})`);
