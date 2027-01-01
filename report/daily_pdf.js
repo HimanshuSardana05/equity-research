@@ -2,9 +2,10 @@
    It opens the published site (branch "site") in a browser and uses the site's own drawing code, rules and data,
    so the charts always match the site and a new level of the trade logic shows up here without a change.
 
-   node report/daily_pdf.js OUT.pdf [--date YYYY-MM-DD] [--max-ranges 30] [--drop SYM,SYM]
+   node report/daily_pdf.js OUT.pdf [--date YYYY-MM-DD] [--max-ranges 30] [--drop SYM,SYM] [--quality 82]
    --date: stop with exit code 3 when the site's prices are not from that day (holiday, or the update has not finished).
    --drop: leave out the news line of these stocks (the headline search is by name, so read the printed news and drop wrong ones).
+   --quality: JPEG quality of the charts; lower makes a smaller file (the mail connector takes about 7.5 MB).
    Prints one line of JSON: as_of, pages and the symbols in each part. */
 "use strict";
 const { execFileSync } = require("child_process"), fs = require("fs"), os = require("os"), path = require("path");
@@ -121,7 +122,7 @@ function html(P, shots) {
     const shots = [], bare = [];
     for (const x of P.out) {
       const d = await page.evaluate(draw, x); if (!d.zones && !d.swings) bare.push(x.sym); if (d.bars !== P.as_of) errs.push(`${x.sym} ends on ${d.bars}`);
-      shots.push("data:image/jpeg;base64," + (await page.locator("#rp").screenshot({ type: "jpeg", quality: 82 })).toString("base64"));
+      shots.push("data:image/jpeg;base64," + (await page.locator("#rp").screenshot({ type: "jpeg", quality: +opt("--quality", 82) })).toString("base64"));
     }
     if (errs.length) console.error("page errors: " + [...new Set(errs)].join("; "));
     const pdf = await br.newPage(); await pdf.setContent(html(P, shots), { waitUntil: "load" });
