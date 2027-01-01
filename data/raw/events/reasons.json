@@ -58,6 +58,7 @@
  },
  "AARTIIND": {
   "2025-12-23": [],
+  "2025-12-30": [],
   "2026-01-23": [],
   "2026-01-30": [],
   "2026-02-03": [
@@ -408,7 +409,8 @@
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd3FxN2RrVGNvYlQ0VVViYktNUEMtejVVRHJiaGF6RHROSGl4VFExODdRYXd3YmFqWE9fZzR3VTJteUE2WG9MVDItMkdHUHpIVHlkd1ZqVzMxSnZCdzdfY0JVbmNOQkxwNjNLb19ndlFCRDI2XzFCMGZtNVFpYzdTRnVkeUQwV3B4RER3N090QUliT2lieThSVWlPYzAxQnFYbC1qU0dsSFZFSVZ0UTc2OE5ZS2JVcExFQjFOWEd5OWhvTnRCM0xMRHRXT2Z2MHdRX3dYTGRUSnUyc2JkRE9RR1930gHoAUFVX3lxTFBCUTNBYlVOTi12MEdfSWtlTHpoQTM2d0ZaVjBxOVdMZ0lmZVFfSFR0WUdseUV5Z1VmYk1CZEdIWC14TXFhZkgyZ2pMTk1zVHVxeW55MGdmZHZ1NGswRjB0N1NKWk8zaFhXQjVveVhXRE9nUmdSb1pkTGpxRU1SeVNsRW55SVBfQzdYZXdlZ1FfdUJBNVJEdDhndm5Ma0d6NU9JZHNDUVpTd2MtTG9yZjRmeHRqWGRkMTJnaDY3NmNtNFZsNmtHV3NtdW5UODFGdEVyb2ViOWJkbFRWMHJ0X0d6UFoxQk1IMkU?oc=5",
     "at": "2026-10-26T12:30"
    }
-  ]
+  ],
+  "2026-11-12": []
  },
  "ABSLAMC": {
   "2025-12-23": [],
@@ -690,6 +692,7 @@
  },
  "ADANIENSOL": {
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-01-23": [],
   "2026-01-27": [],
   "2026-02-03": [
@@ -1093,6 +1096,7 @@
   ]
  },
  "ADANIPOWER": {
+  "2025-12-30": [],
   "2026-01-01": [
    {
     "k": "news",
@@ -1337,6 +1341,16 @@
   ]
  },
  "AFCONS": {
+  "2025-12-30": [
+   {
+    "k": "news",
+    "ty": "approval",
+    "t": "Afcons Infrastructure Achieves First Tunnel Breakthrough in CIDCO Hetawane Water Project",
+    "src": "India Infoline",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUxkdlJESEQ4SWNlNHBIZjl4cEZVUnlCVXJmR1ZUc25CMl80enZiVkhBSXRjRVNHTC1qdTNZZnBRa3BvQVIwdVJjcDAySDkzY1RyZEZzUXFHaGVxdkt4cWs1VFhKRjV3R0dGX2pLQjhNWS1nLUV6c0d0VTF6ejU5T2J3bkhBRjhSeDVMREhLQ05FX2NDal8ta0ZjcGkyTHNpV0J1YVpPTVJWRmg2ZzU2Sjk0UWtSNm80MHRTdWhvLUNPRTBRRmlCLWdXRFFkUQ?oc=5",
+    "at": "2025-12-30T13:30"
+   }
+  ],
   "2026-02-26": [],
   "2026-03-13": [],
   "2026-04-13": [],
@@ -1428,14 +1442,6 @@
     "src": "Trade Brains",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSUZ5Q3dvNDRZZGQ5bm5XOXFMN25hVDhNM2g0TlRyU1RjTnM2VnJoRVRVVmJEYjdUNlZjbVdYN3VhT21WdXNVamxvR2wzQnR6TzJSR2tGcUJMZDBaTm1qY1NrRjVadWZZZk5zRERWWXNudXNHSG5zbzNRaWcxZElZaUtZb1R0NE1GLWF3SWN0eU5hZWdDS1lpZ3NNR2k3bEVIa284WlU2MHMtWlk5NXQtRS1iZktmaFN4LXdLZHZmeTJ6c1VTQmtsc0Y4SWswM0lFVHdYMThoQnNSSkU?oc=5",
     "at": "2026-11-02T13:30"
-   },
-   {
-    "k": "news",
-    "ty": "deal",
-    "t": "Affle 3i Acquires Perion Network for $420M to Boost AdTech",
-    "src": "Rediff MoneyWiz",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2RWZUY2YXI0T205Y0N4SG1aU3RzV1AwRGQ1aXNhUml4Z002SFc0aTdlbGVTTFRMclllRGEzYXdQMVppY3IxWjB3dlQ3RklJQ1hDSTVPMVR2RlJBWEdjdVZpN0lIbWMwVlhkbGJiYWUxdGlPZHBKNVFnSzZOaU9VU01ya2hKN0lxNElXRzdrSXhsYlkyaUNBT1Fyc1VTZmtVTFh3T05pWTdJT1Q1eGfSAbMBQVVfeXFMUEFseGw5TC1NUmNPVi1LUmk2c1QzaFlQSVJ3LTBWSk14LUFHem5OdGNHbk1LMllfVzVLTEVGUHIxb085NGROcVpXcHVrdGdUTThYaXJiUmlMMG1PcXFGWUl0cDJUMjNLOFdxcHlIUXVvSXQ1dGxDb1k0U1llbDUtUzNyLVJ0dTM4aTRnLTQzRmlRQ0dEMkdjRk1XNUN3RUFDaVBfalFoZFk4dWR1cTBhalM2LWM?oc=5",
-    "at": "2026-11-01T12:30"
    }
   ],
   "2026-12-21": [
@@ -1462,6 +1468,16 @@
     "src": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTh5ZmJGZWZFOG9KcDA4RVlfWF9mTnRYMWRXd2JjX0prUU5OYmdySnFOTkQ1R2YzVFNxbmVadlB4VVlsTWdzZGdoX0tLSzlHeHdrWkJQVHpQeF9yZjRBLWxUZUIwSThWWFpSSmlsYS1wczNIb3VWMUNVX0dKRURxUDctZGw0dFlYYndSdjIxVQ?oc=5",
     "at": "2026-12-20T20:14"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "k": "news",
+    "ty": "deal",
+    "t": "Affle 3i progresses with Perion Network acquisition",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWpIT3NBTkFDYnpXZEhsOWFJZHhLaS1kaHhZVk9BS05senNwU1BsNVpyQUJFVXZaUTdDUFNWR3JtNEJET2hBblVVYnVDeWJRX0dybGVjbW1NTXlqV1QtQklLVmhUTkxwUG52UlBiUU5VR1gzVHVxNkYzb2lETzYxOVVTSF9OYWdNaGhpNWxvVFptZw?oc=5",
+    "at": "2027-01-01T08:25"
    }
   ]
  },
@@ -1611,6 +1627,7 @@
   ]
  },
  "AMBER": {
+  "2025-12-30": [],
   "2026-02-02": [],
   "2026-02-09": [],
   "2026-02-10": [
@@ -2105,7 +2122,7 @@
     "t": "APAR Industries to Acquire 50% Stake in Belgium-Based Lessius NV, Strengthens European Presence",
     "src": "Wire & Cable India",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMb0h1M05hWkoxbkpkNzVkeC1wakFoZXU3MVV0T0ZyQmJlMHBSQW1NZHNfYl9vR0ZZdE5LTlB1d2Q1N24xem43RV84MmIxZjN2Ym96Qm0yV2RtRkxQYk1aOXlR?oc=5",
-    "at": "2026-12-17T09:52"
+    "at": "2026-12-17T13:30"
    },
    {
     "k": "news",
@@ -2222,6 +2239,7 @@
     "at": "2025-12-24T13:30"
    }
   ],
+  "2025-12-30": [],
   "2026-01-06": [],
   "2026-02-11": [
    {
@@ -2344,6 +2362,7 @@
   ]
  },
  "APTUS": {
+  "2025-12-30": [],
   "2026-02-04": [],
   "2026-02-06": [],
   "2026-02-25": [],
@@ -2442,6 +2461,7 @@
   ]
  },
  "ASHOKLEY": {
+  "2025-12-30": [],
   "2026-01-22": [
    {
     "k": "news",
@@ -3552,6 +3572,7 @@
   ]
  },
  "AXISBANK": {
+  "2025-12-30": [],
   "2026-01-14": [
    {
     "k": "news",
@@ -4258,6 +4279,7 @@
   ]
  },
  "BANKBARODA": {
+  "2025-12-30": [],
   "2026-02-02": [
    {
     "k": "news",
@@ -4374,6 +4396,7 @@
   ]
  },
  "BANKINDIA": {
+  "2025-12-30": [],
   "2026-01-14": [
    {
     "k": "news",
@@ -5180,6 +5203,32 @@
     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQT0JjaDZ0SnV5X3h2STI2RXY0bU9mcEVXdVAyTDhuSUJvVGdMTjA2ZWhVeHBMZnY2R1BWclRqME9WQjJuT3VRSEk1ZlNIbkJra0VWTXphbDFqTUdjMVRiMWRCOFZMZDBUTVdic0tGdHNsQXVhQXdqUFltOUZzOGdCSmRWT2hDZDBrREtyZXh1TWRZUlQybGc0NmJsa0E2akQtMzJ5Yng5Xzd4Sm4tR1FQVHdES01UWGx6TlJWRjZZdWdhdE1aVE85N3JtbXQxYlF4NWFBc0NCNWVQU3hIRHNTcGFyOHV5cElKdk15VHF6S3FVS1dRdFFldFV6RmNVU1gydUYya0pvdkJoUXJ5VmJ5cNIBlgJBVV95cUxNYVNlV1BCVFlmRDd4WEI0a0xIREliQXpsRUhoQ0VpSHF5a0pzYkhsR0E0UXprY2xxVW9OaGFtNHQ1czh6ajFSMllfTGVORWtHWTlmdVI4S05DLTkxU0hOR0NEd2dDMkFGRHpPNUpRekJ5VUlJZDRTaTJLOTUyRHVWaHBqbUlZNzJlVmZ3MXBqTjZGZTNIUVN0XzhROVBYYjl4bzJ5Z0lDSHlSRm1pQktnWm83OFh2LXRxbnNwT0x2c250MDNXdkVvQ2tuTUE0cVlQb1Vad0lCNVVpT2czaTFMbWhYV0UzemFoSDlJWUJsX0pORHVRaVN0b3EtanpnMFZ4dlJBRVIxQ3NESGM3NXBjV1AyODBDUQ?oc=5",
     "at": "2026-12-22T12:39"
    }
+  ],
+  "2027-01-01": [
+   {
+    "k": "news",
+    "ty": "results",
+    "t": "Coal India subsidiary Bharat Coking shares jump over 5% after strong Q3 business update",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1VoNTloS2VzUFZxaG5Sd2tCeUpwclpSTFVQbl9nYkpObURnRlFCWXB2SkhCRmpwMVhSMUhZVHdTWTRPN3pVVm4tbmZwYi1lbGJOWG5RWVVDbTZ4WkpvM2E5ZHc5N1E1WmJpd0JzLXJXMVVpbnlqMWQwMDJHbmJ4MVBsbVljY3lld2k0by1pUUM0VUd5Z0c5RUJXcTc0ZktBSnV3dG5RYU5JQ29mbUtPbm9sMUpiZ1pWWGVMbTUydlRTTHVTdVFCbWVHbWRBb3EtbTEzMzhBemE0RkdOZEdLSEtzeWR0SUl0dkFEak9Zb2lMZ9IB9wFBVV95cUxPT2lUUWl4NlYzMnNlQVI1YV95X3FRV3pEVG5DSE94MTllb04yNE1WM2RzalBoOFFMVDBjeTktT3RyQ0QzcnQyellrazJxM21TZUpRZnV3em1TeU83enRJOElmRElRS2FqVUphWFZGMlhzc0pBcHZNSFVRTFJoYmhrLXRLYVVuMWNrcktXNmdCUjlYMGpTMDRzTDVFNklBUTk0VU5wcGNqRnNqLUQwUi03dmlhTWwzcmtkRVF4TmVRMFFkb0hjQXBGZW5NMkFQb2xiMHZuZzlNX1hpZWFBZmpNb1cyaDZhSC1qaUFRdDVUY1Iwd2lLYjdZ?oc=5",
+    "at": "2027-01-01T14:33"
+   },
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Here’s why Bharat Coking Coal shares jumped up to 12% on Friday",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFQYUFibzdNUkJFUVY1a2hpMUdmS2tnSHZVZVVwUU95Nno2Q3pPQkhmT2V1bnR3Y1JZeldNTnJEenZxTDNNTjF2WXFLYUQ1dUIxbXY2UXhQaUx5X3cwMUs0dUtpWkxEU09PSmpoQmFOMkNWMkJyb0ZiNDRLZC1iMEZaQWdldDE5aXdrdm92VzZGN01HRFg4OThDOXJUY0xua21iMFp4NVJzd0I5cm80OUVsaG01Y1RNQWfSAb8BQVVfeXFMTU5UZ0QzOV9nbVRCVE8wNG85ajJNdEExVWd1UUtFMEZJXzBCNk1OWXBEYlZxcThnRGJ1S3Fna3prbnVULTljTkJLYkZiZGdMQk5rTFdwczVoOFlNLTdnQ1JJTDMtdnJJTE5EUk91UGtEcWdxRjNSSGt1ODdXbmNCQ29JMlMyS3lpdlpOZjdEZ0dLWWdiV1VjdjZwbENuV1BFclluRE5oOWxRdWZ1Y282Q19Dc0psZ3lFbkItRFlNVUk?oc=5",
+    "at": "2027-01-01T15:43"
+   },
+   {
+    "k": "filing",
+    "ty": "exit",
+    "t": "Change in Management",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/BCCL_01012027122408_SMP_Change_Announcement.pdf",
+    "at": "2027-01-01T12:25"
+   }
   ]
  },
  "BHARATFORG": {
@@ -5400,6 +5449,7 @@
   ]
  },
  "BHARTIHEXA": {
+  "2025-12-30": [],
   "2026-01-28": [],
   "2026-02-06": [],
   "2026-04-01": [],
@@ -5567,14 +5617,6 @@
    }
   ],
   "2026-12-30": [
-   {
-    "k": "news",
-    "ty": "results",
-    "t": "BHEL Shares Tank 13% On Weak March Quarter Earnings",
-    "src": "NDTV Profit",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZk1IOFZHeXV3VzJZcVJHa0YwMlp4OTdyc0p1N1A4MTlZVmhIOG84TlJXMUZQOFpZc3BYSkNLWFF2cmtwV3dReks0YTlWUDNkM09EVFFjSklJdGZNRGY1RjZiVC1ySl8yTFptYUExTlVTVk01aVF1QWowVG14NDRrc2tDbW1SS3NKTi1naDNPTjZuZE1kN29vY25zVmQtOXhaaHhmX053?oc=5",
-    "at": "2026-12-30T23:04"
-   },
    {
     "k": "news",
     "ty": "other",
@@ -5938,18 +5980,18 @@
    {
     "k": "news",
     "ty": "capital",
-    "t": "Bosch shares rally 12% after stock split, bonus issue come into effect for appliance maker",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUzNxVnFsSldNMnltSTFJNGxVaTlkeFlBb19qQjJwUDhiUGRobjQ3YlhlSy1zeHBvQU5TakJNMWFFM25DdEkweEJSY2RnVmZuVXpLTTZVMkZ5bzlZdFJRanRxU1E1Ym1QU2d2LTJVNjlNYUUza0h3Rmw0aEh2NmF1ejZ1OWdCa3R2dGdhQV9adWhnUVFmWkthQVhUdkJsU0xEYnVTcmFldFNVRTZaMHd4eTZRcG1EUVF0UzF0SGNPNElxcS1CQlNJYXVwLV9vRnRaY1pQLThYRFNFSVIyWlFvWkJ2RHd4alpFQ0FXUjUzdjN3LTlo0gH6AUFVX3lxTE1MajJxRmdNaTNjNkh1S251WmRDMFlXZ3hfX1BTY0ZPSFo1VWhwN3hOMDQ4bDdnWFNPTDJRa3FzRVNGVzc4aFlrckV6T3Jjbmg5Vm9CTDNaMDZLV2pFV3hHbUdPbzJGOUh3a1FMS3MtdVVaTmdSYXRQUHVMaDl3UEJvR2NPOC1sQWlIeHl5T21ZWTExaFhXRkpfTG43N0JCY3JDMHRBY0NLamRURHBGbFZEUDZhcDZpeXBGYWdhb0VEb0tuY0xsVi1Ha21zcEdJWFUtX1lnbGw1a3BFWDdOTmhkd3dtQlVUVG9yb25VYVJ2M19EV28ybmRyaEE?oc=5",
-    "at": "2026-12-23T13:30"
-   },
-   {
-    "k": "news",
-    "ty": "capital",
     "t": "Why did Bosch shares rally 14% intraday after a 95% technical correction? Impact of bonus issue, stock split explained",
     "src": "Dailyhunt",
     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMFdzSHVJVWlXeHhlcnAtY2x5SFhyZGlUZUVFOXA5Sm10OFJXd0M1NGFDeDM4MlZjdTJOYmI5cElVS21pbmpHeW5YQWhScUdhaFUxTExnVDV5MWtqVWp1c2k4Q2Z1TjZDWkIySjlhZmVpNFM2V2FKdjhlZnRCWE9lWFBtTVZRbDNYMHcwOWJEZ0JEckd3MElyUDdYUk9SNmpIV01uMUpucW5Ham00SlYyZXB0Zms1LUx5d25tUW1kcEVfZTJ3djJ0QlhXNHRZMWN6dUp5UDg3MTlua0hCVUVrNF96eUJsaVJ0Zks4MGpwY0p5WC1jSUF1bHh4UWNrMm1sSFJweFpHbE9NYldvXzB4SVBjWmFiRmxaOW9SWlJ6OTY?oc=5",
     "at": "2026-12-23T15:37"
+   },
+   {
+    "k": "news",
+    "ty": "capital",
+    "t": "Bosch Shares Rise After 3:1 Bonus and 1:5 Stock Split Adjustment; Here’s What Investors Should Know",
+    "src": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUG9UQU1qYjUyTlhKd3JCbl9ScTVkZlhRXzNYX0F5c1Zva3Mwb1lVRnBKWmZXc1phNE41ZHBMUUxNZkhMT3ZFQ2c0QUpBeUlCMW5ReHdDc1VZclpueVlJNHRaWXN5Ry04UnE0Smowc1o1aEpjMHp1RHphanhUNXpHcWlKaDlMLVhSMTRvc1hhTXZLbHFDUW1zQy12Q1VFdC1qbHBfZ3NUYl9CS1ZxMzQ1SnJWcm1SMHkwU0xtU2hZeGE3MHdJcTdsYXQxSmxFQU9kcWc?oc=5",
+    "at": "2026-12-23T13:30"
    }
   ],
   "2026-12-24": [
@@ -5967,7 +6009,7 @@
     "t": "Bosch shares tumble 8% as investors book profits after stock split, bonus-led rally",
     "src": "The Economic Times",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcHhKc0dBTXduOFRXN2lfYzh2bGJiRW1YMkJlMk54NFhoRkdaSjlTNm9xX1J3cTR2XzFGMm55OHItY2MzWTVQeERVRGdvLVpVdVlmeHlDcUFaX3ZOX2RIbmNKekhTa0h0Mm56TU9GaE4wMmxGU2xXUTJpWS1xTW5aQl9HdlUwMmFQQzRUX2VaSWFQbHFIRzVYTjhNRENOX1BWb3l2dUxsRDFLZ1d1eXJqZFRuZ1NGWmw3ZGhLNE1SaHBTUm9DOFZ3emJ6ZkJSWDNtemtnLUs0MzBWNEVFZXN4VXBfbGZvQy16VWxZ0gHwAUFVX3lxTE5mRVlVSWNPMW1uWE1qaWZ2NGUyWk5EdU1RVTN5LUdickE1OE9wdW9ZcnAtWXVOSnVqZzJHTW9zU29ocVhyR0ZVaTdHTG1YaTNEWXJMZkd5WW1ZMjU1bmhlYzI4amZXR2JjdW5TNExkdExlb0g2WGhtdDdQV1A3VVJNSkxJVDJsdkN4X1NTNjJwbFBKOUpGeThTMlpuREFlc3FzTzRYS1J5WTBBcU56TzZ5aDFBSUFYUGpaUVJvYXR4TnJNa3M3TlA5QjBBTlNRZmxtdmtScFJJaG1XNHBIZE5VWE1LUXZmVzZnbGN0U2duVw?oc=5",
-    "at": "2026-12-24T10:38"
+    "at": "2026-12-24T13:30"
    },
    {
     "k": "news",
@@ -6338,6 +6380,7 @@
  "BSOFT": {
   "2025-12-22": [],
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-01-07": [],
   "2026-01-29": [],
   "2026-02-05": [],
@@ -6412,6 +6455,7 @@
   ]
  },
  "CANBK": {
+  "2025-12-30": [],
   "2026-01-29": [
    {
     "k": "news",
@@ -6603,10 +6647,10 @@
    {
     "k": "news",
     "ty": "rating",
-    "t": "Canara HSBC Life Insurance appoints Indu Swaroop as CFO, effective Nov 25",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWV9FUzNWVjdkTDJXa3RZNFB6ZVlUWm1NOWxSaGZxa0o3RXVFOXc5bVRNMXhsLVlYOUMzU3lfZzZvc2ZGTHRRRFhpQ0xhZ2RpQW5kUU1na2xOR1JXbGo2WEVIMWt5WlVWVzJIY0h0RnhZUXQ1X25NTmZPdnNlYzdUOGV0TUF0RlR6ZFpFY3lGdGxLdEJ2cURJcUhubV9hRWpVcU1XSzBlTDJGUEZiYzF4U085MDgyTEVMcnhmUHVpd1cyUmpvLWFxNDlGZEtaRE9ReDdROUZhdzPSAd4BQVVfeXFMUGFOVkZUVXZjUm9Cam5SWlJLTVllZVZaZ1Z1Nnk4STBqQzBDcEVzczVucGxnWVYzTHp6TUlXM1JMYnNDb3YxWEgwNVFCZmJ6U05Jbnp0QmdXejk0UkplWmJHVWxSWGtueU1XTUluSzhYWEt3ZEs3NTNxWTZZZzk0SGJaZXJYc3RSY3ZvTEVBUjJQdGlxLVJGcFFhcDVQTzhoYUJLQ1M2em8ycFlxemZOLW1FXzI4eXlvRHo0TlFMSURNYkFlY19RZnpxdG5SOVRmN3Rnc3BqbkhhYVVVWUlB?oc=5",
-    "at": "2026-11-12T14:25"
+    "t": "Canara HSBC Life appoints Indu Swaroop as CFO effective Nov 25",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWVDSi1aLTZHaEppQnZxTTZIbk5NczYyQ0NxTk81a0NDbDkycThFcU9jX3A5TkZGVEpCNXRWOW5yOU5paDFpakVkZTZqQmF6bmJxWmFlV3NJRlhYTTlSRWMtMmxOcmk0X1FtRU5xQks1NnF0RXNMeXlNVXFjV1UxYkRMM09haEVkTTFLbWxnbkx5aWFWaDdWNFJQYW02ZzNLODBnZkRDc1FsN0I4QmhlbXlGSUl5Y1k?oc=5",
+    "at": "2026-11-12T17:07"
    }
   ],
   "2026-11-25": [
@@ -6923,6 +6967,7 @@
   "2026-12-03": []
  },
  "CDSL": {
+  "2025-12-30": [],
   "2026-02-02": [],
   "2026-02-03": [],
   "2026-05-04": [
@@ -6966,6 +7011,7 @@
   ]
  },
  "CEATLTD": {
+  "2025-12-30": [],
   "2026-01-19": [],
   "2026-01-21": [],
   "2026-01-22": [],
@@ -7390,6 +7436,7 @@
  },
  "CHOICEIN": {
   "2025-12-23": [],
+  "2025-12-30": [],
   "2026-01-29": [],
   "2026-02-03": [],
   "2026-02-18": [],
@@ -7692,6 +7739,7 @@
  },
  "CLEAN": {
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-02-02": [
    {
     "k": "news",
@@ -8658,6 +8706,7 @@
  },
  "CREDITACC": {
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-01-21": [],
   "2026-01-22": [
    {
@@ -8728,6 +8777,7 @@
  "CRISIL": {
   "2025-12-22": [],
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-01-06": [],
   "2026-01-21": [],
   "2026-02-13": [
@@ -8788,6 +8838,7 @@
   "2026-12-17": []
  },
  "CROMPTON": {
+  "2025-12-30": [],
   "2026-01-05": [
    {
     "k": "news",
@@ -9267,27 +9318,27 @@
   "2026-12-30": [
    {
     "k": "news",
-    "ty": "results",
-    "t": "Cupid Shares Plunge 20% Following Disappointing Quarterly Results",
-    "src": "FlipItMoney",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUl9WNDNsT0Z1WGZtOGdWZ3Y2VTE5aTZYOUVqTmswNVF1LWYxZ3N6bVZvZkY1NlhKcU5HLTh3cXM3N2RsRUZnNTR2ZVF1bi1SRFUtSVJJbXNSb3pCckFIb0RLdGg0T0JfRUcxb0xFaUNBVGJlQ2JqVHdON180RkdYc3FqeldpSE9qZXdBR29oaDNXaTRpT2c?oc=5",
-    "at": "2026-12-30T13:12"
+    "ty": "other",
+    "t": "Why Cupid shares crashed 26% after their F&O debut",
+    "src": "Mathrubhumi English",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUzVwbEROYnBVTG5BM1V4OXB4MldLeXlVY0tJdjdFb0U2Z2V3YmRnaGY3N1M5N1dSNlo2amo2ay1SNW04SnV6aXlmSkl2bkd6MkdaVnRtZWNXMGdMMzZMSVpjcEZDTXFSODJSalFweExEWUFvbGxkZUVDRE5wT0ZkTFpyZE4wbVY1QmNSaG9nZ05FcUx5dlNhM2xUU2YxS0hHb0wzdzNUV29MbUNGS2xhdjlQWFdBQy1yZUJEWHlXbVBhSTTSAcgBQVVfeXFMUDgtMTFuNEM0RV9xRk5BS3cxWDEtQU1fRW04YkJxZ1pMRC0xOWc4Z2N0NkZoOF9zMzFxdFJsVUlyRktkZmpxa196OGJBV09HaVVOU3NEbjN0UGZOdFpkbU5MT1U2OWJJOUJjUmlheXVGRlVDRWQyeVpGcGdidFJkVVZ5R3lLRGNYMld5SHV4MmExRy1sU09MQ0hydjJxWGZZQURzS1EtdUExTVhCVlAyY2J3cWVSdjlVT2tfeFJ6UGtHS2pmWHQ4QXE?oc=5",
+    "at": "2026-12-30T15:41"
    },
    {
     "k": "news",
     "ty": "other",
-    "t": "Cupid share crash: Should you buy the dip after multibagger plunges 26%? Why technical indicators scream m",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTEsybWhjYXhfLVFpRW10MWxBTDBGLWZ5VUJ0X3FVbFZKRHBlTTlRWTlJR0ROX1lCdVRRLUR4eG1qdlFRS1ZUM0NBcWgxRW9hV3FJd0ZxQTU3NkFCV0xOVmo3ZTdjVmc2QzNnUmFIeGtKYlFKVkdJbmZNWWlSU1Z6RW9uNkdiTTNsTExWZkFLZkFnRHp0c3JTTGlha1AwMVE3V1FENXRMTTcxWG4wRmFKWUlZZnZsc0FzM3BnZ1NIVDdTcDV3V2poSkUtenpHdkZTOHlQQ0xPeGZvVTNmUFpPRU84YkpmVjREUjA4Wk9TR3dDOHkzamROdWpGcl9qYkR4UEwtWWhOSW5xS015YVZjdVhpSGlaVGlfcTUw0gGgAkFVX3lxTE9pWW9aZG9rWFdfbkc0QWxoMmNGemdORWhVVThaanFVR1U0RVc0UkxkQUtqX3VfT1ZWWnM5dzVmcGZHVktCazlHV3dRaDhGNW1UVnpBdjctLWl4b2JldUtIZlBIMHdSLXZKaGRxRHZZTHNrMDZKRzMxTnlpQUhjTWRNMnhOZnJqYmJNRm5POXdhV1o0TjdjRG16dEc0bng3MFJHLU9zdXF4XzdkR210bnFsTzEwa2tRR210bTN4bjVnaDVnMjMtS2ltVE1Lam9GbjN6OU1PeGZ5MVVDVm9fLVhQaXNNaVplUlpUdDd0Sy1KX0xJSjRnaVJUYXgxcG5TNjRoR2I2R2Vtc1RXWmRXOTdHOWQwNk02WFBSbURKd0w0Uw?oc=5",
-    "at": "2026-12-30T13:48"
+    "t": "Cupid Shares Crash 28% as F&O Debut Triggers Heavy Selling",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFdGd3MxcWVWWkNueGtXRWdKcm5xRFhlTUYzQjd5NVVJMlpxLVVVaWc5V2JFTGhocExLZ2Y1OFV5T0ZEMHpnVDh6eUR4Zks4cEVPQ3JpcmJQX2Z0SThtcmJxV2dlcVVzNHV1em5ISDVMejIxNXNXUGhfcUxXOFh0NWZJNkNjWjExNlF3ck9Pcw?oc=5",
+    "at": "2026-12-30T14:17"
    },
    {
     "k": "news",
     "ty": "other",
-    "t": "Cupid shares crash 26% on F&O debut",
-    "src": "NewsBytes",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRXgtZjRQUG5MYmcyMmdoZ21QRm1OZ0J4Nl9xNWgyMXB5REx1d0xzeUdWaGlLR0lSc3JTbDRtamo0S1p6OEJXZ3NEQkkxR2tmcEtTUWp2R25ZeGU1czQwbzI3UzlTbm9VYTNlekFfYTF1Z1VCSHV0NFdDajE1d1VCNm8yMUlfZXJfdnJ3?oc=5",
-    "at": "2026-12-30T13:00"
+    "t": "Cupid Share Price Falls 20% on NSE F&O Debut; Why Are Shares Tanking Today?",
+    "src": "APAC Media",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2RacmRjTmhOWVFxc2hyM1ZMRjBNLXl5OXY2Y0J1TXVwYmxaa0VPcW8zN1pmck5UWFJyTnB0QVh4TWdCZmFjbUd4OS1obzhoblc3QWRKUWtEZTNQWEZFbGNRQ0VqNkRtVllBak1vTkpHQkZrRnlQUUNnRUJpNmsyWlh2ZkZtT3lZ?oc=5",
+    "at": "2026-12-30T17:51"
    }
   ],
   "2026-12-31": [
@@ -9440,6 +9491,7 @@
   ]
  },
  "DABUR": {
+  "2025-12-30": [],
   "2026-01-02": [],
   "2026-01-21": [],
   "2026-01-30": [
@@ -9719,6 +9771,7 @@
  },
  "DEEPAKFERT": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2025-12-31": [],
   "2026-01-29": [],
   "2026-01-30": [],
@@ -9845,6 +9898,32 @@
     "src": "NDTV Profit",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVHUzbkVsS0t0Y3o3eVJ6NEJTa09kR0RUZ0lVNVo0NEJqbWNoRVVSN2xRaU5KVlVWZFB2NWNvRmkzdjFycDdKdU1zNkd3ZzczNTRUZjBKYkNBdmJvZzhsR3BrM0FDTzJ3SzhRaW9uM3JiNnRSQUp0WkFXb1ZxbkVvMVZ2LURndDBfMUtNZEtNOTJvZ0RMeUc0UFRsck5QYkdnTmxTckQ3YzltOFpFbkV6dVJvd0k2XzZkMTA4NUNRSExUaklPcW9rSlk5akRuU2Q5YkHSAdoBQVVfeXFMTU5SbEJVRXN0M0tOMHBzSFRMNFlSWDFuN1ZrVUZ0N3dxQVhELXVuZThzRG9QUEtIZ1BhaXc3MGtBSDlqR0h2WG1kQ25fVU45N0xqSGw3UDBSQzNObGM4Z0pXYU9UcWZqNXB2WF85VjlxaVBqZ2FuLS1UazBCNVNZb0tDZklpemtMUkx5cTVjaEc5emcyOE5BYkxLc3BPdmZpVGhmY1BiaGxrLVBCYjZoS1dZYzF1MWszc2pmRGNQMTBpWVFIamdiQTIwa0ZqVlNHUHBRYmZyUjA3MEE?oc=5",
     "at": "2026-11-02T13:30"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns;...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMWM5blFLUENjUHJQVll3eEl4TjBNejhMZmg2RHc0dVd2bU9FMEpUdTNQZzZWdThibFlhcGtGZ1EtcEpQQ05mdDhsWWRZZ0lSbUNnWlBSMksxTEFzdG5jaDJlQ3IyMm03RUJsNG5iYm1wT3drSkw3QW9Cd3QwQ194WkhTa01KSHhwaGxGWEtHUjd1YWVvNF9FSUY3VVByanYwUFd0YjB5eXVJdFpXYlJ1V3NTT1NueElSWHExcnNjLTN2ejZYQ2o0czZRa3JKdVJUTXhESjNfR3JpSU5vMjJFSkJUNE1rOEtOZHFQME12ZE1RdzYwRFVzR1hUUktNR1FCSnBJ0gGIAkFVX3lxTE52dzB1dDhXNVJiUDRNb3pKQmo3Sm9qWGItYnllRzlWYXhMT3JUWVlvQ0JxbkNUdktPV1hBVmk4TWUtRTVzYkRxbFh4VEFNZ296SWNsbFdnYXZHUTRUdHpLSGp2UE5Nb3haS1ZoM0hoNEVCWUZpMGQ1eEtkUVoyc3h4X3JyNzczRVZTY0lnTjNMYndPd2VldnZaSk5HY2NVaWRvVzhKZlRvSWZ2MmNzdTdhTGVObkVpSzRQMnQ4QmlvRnNpb1NaWW5wdnJFcUtRNVpnOXBadHdtOElEVjBOUHVwNTFTLW1fRlZ1M1dpaEx3cHJTWkdmQjk3N0NPX2Y5MW1aTnphaF9EUA?oc=5",
+    "at": "2027-01-01T11:14"
+   },
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Swiggy shares slide over 8%, Delhivery falls 7%; what's dragging these stocks?",
+    "src": "Zee Business",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0oxVEpic3Z1TnBkS1pfQkZoRy1saUI4dlZGSE1jMXZ0eHdTQ05VdzhTbVpUbDU3ekpDMjltN0pJVlhxNVZ2d2NXY3RtZExlOVJIWGhkUkNlN3o3OHNveHJXaFZoaXFVaEFLZzZ1UF9EeDc1LWtiOU9DTmk5TXpqUWhoS25HVmh3Mi1VOEhoNlZnbEtIeDRrdVB5V3J4RDhSZGhzQ0x4bnlaNGlEYk9tZHNISS1SNVVUWFpVaVV3UQ?oc=5",
+    "at": "2027-01-01T15:13"
+   },
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Delhivery Shares Fall Over 6% to Day’s Low of Rs 438",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTdqSThwQUlYY0FRYjBPUGZDMTVpNm42UTBfSlc4SEY0c21wLUZzeUxIZGJXXzRJUmxmN1gwUXBRdk5VTWkzd0pDTTNDblhyTmRIYVdGbE1lT3ZaLVdlZ0M1QXV5ZXNFOTRBNlBab1NPSVVTQk9JYnhGbm1SX3J2MTRsM3libWs?oc=5",
+    "at": "2027-01-01T11:42"
    }
   ]
  },
@@ -10597,10 +10676,37 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN21KNmJoLVNDaTBMM2pBS2lZZFNRMktzMUpUTlNNZzNxZWJTV1QycWV6UmVpQjNQRUlCeDZtZ3lxYXlHNmV4LUR2eVNEQXhDYXZNbTh1RkFLM0gzSG40clZqMGhkdzhVTUY0Q1BWck94R3EzdmJkSjg4S3J2Z1VDV0xHamZBbVE1TkMyMzRQUzM3TFpJYjJhWXRmTUlxbU5kV0dpcTVkRzBkaWtaNDBfcVYyU0ZlN2gzSW5lZ2l4RkloMVRuOXZ2OFNHdHI3WU9pMVpORThYOURBaTNnMG1IZG9rNVlqalU20gHuAUFVX3lxTFAzcVVIdzFRWWlLX3hDNjRyZjJ3b3VxR3NWQVJtNE1LaEJ1VGNDdWFQVzFvb21DNklmV2xhZTN1V1FxVFlDYjVwLTQ4U1NyUVNzaGgzaWVEalZRY2NMdVZvY1BYb092dFJDdW1oQmk2OVBGZlNXNl8wU3JpS1U0aTBqU1ZtV1R6dFZWcEYwMC1Bd0xJWVQ4TDdVZFV0SU8yZkkyeF9LX0d5anM2RHdHUUFoSmtWczBYNloyRFpkWUE2ZnhDRHdXOTJFTUZ0SnNlVGlnUnZsQVVEQmw5RnpvUHVWV1RfazF6R0VNWGpsYlE?oc=5",
     "at": "2026-11-19T13:30"
    }
+  ],
+  "2027-01-01": [
+   {
+    "k": "news",
+    "ty": "results",
+    "t": "Eicher Motors shares rise 5% to hit record high on Royal Enfield's best ever monthly sales",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOGFtMXU4emxfSFpzMXRvcDR4ME5RdkN0azFFb0RrNHJobnZieVltYnYzSHlXdndSSkU0WnNxMFNGeFRKM3lPUWhFdGdVaUxISjZtOU1waU9iT3lCN0hoZ2gxYXpEaUxfNDFkSVVISFdPNGd1LWtaQXR3enJJYlpkc1B3b3l4czVPNGI3RXoxeUg2Nzl3WWFhTFh6VjMwcTNFSm9BUjJLdHhkaHQzTm9pbnpXZUhvNElVZEJmdmx4eHA5LVFTVjdKSXl2RWJtZU5kZkM2SHc3SUxTemJzSnFLd1ZPNTdfRFk0Y29VeC1KQjZmcXVLVVk3Y9IB_gFBVV95cUxOdktNVDl0WXYyNXA5V0VHV0swNjVET2JNUXJLaXcyY1hXODVkUlNQZVdkT19TN21wdG9KU05LaWYxeWVMeWwxLUZXcGFvSmt5OUtGQ0FUOWQ4WDR6bDdpT0N5WENiaUtRaEFyRFpMdkZMNmU3b1lYUUdlaEdHWkZTSlljSW5LUmFxZGxFRWNWSkU5aXhkRjIyRXNYME9zUEhweW1XdFBUR3k5Yzg4aG9WcDYzZ0xDTWN1RHlvbFJidmZKZ0pIY3ZrRUJ5ZTMwanlOMk0zWkwxczhRaWdQR2N6NGpGNHUzTTU0NEphRzdDNFBTd0YzOFZ4SGVqb2dCUQ?oc=5",
+    "at": "2027-01-01T13:46"
+   },
+   {
+    "k": "news",
+    "ty": "rating",
+    "t": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWUFSNXFkdmdSYVFtck5rbUxkX05xSVlGNXd2OUVNV2dOUXN2bHNMYTVna1Q5dlJfcGRtRUFWajZXenhTY05vMDNVTjE0TlZHdUxRLWczMHFXcFphWFZmb0hDX3RFWWZ6bTJDWC1mWGJGZ0VQUjhuX2FuOUJlenI5M3VYMi0tbTZzUTFmRUctaXZnUlhWWEtNYjNBQnF0QkFRR0l5MGFleUJRX29nekY3cWYzeWhBSEM3ZkNvanJPcTN2VER2b1RmU1pzU0RpdWMweTRudHllYjJiSzdBMzBMOTY0TU5TdGJvUEtnU2hpeVc5NDdRNE9tSTFR0gH_AUFVX3lxTE5UQlZVQjJYUlVnZ0xJekVOeG1jN2pEUDI5SUNFZVBkU0pIbWRhRVFjWXpEMDlmVlRJNFdXSVN1R0NMeWE3Z0JvUHd1ck1XVGxYcEdMZzNmRzVrd29PdFpwNC01X1ViaHM4cERVRFE0dTVQT2pDUmdPNU83OHI5dm9mMm1saHNoQ3B1OG1PN0FFOXhCVk1kbVY5VHhBdERXNkFJelBFT2ZWLVRNU1ExOUpqdmRjMEpfakpPQnJCN2lLUGdHM3RxZVU3Njc5RVRhS244ckFwNnlMTmpFLWs2Y3NYWnR1eEZQeWE4dTZTajRwaml4QVpCcUFLMWFscktNYw?oc=5",
+    "at": "2027-01-01T12:26"
+   },
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Eicher Motors shares climb 4% as motorcycle sales jump 46%, international business grows 24% YoY",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd09JRFVNS3J2MkxDSE8xcm02cG1TZVo2NjAwR0dJT2oxeWt4TVM0MFBrd1UzM0tZR19RUkVDVUVsdVpiME1OZTRvUjRRa0FUdU1udEtEYm8tOGNHM0Z0R2h1NmFEZGZUU2RmbGJ0cjZ1OFE2X09JMDdtOTBoYWNoT2RNdXc2Y0Rpc0x0b2o5YW9XNUlqR3B6ZE9jdndIUzVzME9VM2Nuci1oWTc4QWNBNlVVUHBEWFVUNndEckNwd1BEYmc1ME1nZkdid1hwS01xeXFEN244VnlqRTRKRHkyZXRMbGRzZ3BmTGpabUlJZ29mUmFzRnNScU1B0gH_AUFVX3lxTE1iU1FjaUl0MjhyY0EtbzNRZFJoSnMtaGNoLThTVzdvVC1TVDcwQUhOMldtUU1lcnlQNGRKNWFYVDVmeEIzbVRpR0NMMl9NVjg5eWFrQk5zSVdBcTNvWC1Dc0ZfLTk1Y1MwTVVvNFFiY3BoZ2xvUTZfM09oaXMwWW5wZFp3TFNkN2FYZ1NfbE5nUktFVms5Vmp4MEh3UmtCeHM4MTEyTHYtUGo1VEE0QTM5bFdlOHplSTNVbUwzS3dEVG1GT0RIV3Q3bG5Ea21ZZXpFenVDZVJFbjlEQ21JZG4yclFSb2N1anZCZnFQZ1N4azhuZzh6NmlxOVVMdGNyZw?oc=5",
+    "at": "2027-01-01T13:28"
+   }
   ]
  },
  "EIDPARRY": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-03-05": [],
   "2026-07-06": [],
   "2026-07-13": [],
@@ -11212,6 +11318,16 @@
   ]
  },
  "ETERNAL": {
+  "2025-12-30": [
+   {
+    "k": "news",
+    "ty": "exit",
+    "t": "Eternal shares fall 2.5% to hit five-month low as Blinkit CFO resigns",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTk5fWVlSaElZTkhTZkM0XzlnNzg4Mkg4N3ptdGwxdHlUY091cnUtalVfd1QzbkNHbHBtbExwRldkNGxuQ25Hb1FRZkF1X0NTcTR5ejRvWElnLTBVR2MwREZ3RnMtcUg1dzRQbUlPN1BHVHpDWlZyUTFMU2JJMkF0a1ZlTUhOaFpOb3pTOHBueTN6dU5wQmRyYlE2VmotM0RZRXRub2IzdDRmbEEwQ2RiQnN1ZThjZThzWDZvYlhB?oc=5",
+    "at": "2025-12-30T13:30"
+   }
+  ],
   "2026-01-13": [
    {
     "k": "news",
@@ -11458,6 +11574,7 @@
     "at": "2025-12-23T13:30"
    }
   ],
+  "2025-12-30": [],
   "2026-01-16": [
    {
     "k": "news",
@@ -11808,7 +11925,9 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPanZRcTJjcldfV3lndGwyNUZ1Sm9fSnZtZ0QwWjBBTjM1RUVQUmc5RHdDV3d0SFhGZy1WOG5WRUZuenNla1dta2Y0eXM4OElSa3IwRHk4bXVUV1BybVZ6UjJBTEJHQzl6UFlmdTcxdHp6d2ZYaWp4aDFJdGQxd0ZBQXFES1RfZF96RjVKdzRqSkRhNjk0MlVEbnJzZjJ0bW0wdU1Cd1ZYMWNRVU1PcWFCTFJndkVOSkVtZ3MtTktB?oc=5",
     "at": "2026-12-02T12:45"
    }
-  ]
+  ],
+  "2026-12-08": [],
+  "2026-12-14": []
  },
  "FORTIS": {
   "2025-12-22": [
@@ -11930,6 +12049,7 @@
  },
  "FSL": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-02-02": [],
   "2026-02-04": [
    {
@@ -12255,6 +12375,7 @@
  },
  "GILLETTE": {
   "2025-12-24": [],
+  "2025-12-30": [],
   "2026-01-13": [],
   "2026-01-21": [],
   "2026-01-29": [
@@ -12405,6 +12526,7 @@
  },
  "GLENMARK": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-02-02": [],
   "2026-03-10": [],
   "2026-04-01": [],
@@ -12688,6 +12810,7 @@
   "2026-11-25": []
  },
  "GODREJIND": {
+  "2025-12-30": [],
   "2026-01-07": [],
   "2026-01-20": [],
   "2026-02-09": [],
@@ -12807,6 +12930,7 @@
  },
  "GPIL": {
   "2025-12-23": [],
+  "2025-12-30": [],
   "2026-05-20": [
    {
     "k": "news",
@@ -12832,6 +12956,7 @@
     "at": "2025-12-22T13:30"
    }
   ],
+  "2025-12-29": [],
   "2026-01-22": [],
   "2026-05-19": [],
   "2026-06-18": [],
@@ -13055,6 +13180,7 @@
  },
  "GRSE": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-01-27": [],
   "2026-01-28": [
    {
@@ -13406,18 +13532,18 @@
    },
    {
     "k": "news",
-    "ty": "rating",
-    "t": "HAL shares zoom 5% after IAF prepares to accept 25 fighter jets. What are Jefferies, Goldman Sachs and oth",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUU5ucDNJbmFKc3R2TTVHYkpqdi1IWDQ3eGcyVUZWdzM5UElieW5HZVhnMjI0TC1MQmlrbnVOZDdJVElxeGQwQzl2LVhDU2Y1TDRIQVQ5RnVDcXJXWWlMT2paVU1LTDNaT2NDd3E4WVZENFFBWGs4dWpCanpleUU0a2dVRHY5THlxTVpuZFFBRkF6TVdzTXZ4NmtwMUFjYVNuZ0loRlpLc2w3THVBMzlpdU5ZTi1nLWJDd0V2WTV0V3ZfRGxPUjg5SENmaWl2VElBVkNtOUl5QlVTSHN0UHJ4eUljNkExbHhyRWhfNUFfYzUyay1oaXp3Q01CVDd2VkNEamVlWjlON2pvTU1jSExuZTNtcWRNQXpFOXgzQ2Vnd1JpT2vSAagCQVVfeXFMUG16RWVvRXc3T2tJcl9DcmVWRE5SZE9RU253cTdtMUFoNl9hRmw5U3E2NU54WmN4cWJ1ZkxBZmRMajV1NGFzQWZyX0tzN0JMWHdxNGt1ZWdadWFNRjJWN0VkeUJ6X09hdlpCYWdmNXhZWWQ4b2ZxSXBhM1lOY2NBOWZRU1J3N1U4ZWt4MWxSdUJiZy1hUFRCd0hJTk9ZUEVmVE1GclZVem1CanVVZzUxT29ZRVh6S193VndYaXdibVBqUkRNNmRmblpWdUlmeFhNckEzUWRDVlF3cVdKalY1Y0dWb1hITzRDN25qbE04VDY5QVNBZTgzMTgtUkVPLUpxN1ZPREZqT0t1ZHJMSHlOQ0tla2lWaTA2ZTUtZFB1NlNGMDhMVjRuTjI?oc=5",
-    "at": "2026-12-21T13:30"
-   },
-   {
-    "k": "news",
     "ty": "other",
     "t": "HAL shares jump 7% to fresh high amid reports of Tejas Mk1A's IAF induction",
     "src": "Business Standard",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlUwSHRZNlVnSGRzN3FoSzM4OGpBdXJ5c2trRzZhdmJXa2VNMmhvSlFyWm0wUlBYcURIN3BPYmxvR2JvaXZULTJKSEtfVERnMDZhUF9Ud2J1R2RqX19ab3djc0czRU9fWGNKMzB1YzJvMGpraDRrY0tpMDJ6d19SdEs1aVMzcllzRXN3MEZhMzlKS3BLZlRISnNSMGZIS25fTFBqNVl6UGNfaU1TQnVqUnI2V01zWnQ3SGdMdGFIYll6UGNrRHlTU295YnJBLTFqdlVsZmVncWjSAd4BQVVfeXFMT091YUxBRlo1WEswTWJRMmFZU3ltcGVuQTVGNnhPNVdrYlJqNmp1TWhLTTdnZHV2VTRJNlpldUMzRFkycUg5c1JDdmhkWnhDLVh0VmozemZ5V0wwRmE3OHN4eDZBclBnZEowdHg3Tm54WV9oX1RDdXRiRy1rUTJWcllqcXVlN1Noc3NOWFk5X1FDYVZ5cFlKVVFPdmFJbGZfSjhMTWpvSzJ2RUhURS1TQ1RTbmRpcWc4WHdkQzNfeXFUM05wOU84V1FPclFiS21ubnQzdlVJc19sTnBNY2Nn?oc=5",
+    "at": "2026-12-21T13:30"
+   },
+   {
+    "k": "news",
+    "ty": "rating",
+    "t": "HAL stock outlook: Brokerages raise target prices as Tejas Mk1A induction nears, eye strong order pipeline",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTGF4SUxUZkZLbHFmQkt2d0Qza0dEdHRMRW9keHZaSzI3MjlMVkktWnhBd0dtOXlqem9KeVFBdlJXOVJ4aHV0LWZlekdTbjF4RnFKay1mTnZwZlZzVUZ4SW45Nm9GT3A1T0p5YnVXb2lwS0w0Ml9qdnU1QVMyRTlEc09FOVBHX2RJZFNZM0FaZFhjVXhLUUZWRkNsUkd4a3k1M0lueUtGS2cwZ2lERjl5ZG5SY3NFQ3VPbmhZcU5KTGZZQU1zVXFuazhvb1lsakxqTFA4a3I1eTZyaEYwTXd3SVVwVHVjam1xVUhFUzNzTWZDdGhWbWM3TTFWTURCUdIBgwJBVV95cUxOdEdPOXBuX1F0dW5jTUVwb0VhV2E2OGNUYnJYS0JtVEZPSXZNbm13ZW9NUVY4aGpCZnplaXVfYnVpN2pHMXN5X1BQbUtVcVJYWFFOT191OXVHRllHS3hzbUVmdk1ISnAzNHNwVmowR2xfbnFRa1RQd2hqUzBCY1FGU3JweTViclQxbU5LRXNURG1wTGJGVEtodThRdXg3TnpKTVpGZmJsNUVRM1gweWI1Zk1KQ0JZcFAwa0plT0NSUUpLWjhaRE1jZjRrcFA5Vk1CVmJhNEk5c1g5VmQyQ1NRblhzRVIxWUpvUkNyTkJiZ3Nkb2V6dU1NRmRzSU4yX3FZRTZv?oc=5",
     "at": "2026-12-21T13:30"
    }
   ]
@@ -14042,11 +14168,11 @@
    },
    {
     "k": "news",
-    "ty": "policy",
-    "t": "Hero MotoCorp drops 4% as govt plans compulsory ABS, 2 helmets per bike",
-    "src": "FlipItMoney",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRjM3VnVOVGs2d3BzX19SYVNLbFVFMGlSQ2l2TUpHSXg4cmRud2RZTERQYUZ3V1A3Zk1tb29fWU1pdnRfSktOQ09LT0lsdllycnBzd0RyaHozcUJMLVVhM3g1dlBYX1A5M2pzcDhDTXJLMmFsSjZRY2pneXlQUzh2OWJLajBmWlU3ZkFzTnd5aWphV0t5MWFpcm96NUc?oc=5",
-    "at": "2026-12-14T13:30"
+    "ty": "rating",
+    "t": "Hero MotoCorp most vulnerable to proposed ABS rules: UBS",
+    "src": "Awaz The Voice",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWpxOHZ1ZDhVRXFuVXhPTzJuYzJuYWg2T3FmTWNSeWZXaUF0WjNGV0s5ZEw5eldRQ2dZVFBXc2I1Qkt4ZnV3bC1KTHZPZnUwdUhjX0FsN1c0N1pFX191bEJJeTg2R1YwLTFUMVNNdXRxUEN6M0VCbHotbnNJeGtEZFIzMjFxWWV4REJfaDdFdjRlWFBWRWFxZERrSWFvOWVuUmtjYW9sdUFrWVgw?oc=5",
+    "at": "2026-12-14T13:48"
    }
   ]
  },
@@ -14241,6 +14367,7 @@
   "2026-05-25": []
  },
  "HINDALCO": {
+  "2025-12-30": [],
   "2026-01-30": [],
   "2026-02-13": [],
   "2026-03-30": [],
@@ -14696,6 +14823,16 @@
  "HONASA": {
   "2025-12-19": [],
   "2025-12-26": [],
+  "2025-12-29": [
+   {
+    "k": "news",
+    "ty": "deal",
+    "t": "Honasa Consumer co-founder Varun Alagh ups stake in Mamaearth-parent via Rs 50 crore block deal",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQODNyUWhIVkxORVQ4ZnVaZ2hvX09kdkxtaGNQTnd4TEkxWU9Hc3JLNkhoY2RndURuaEVEYllCVHV5SFoyWDdkYkVOcUlVQU1yN1FKQ1JLdG5LMnI2OEF4TnBoVmwtb2ZYeHdYOHBndkFaS3NqTWlEcWQwMG01bU1SdWQxNUlLZ0ljYkI1aEo2M3FfZVhadXNUN3BIMnl6WHZETDc4Wlc5MXBzemxGMGdtR25zaHF5eWdOZjJiUDU0SHNzbDVIQjJRWk9IZ2pBTFYwNlc4d05mc1hGYXNNZy1yX2Qyb1czS2tMMTdCUXRUdC1NUQ?oc=5",
+    "at": "2025-12-29T13:30"
+   }
+  ],
   "2025-12-30": [
    {
     "k": "news",
@@ -14839,10 +14976,10 @@
    {
     "k": "news",
     "ty": "capital",
-    "t": "Honasa Consumer shares hit a 52-week high amid block deal buzz; Ghazal Alagh-led stock soars over 100% in last 1 year",
-    "src": "ET Now",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQWxBNWVYRTRFNU54V0syN1daNDlITWhkMjJBOElsbnBwUVRJNTk2WHlCRHRvY1A3WVlNUnNaV2hnSHlfb1J2aHNHZHFGLTlDMWtvaU11ZUZKdXBoUmRrX3I0ZDNJeHg2SUNLU0Q2X0JaY0pxWWNXaXJENWY4TzBfaXVNdWg1N3NLOGhUSkhaTWp2Yzd4Wlg3UEFRMklQVGd6cXEwQ3pBNTNnMmRsUEQxY2JLbWVpTS1wMV9xZFNwNXpsZDdxa3VqS2FYYWJwazEtYTV0VnppaG9JUm5PN29SZWM1VkZGa0ZHeEoxUTFHb3BzVHZKSm8xMVVVWQ?oc=5",
-    "at": "2026-12-17T12:34"
+    "t": "Buzzing Stocks: Honasa Consumer rises nearly 8% post block deal; Ather Energy jumps 2% after JPMorgan...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMGhCeU56X3VNdHJ0d1ZTcnlHSkJxeEg5MTdSNDREUU9IYjR1T3VwUjJjcGhKU2ozX3BCQlZpZEZlVTB6NVM5aWdhRkdhblF6dkNyLV9WTmJfMTFPRFg3LVpTb3hXUGVVck5hSi1CUFFaTHhiZkQ1VkRVb1Y0NXp0d1ZmNUNseFBnSlhmNHI3b052TC1XWGlJc05TTWhBcGlSajlKd0tsaGlON0wwb1lFMmV0NnphdFZxWEo1eDdJazFhMnJoa2NIN1hKQzZuNE4zSlpIcWtkREZKWmlRUnFKSE5VRHVEWTJEZWJSdWVjVWpVRU1pcFFabXAwSVk5OTgzdkZxTGIzVC1OVWM1T01R0gGUAkFVX3lxTE1kN2EzSXRDWjNlQW91U21hYm9BUTZGUk51UzJyeEh0eFRQSnMtSGVHV1FVYm9udnBkRWxFdjFOT29ON282UGs4TEx5cW9hMmthOE1Ddm1VcXlReGp1SGtpYWg5d3JTM2NDd3FaUmFOS2hEaHd0NlBwTTRDZXRQTzVhSEFGUUpMcm5QVG1ua2c0OGR0X2RTaUVOWmtvOGNzdjl1Y2xzR0MzeTVxbWpCUHZaOTRSTHg2Z282aF82RXZOYlFZLTh0ZEdGS1JYckJEWmMyWHRhU2p1UmNkTlhQSi0wdWU1N1V6T3l6SHJaSjMyQ2Z3MWw5WjF2VEdKLVN5MjdOQW1jZkR2YzVmcE03YnRscjkxOQ?oc=5",
+    "at": "2026-12-17T13:30"
    }
   ]
  },
@@ -14873,6 +15010,7 @@
   "2026-09-18": []
  },
  "HSCL": {
+  "2025-12-30": [],
   "2026-02-16": [],
   "2026-02-20": [],
   "2026-04-24": [
@@ -15591,6 +15729,14 @@
     "src": "NewsBytes",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEQ5VUw4d1dMbG9ONU9xZWRkeUc1aFNjN2c0TWtsQnBsTHpxYUZVaVVQZFdpMURJN0d3Y0pVck9qZV9OSmEtWU5OZUpGNDRaMlY0NFQzVHRXdFFUZVRzeGFOZDlJUUpqSlNYWF9EbTlMR0N5ZDVMUVFTYXEzcnJTMnVVNk5ZNlJzSWdyZVdPenhHRzVrNjJpaWxrOGxHWE0?oc=5",
     "at": "2026-12-30T15:08"
+   },
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Vodafone Idea shares fall below ₹10 for 1st time since April | Vodafone Idea shares were trading at ₹9.8 on Wed | Inshorts",
+    "src": "Inshorts",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOME9ELUhuRGlRZks3dDA5eUpzMW1DWVV4Ulp4YW5ESWpzVlNrQVVSQzJiN0Z2d3h0UC1xS21rVmR5eEswbnVJTGRIOUxFTnR2Q0xlSzJobGx2eGRwbjY4Y3V5MTdpak9HY2xHd3F3OG9WUERZb3drU2hwVjFzMll5R0UzNzVya2l6dTdyQThPbFBZU2VzUDNwRHVoWWE2NGtvRlZFdE5B0gGrAUFVX3lxTE5xRnpZTDNzZXplS3ZjYkhiOHBuOGZhSzhyM0JYaXA0WHdtSzRDYnh6S2RrSEtWT2s3a1VkVWZEejZ5Z0p5ZkNaZEozdDFXTjRBVEhLZGE4QjlGMHpuVnF2SlpIQkg3MG5NX0FNNlBuYVg2RkxMcy1FMG9rYkZiRnBTVXc5T2l5aGVoaEpyaGlLMUdoZklmYTlXcHRISERtbnpsbjhtQ2pZNGRSVQ?oc=5",
+    "at": "2026-12-30T16:40"
    }
   ]
  },
@@ -15988,6 +16134,7 @@
  },
  "IIFL": {
   "2025-12-24": [],
+  "2025-12-30": [],
   "2026-01-19": [],
   "2026-01-22": [
    {
@@ -16100,6 +16247,7 @@
  },
  "IKS": {
   "2025-12-22": [],
+  "2025-12-29": [],
   "2026-01-28": [],
   "2026-02-05": [],
   "2026-02-24": [],
@@ -16112,6 +16260,7 @@
   "2026-11-06": []
  },
  "INDHOTEL": {
+  "2025-12-30": [],
   "2026-02-12": [],
   "2026-08-31": [],
   "2026-10-15": [],
@@ -16191,6 +16340,7 @@
  },
  "INDIAMART": {
   "2025-12-23": [],
+  "2025-12-30": [],
   "2026-01-16": [],
   "2026-01-19": [],
   "2026-01-21": [],
@@ -16777,6 +16927,7 @@
   ]
  },
  "INOXWIND": {
+  "2025-12-30": [],
   "2026-01-02": [],
   "2026-02-16": [
    {
@@ -16894,6 +17045,7 @@
  },
  "INTELLECT": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-02-02": [],
   "2026-04-28": [],
   "2026-05-11": [],
@@ -17111,6 +17263,7 @@
  },
  "IRB": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-01-21": [],
   "2026-02-16": [],
   "2026-03-30": [
@@ -18339,6 +18492,7 @@
   ]
  },
  "JMFINANCIL": {
+  "2025-12-30": [],
   "2026-02-09": [
    {
     "k": "news",
@@ -18502,6 +18656,7 @@
   "2026-10-28": []
  },
  "JSWCEMENT": {
+  "2025-12-30": [],
   "2026-02-05": [
    {
     "k": "news",
@@ -18716,6 +18871,7 @@
  "JSWINFRA": {
   "2025-12-23": [],
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-01-19": [],
   "2026-03-05": [],
   "2026-04-08": [],
@@ -18780,6 +18936,7 @@
   ]
  },
  "JSWSTEEL": {
+  "2025-12-30": [],
   "2025-12-31": [
    {
     "k": "news",
@@ -19790,6 +19947,7 @@
   ]
  },
  "KIMS": {
+  "2025-12-30": [],
   "2026-01-05": [],
   "2026-01-06": [],
   "2026-01-27": [],
@@ -19824,6 +19982,7 @@
   ]
  },
  "KIRLOSBROS": {
+  "2025-12-30": [],
   "2026-01-30": [],
   "2026-03-06": [
    {
@@ -19852,6 +20011,7 @@
  "KIRLOSENG": {
   "2025-12-19": [],
   "2025-12-22": [],
+  "2025-12-29": [],
   "2026-04-15": [],
   "2026-05-15": [],
   "2026-05-29": [],
@@ -20048,6 +20208,7 @@
   "2026-10-06": []
  },
  "KPITTECH": {
+  "2025-12-30": [],
   "2026-01-07": [],
   "2026-01-29": [
    {
@@ -20169,6 +20330,7 @@
  },
  "KPRMILL": {
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-01-21": [],
   "2026-01-27": [],
   "2026-01-29": [],
@@ -20210,6 +20372,7 @@
  },
  "LALPATHLAB": {
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-01-02": [],
   "2026-02-02": [
    {
@@ -20381,9 +20544,9 @@
    {
     "k": "news",
     "ty": "rating",
-    "t": "Laurus Labs shares rally 5% after Jefferies upgrades drugmaker to 'Buy', raises target price by...",
-    "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZmE5eFk0YjZXUEdVYlpYRllJWlRWaV9zNjVSVmJoU3FDOG5wM2Z2UnhIOEsxSmR5Tnl1WnlhSnZkLXhhNWo5Wldrd1JaTlB2emZEc1ctVDBNRENHZDdiblI3TWtPb1h3UFBSM0Z3NFRkRWRsUjFKdXlCakh0QnQxNnpRRUFENzhtVmZTRXdhOWh0UlQ4NFlMR1ZickJTU0xOVGdDb1VvU3JZMzItdGpXcTNFNnZjT0thd2NIQlVUcGtXcHhtTDZieEozVlFsSGNleUFMVjhGWjNnWVNZX2pvMGZ5bVZGZ3BRT2JfYWRMeGXSAfYBQVVfeXFMTjZrWGpWQnlDbGlQdjFqSVBvNlJCcldWRW1JUkc4UC01d0hRXzhPc29pWVlISFFZbF9Ya0FZc2l4N0RKd2E0bjN3RDJjREw3VE5oUHJsZGpvdFlBMVd1aUNTcDNZSzU4M1l0U0N5RVl0cjY1QlJPQjhkOU10cnZENng3MV94WUU5X3ZWN2pQR2w4YWxKSnpabVRUNFNVUThFdzV2X0NsamxDYmY2T1c3Y2M5Y0FBaXJ5UUhXYnducnNjN1R4QW1YWGhDLVU0a3otUXI1N09QcERwNTB5d0xTTFdTZm45Z1RYNl80cHB0S1N6N3REX0FB?oc=5",
+    "t": "164% Return In One Year: Laurus Labs Shares Rally 5% As Jefferies Upgrades To 'Buy', Check Target Price",
+    "src": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaUNLSUFpYWdBbWRiTmdTYzRGeHZfLXFBTGV5MmFiWkxOTzliOElPYTVFbHdKU1o3VnBKSlRiYVlGZmJJOW1EVS1BMVJLTE15bUd5M252ZWEzaHVwYnhlQThIMm5Sb2t6enpKQWlOVUhzS1Y5LTlCRHJMOTREX2NzZG51ZFBtYmtoRURQMTVQbmJVa2J1Q1pBUktrNGFaN3BiQWVGSkNBb2hvclZ6di1MaDZpRjFibzMycWp3VUZwejhJYkdoeF93VGpxRHpyQW9JeDk5WXJDVms4bXpHVGhnS01COVRleU5ORHlLc2RqV2xEdW5mMER0UmwydnJKN0dyU3Rrb3hNVjF0QzFfNlpVMjk2R1h1N2I5akhIWjFGSdIBpwJBVV95cUxNWkhZVjBLOGprZ2RFUGl1Z3dJeEdqdFZUVkhiTWpvUFhGQTNBMk11dDhudC1iWG9xcUpzTUswZ09WUWN1U0szdEhqQ2htLUp3LWdUWGZMSkhKY0dxNVJnTUFvcHdzaWJ4eHdwUzNQSVh5RE5PVXBkc29OYzE2cFNNSl90eFFhSGxfTC1NS09MeXhnSmxJdDNZZXYzZmFTT3dBd1V0VjhCZmxUaUV1bHlBbU1HQURuUF9yWTk1M1cybmYwU0VTeUpXcXNURElIemlkNTlZZXAwN0JvZHhpRWhMRHBnYmFKVjY3eVhHOHNiUERQckVOem5Qdk5VSThHQkIxVTY4TjhFWlJzZWdkeDY0cWRtcHYwSHQ1SFNEcUFkRG5ZcUhmUlJz?oc=5",
     "at": "2026-12-22T13:30"
    },
    {
@@ -20714,9 +20877,11 @@
   "2026-10-30": []
  },
  "LICI": {
+  "2025-12-30": [],
   "2026-02-06": [],
   "2026-08-04": [],
-  "2026-08-11": []
+  "2026-08-11": [],
+  "2026-11-06": []
  },
  "LINDEINDIA": {
   "2026-01-12": [],
@@ -20952,6 +21117,7 @@
   ]
  },
  "LTF": {
+  "2025-12-30": [],
   "2026-01-19": [],
   "2026-02-27": [],
   "2026-04-06": [],
@@ -20979,6 +21145,7 @@
  },
  "LTFOODS": {
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-02-03": [
    {
     "k": "news",
@@ -21320,22 +21487,6 @@
   ],
   "2026-12-21": [
    {
-    "k": "news",
-    "ty": "other",
-    "t": "Lupin shares fall over 2% as pharma major set to exit Brazilian subsidiary for $40 million",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOEVMRVhMWlk2QVA0TEhVU3pxSl9VMHR5Y2drbGdUbFVRTjl5ZENwUC1hYUI3S1RqbW1ES25nYWg0QTJvMnVxTDFLTFdZVG84Vl8xTVdFcmVXc0dXVDlwekxKQ1pUT0RfcUV6WldFS0hOcWN1NkM0RHVEZUtwUmdDdEd5cG4zV0dWVjBOQ2pfQkxieGlNLVhPeVhqelpMTUdtUlZsekQ4MjVIcHhqWkYzRzN5MmdGVmVKUVo2YlpJWTVma2pWZzloWk1WWXIzb3FDa2hRWlJkN1ZVMEE5dTJ0RGJLS2xPTmlxSF8w0gHwAUFVX3lxTE5mNUxmV1Rfb0g5NzYydTRJQzRtaWpKRHdIRWhPT2tIbV9NZzlONmh3c3ZTSVJSUzRrWmljWXBiQ3I4UEo3VWJsUzFnbDIzelZIVDd0eG1CR3B1aUdqZVVOWV9NUVR5Q21tQkk5UzlkcnZfRlduV0toQWdTc1RzZy16WlpsbzZvVW5BN1pEM0FMeTM1OEZleWY2a2NReC05Z2lrRTBQU2F4c2htdW1WcHQ3RS1aUVRRLU1qYXNXb2pPUXRrTkFmbXhiN1VHekpfSzY1YnpNUTZjUlNNRjE2ZEtXT2RwaG5TanZudFA0RzloQg?oc=5",
-    "at": "2026-12-21T13:30"
-   },
-   {
-    "k": "news",
-    "ty": "raid",
-    "t": "Delhi High Court Refers Himalaya–Lupin Trademark Dispute Over Similar ‘Liv’ Product Packaging to Mediation",
-    "src": "The Bar Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGNtU1kxTGo5Y1hSOVZIMHQ4RGFQdGZBOXctaEczajNaN2lqaHN0aXVkVGJCaGtPek5CV3M2eGxCamFMQ3h2U0FidDJDNnNkNmZ6aFFDdlpYdzJGbl9zZFdCb09aMGc0RW5VdEpHS2NNTTN5cTg0M21Ed0Z2UldaX3lDYkdmazFMaWZNbzhYaw?oc=5",
-    "at": "2026-12-21T11:48"
-   },
-   {
     "k": "filing",
     "ty": "deal",
     "t": "Sale or disposal of unit(s)/division(s)/subsidiary",
@@ -21346,6 +21497,7 @@
   ]
  },
  "M&M": {
+  "2025-12-30": [],
   "2026-01-27": [],
   "2026-03-12": [],
   "2026-03-16": [],
@@ -21639,6 +21791,7 @@
  },
  "MANKIND": {
   "2025-12-23": [],
+  "2025-12-30": [],
   "2026-01-07": [],
   "2026-01-16": [],
   "2026-01-20": [],
@@ -21837,6 +21990,7 @@
  },
  "MARUTI": {
   "2025-12-24": [],
+  "2025-12-30": [],
   "2026-01-07": [
    {
     "k": "news",
@@ -21989,6 +22143,16 @@
   ]
  },
  "MAXHEALTH": {
+  "2025-12-30": [
+   {
+    "k": "news",
+    "ty": "rating",
+    "t": "HDFC Sec upgrades Max Healthcare on strong expansion-led growth outlook",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTVFZUjFHZTYyX3Yzc1ctVmJWYkotQnF1ZjR2MjlDVGFUamREVGlRZWxWaDZ1Z2MxczZnODhFQXhMRjZmV0pNZGJPcHFmVzFaT1haUGcwdUoxUHY0TEdaemlpUUtUM1k0UGMzakplNXFMODdJOVk5bkpSTTVhX3A3ME0waWJtbjFyb0lFa0hjc2ttdGJvOUEwR0Q2MzB4SXoxV3JBMlB3MWhXNFROYXdWWFJpNHlCSGZaR1RLbHpqTl9MaHl2VWZLcF9PWVk0MU5YanRubdIB2gFBVV95cUxNRm9LVGxOSXQ3Z2FxQWtWdVJkdzdhakxtVS1lZGpKeG94RWpzc2VMQmJMdEFHY3U4eWFJek1sekVGdVg5R1NpN1NwdlktVTBidzVjSV9xY1kzOFdOV1UyaTdLWE1yT01PYzZfcjAtN1I3RWtVWUxpUEpVdE1JemtLeThVU2V4NFBra1pkQUZCQmxLQklQb1BGY0ZiaDlUUnEzeVROd0h2alliaExOVFBkY1pqd3IzUkRHM2dpOHl3TEZjcjJXclE0aUt5eE9XVkRxNmdFaGpJNWt2Zw?oc=5",
+    "at": "2025-12-30T13:30"
+   }
+  ],
   "2026-01-28": [],
   "2026-02-05": [
    {
@@ -22056,6 +22220,7 @@
  },
  "MAZDOCK": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-01-28": [],
   "2026-02-02": [],
   "2026-03-05": [],
@@ -23065,14 +23230,6 @@
     "src": "Moneycontrol.com",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN0hqQjU1MnQ5M0dRelpJV0xlVk9Dcnp2dU9oejdqSm92Nk9zRXRtTm84bUZQVnF2c3JiSTd1YlBXNE9PaEVHS3VzclB2bU1xam1RUkQ5TkM0TXJzRVNpMWx2ZFFvekRLeEVvSVMxOGRsNmY0cVg5XzVKbktjZ3FTYUJmSWdYZlZsc21Sei02cjItMTgxZm8zdHdiQmtXUmFHRVR4RVNuYW9lTUI1WG9aQmVRamZkOXRPSG5NRGZIRWlvNUtwbFhBU1RtZWFfZUp5NkHSAdcBQVVfeXFMT2ZJRkxTRllBR1JkNUd4WERQR3UwTHlVMWRoY2tYaDhJZ0FkSDJ4bDB3Sm1QVkVxTnVRTGVfM3E0UmhGNkJuRzZSbU5oR0ZHNDEwQkVUOWRJUnFwQUgzRklxUTljQURJQWlJZ2VBSzhmSG40d1RrZUxDX01Eci03Rm1DMjVOUkRMazktZW1MbThCb05sa0VldklRNDY1MFZQQlZVRDlBaGoydG03eXphNTZvTUNnTEFMYktWWnZYZ3ZHTHlWSENlYThSREdlRHk3dmlpU2wtRVE?oc=5",
     "at": "2026-11-02T13:30"
-   },
-   {
-    "k": "news",
-    "ty": "results",
-    "t": "MSUMI Q2 2026 Earnings: 23.3% Revenue Growth and ₹0.94 EPS Send Shares Up Nearly 11% - Downward Estimate Revision",
-    "src": "https://www.siam.in/",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVlFHbDdlR21VZkxtWldxeXEwSVBBZmN3bGxLZk9mWWZpc1lzZFh2RklPdElrMFZSaHRBOWNuUks0MUJBWXlsLTJpa0N3U2pROW9KMHcyRTB5ODRrSVZBUG52MThjQTl3TnltOVZJWlRRVmdxa2JXOUx1Z05nRktaM3JEd0R3ZElacmlCTGlvX0toY2pGZHNjclk1YVcwR1o1WVZfcEhQRnNHWlFCbkpfdDQ2dUNHS1RkNnFidnNYQQ?oc=5",
-    "at": "2026-11-02T13:30"
    }
   ]
  },
@@ -23178,6 +23335,7 @@
   ]
  },
  "MUTHOOTFIN": {
+  "2025-12-30": [],
   "2026-01-29": [],
   "2026-01-30": [],
   "2026-02-02": [],
@@ -23418,6 +23576,7 @@
   "2026-08-14": []
  },
  "NAUKRI": {
+  "2025-12-30": [],
   "2026-01-21": [],
   "2026-02-04": [
    {
@@ -23666,6 +23825,7 @@
   "2025-12-23": [],
   "2025-12-26": [],
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-02-06": [],
   "2026-08-21": [
    {
@@ -24668,6 +24828,7 @@
   ]
  },
  "NYKAA": {
+  "2025-12-30": [],
   "2026-02-05": [
    {
     "k": "news",
@@ -24795,6 +24956,7 @@
  },
  "OIL": {
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-01-09": [],
   "2026-01-13": [],
   "2026-01-28": [],
@@ -24855,6 +25017,24 @@
   ]
  },
  "OLAELEC": {
+  "2025-12-30": [
+   {
+    "k": "news",
+    "ty": "policy",
+    "t": "Ola Electric share price jumps over 3% after receipt of this government approval",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX1BJX3B2bTVMbDJfZ19GcjI5SVp2ZUtHN2MxRFJwS0VTcHpXX0tuTXE4NkNxRG9NWkZTVG9DQWpUYVVVejR1aDNtUnpFaTl1eHk5MU02R0JIZUlDYzRNRmw4ZUswX1M2NjdKVzBacWswcUljRm5kWUQwSlZxc0IzU1pxTXJzYXJCc1JTemNRTU5KYlI1RHl1cUpiREx5aFJyTkpjYnJHR2xYSTc2Z1FOQ3pQLXlxWXRUZnZaekMxdUh0ZzFKREtETVdHMU9NbTFHQ0tfeXd0eWJLdUJkWnZybU1VWdIB6AFBVV95cUxQdG9MdzcxQWk5YzU2NXZyUUhHYjRzbHRKSkJxekNtc1I0Qnh2a05Eb3FiTGk5SmhsanhvY3RIUUY5b0M0NlYxVzZxR2YxR200WlU5X0dzcmtBcFRPMHdJR0JqaXFSZk1ybHRnZ0Z6TjNOZGtELTZfWmNlU0tPZmoxbGktVU90bUhuLXV6QmcwX1RhdjZZWFl5REFWanliUVJiNThERkVzQkZiLVdGZlYzR1hrZjgtM0xUbktBZ1BVWkpRbi1uTm9KdEpQX3dUVVVaWjB1cS1yWlozRV93RVM5X0p0NzdJSHhT?oc=5",
+    "at": "2025-12-30T13:30"
+   },
+   {
+    "k": "news",
+    "ty": "policy",
+    "t": "Ola Electric Roadster X+ gets government approval, first e-bike with 4680 Bharat Cell battery",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdllTNE93VUZBMTVmWjVENHJ1TWRBQU5iZG56VHVxOGVONDltajQ2MEF4Nnp1SUUtUlBDWUhtbU5fR2pFaTFkbkJGaWhETkZrR1JuVUFPcEU2SWNHVXdFSVJOMGk5T3J4VXhXTUJsbVFnZWczaXY1WHNPRjlsNUlUaHlhY2d5VHhWMGMzTDRsMm5iT0FsWWN3cW9jeGh0TkxqZDBZOUlFV19RcTBsVDZYLUEzbXpsS2dJOGVxd1ZOU0ZEUkJwaC1BZzln0gHPAUFVX3lxTE10NGlMUWNpeHJQTDJJR25sNnd0LV9sYkdUT1lOTDNOMHBBYlA3TC1oZDlMc21GeWhQV0RBVFo1Y295aU5NT1VjNnJ0SlRCOUx2WkN0R0ZWa3Y1TE52cGRzdkVldUJhSF9YMXl6TUlycHZhQW5OanYwRk81LU8ySHFfLTFka3hGM3RtR0hSZDRqTzdWTGZwMGlJdmhiMktlS1ZuXy1TM1dzd0tpTXBIMTc3VDdENGxBRnlOZjN6SXFJQjFvYmxxTFdQalBTQXpvSQ?oc=5",
+    "at": "2025-12-30T13:30"
+   }
+  ],
   "2026-01-02": [
    {
     "k": "news",
@@ -25349,6 +25529,7 @@
  },
  "PARADEEP": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-01-16": [],
   "2026-05-12": [],
   "2026-06-16": [],
@@ -25973,6 +26154,7 @@
   "2026-10-28": []
  },
  "PIIND": {
+  "2025-12-30": [],
   "2026-02-11": [],
   "2026-02-16": [
    {
@@ -26347,6 +26529,7 @@
   ]
  },
  "PNB": {
+  "2025-12-30": [],
   "2026-01-14": [],
   "2026-01-16": [],
   "2026-01-19": [
@@ -26674,6 +26857,16 @@
     "src": "MarketsMojo",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSmJSYXhrOXpNTDlhX3JnTEhBaTAyekpiOGR4Y19JWVg4UjFRakJuSklpY0N1Ni1PbjAtNzZVS0huX3ZTT3Q2dlhTY0R1MTZQNmFsVUZyV3ByMFVPMXBqOEpZMXV1bDNyN3JKenpDNXFScnk3RTEzUDZiemtuTDh1Z3gxQzVkdjdNYWNaNjNLdmVBb0lGa19ra2ZaWXNQby1UUG1PQ2J2cmV4WEhkUFRYVVlKRGR1NmpkZ29lQUNGd1VWTXBLeEJF?oc=5",
     "at": "2026-11-18T15:07"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Polycab India Ltd Hits Intraday Low Amid Price Pressure on 30 Dec 2026",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNnFaQnB3Wmd4REZKSDJxX2JIcjh6clQ3N3NtZGFQVHpScTZrQ0oza184aklUOUZ3ckRGWEh3emhjczg3VnZnSGtxcGtFUXh1ZlZoalVFRWtLWHdEdVlPUjlGMmE1eEhHSHdBa3FCZjM3aS1sX2ZWVktrS1ZzZ3B3NkVCblRta3B3bGpNQndWXzUzS0M5S3hYN2tNamRRbWx4dkdfOVhlMWJ2VEFMS1NDUU9vc190dGVnanR3aUIwazZlQlRsSWVv?oc=5",
+    "at": "2026-12-30T13:04"
    }
   ]
  },
@@ -27241,6 +27434,7 @@
  "PRIVISCL": {
   "2025-12-22": [],
   "2025-12-24": [],
+  "2025-12-29": [],
   "2025-12-31": [
    {
     "k": "news",
@@ -27292,6 +27486,7 @@
  "PTCIL": {
   "2025-12-23": [],
   "2025-12-26": [],
+  "2025-12-29": [],
   "2025-12-30": [],
   "2026-02-09": [],
   "2026-02-16": [],
@@ -27801,6 +27996,7 @@
   "2026-08-27": []
  },
  "RBLBANK": {
+  "2025-12-30": [],
   "2026-01-16": [
    {
     "k": "news",
@@ -28227,6 +28423,7 @@
    }
   ],
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-06-05": [],
   "2026-07-01": [
    {
@@ -28352,6 +28549,7 @@
     "at": "2025-12-24T13:30"
    }
   ],
+  "2025-12-30": [],
   "2026-04-15": [],
   "2026-07-01": [
    {
@@ -28571,7 +28769,8 @@
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbi1KR3pKcXloM1VIQm1HZVBpWjRqVmlEMmZ0YWZZNzdkLUZ0SjN1alNGN0xOYVduMkZfTklTWTBpV1Y4LTlsV1NSVFJDRzAyaTJpU1IzOWxqUl9hcnp5Z1RmTkdNXzFJa3ZkeGtobTlieEs4NkFnZVJmSUJ0UWhhZTVnX0huVEFseTRtMU94WUlVTmtpd3FqbW56NzNmcUtkZi1ObDl4elRjRlNMcjVvbDdBQ3cwY2tmWTQyak1jNFZhcnVseDNUSmlIOHZZek10d3k2ckpkaE4?oc=5",
     "at": "2026-10-30T12:30"
    }
-  ]
+  ],
+  "2026-11-18": []
  },
  "SAIL": {
   "2025-12-22": [],
@@ -28599,6 +28798,7 @@
   ]
  },
  "SAILIFE": {
+  "2025-12-30": [],
   "2026-01-05": [],
   "2026-02-04": [],
   "2026-02-06": [],
@@ -28737,6 +28937,7 @@
   ]
  },
  "SANSERA": {
+  "2025-12-30": [],
   "2026-01-01": [],
   "2026-01-02": [],
   "2026-02-10": [],
@@ -28766,7 +28967,17 @@
    }
   ],
   "2026-11-04": [],
-  "2026-11-09": []
+  "2026-11-09": [],
+  "2026-12-30": [
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Sansera Engineering Share Price Gains on Strong Price Action",
+    "src": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclVtc1pPNGVwVXQwRzFnLXlYcThmMDdtWWMxbFk4Q1FfSXlfMjREdnBlYkVDRzZ6MGIwSTVUSVN3YnZVWFFCdWdFakl5T19RZzJZdkdNQ29IMXlab2hKbGdxd1JaQXh1WTRCS09oaENyckNzOFIzOUhrX1puNHFZaktLV2c1ZkU?oc=5",
+    "at": "2026-12-30T13:30"
+   }
+  ]
  },
  "SARDAEN": {
   "2025-12-23": [],
@@ -28920,6 +29131,7 @@
  },
  "SBIN": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-01-16": [],
   "2026-01-27": [],
   "2026-02-02": [],
@@ -29219,6 +29431,24 @@
     "at": "2025-12-22T13:30"
    }
   ],
+  "2025-12-30": [
+   {
+    "k": "news",
+    "ty": "rating",
+    "t": "Shriram Finance shares rise 2% on ratings upgrade; up 13% in a month",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOHlJc08zaWlnS01pZGdqeVhlVUJFSXhHLVViMFR5QUJaeGpoTWlmd2FKX1BCV29YZHF0d2JMcTJaekpzalhGWllsaUdVZXh6SEJMQWhuWThObFZ3QVg3OFZaeHR4Ul8tX2FGOG9iOXk0MHFvb3JfYzIxUVFqdnhaVEVfMktER3lVbElUV0ZkNldIQ09oTi00SFlCRVhuT0wzVkNoaE1fR2tQWkxGaWJlU0VGeWRCV0FRdk5DQnFXRzkxY092ZnFSbkotcUUyN0JaU2FWS3A1bXFLeEhpb3ZJLUdB0gHnAUFVX3lxTE9jZlRzbFBzUldIQ1NJQVZVdWNRNjhKZ3FjVmNDN21HR05ZRWNrekVHYm1CTkc2RERCYVU5dzloTmRvRjk1SjF4ekZ3ellyb1lnR09id2ZETTdhWWlPSk9Gb1N0NkNSV3A5cWZlQTkxT0w2d2ZuWFlEWlFMZUhXVUgyLUlUUnQ0T2hHS0FrOUF4ZlBNdVhLZ0E0Zno0b0ppckF6ZUhhZHdoQVpZS2o3ODNBeTBsSzk2cUluam5JeTB2VXc0Vmp2WWF3Wk1YVFJEV3RaMDlSaU5kWWRkRGgwNWVtUTJJRXlOcw?oc=5",
+    "at": "2025-12-30T13:30"
+   },
+   {
+    "k": "news",
+    "ty": "rating",
+    "t": "Shriram Finance jumps 2% as CARE upgrades rating to AAA after MUFG deal",
+    "src": "Fortune India",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVBHSlNJM3d4Nk03amM2TzRnNXlQVGNHdzhyYmhOVGxKTGI3clVBM3JDSWZQY2xXcTlSLS1OYmpBVTB5c1ZNQjl3UVk4MTFoZHhGZDVxSnFtMlVvLVlfTTNsQXFNYUg4dHZjdW9xbVlUenZPOXlVRmNCZ0U5V3VMTE9TZmxfZUZvdGJjMmprWVl3ZnhiYkc1VVpGQWgxTHhkTnAyb2x0UUxvMVF6MkF0RjBhYU7SAcIBQVVfeXFMT1B1N3lYLW90NXJBN3RzdjZWVmRiUUxKd3hUU0haemhtY01tU1lFOEMzZGR4UmlWTDZ4TFdWMjBoMElxTVBieU9kUXItdFJMeGx3OG9YZzlQOVJBcTBYOUhVSmsxOG1LcHJVM3Nsd1FlclhIZ09yQ3E2aUJSam5RckhpSjgzWDNuUmZDTnhJUTBiZ3ctY0VtVUEySGNWcy1JM3F3RFJJdS0tYXV1VGJRQU9DOTRkTVEwX3h2b0tQVGJZZXc?oc=5",
+    "at": "2025-12-30T13:30"
+   }
+  ],
   "2026-02-02": [
    {
     "k": "news",
@@ -29316,6 +29546,7 @@
   ]
  },
  "SHYAMMETL": {
+  "2025-12-30": [],
   "2026-01-14": [],
   "2026-01-27": [],
   "2026-01-29": [],
@@ -29547,7 +29778,7 @@
     "t": "SJVN Share Price Surges 17% on Heavy Volumes: Key Triggers",
     "src": "Univest",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3R1c29OMF9wcjJkSENvXzB6YnlQSFdrdHR4ZXJ0VXlXTXkzVWRIUzRfNUZvYmJHZERnVG1McnBKRzRmcDFpTzcxNkx2SWZ5ck0tTjFBWXhVdTNYVGt2VmVrd0dTMjAxVzFWRDdZc3QzeTNMU24xbUlNWEdHZFFiRTNvYVdUeUI2WTJleF9CeE85cmd0QWJnWjBRVWJud1Y0UGVVVGw4T05zUmRmNWNuRTBzM1V2NndYemxvSEM1elJOam9mbTFLWHAxdXZ0SFczUnYtdVp2RkQ?oc=5",
-    "at": "2026-12-22T11:48"
+    "at": "2026-12-22T13:30"
    },
    {
     "k": "news",
@@ -29581,7 +29812,7 @@
     "t": "SJVN shares tumble 7% as 27% rally in two days hits brakes. Here's why",
     "src": "The Economic Times",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNWh4Q3VocEJmOGwzdUprOXhtb3VSdElRd0k4WnZNZS0tY1ZjOFFBcFpTRktBUHdqQ0pOM1otSU5WbUZVQmtSN19WQ1BLc1FCUWZwdUwydDA3VjNraldfcHdFekZyZDNWWEd1QXRodHY3VlRxYnhWUDgzT1JqRWszMHkwU28yMjluV2I1OGJkRlhrLVkyUHlqOUJMTXpCNGhoWFljaV9lY0E4RERPS3pDcVNHdmpEalJMSVpFMjN1WXNzZmRfbG9NaktWcHpLNHR6MV9WelZtQdIB3AFBVV95cUxQcENFS1QtU1lrUmxSNWpYaVZqWnhrZXlyTlJxQzZuY2JYNF9LdkxpOTYyQTFIOVFSeS12VGREOWtwQjVXbk92SGhjUlMzMzJvOHFRZ0hhNWppQzlidWZlMHVMWmc1cXc5RnVib2JVRElWUGpEV29xeGFHblZuN0h5OVVRRVhDZFRFM1d4X3F6TWNHbnludWd4aXJhOGx6ck5Da0dCUW11ZG56YlgzWUlwOXd4a3FKYVZjU0xRSF9ydXotUGg0bk1qWVBvSnpIaW11U2pPY2QyU1ZCUXVx?oc=5",
-    "at": "2026-12-24T12:36"
+    "at": "2026-12-24T13:30"
    }
   ]
  },
@@ -29889,6 +30120,7 @@
  },
  "STARHEALTH": {
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-01-29": [
    {
     "k": "news",
@@ -30611,14 +30843,6 @@
    },
    {
     "k": "news",
-    "ty": "other",
-    "t": "Swiggy extends rally, zooms 12% on huge volume; stock up 24% in three days",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdTJIZjJCaDNfdTd6Uk5uWGthYVdBUHN2OUlaWGdITmp1UEhRdHJsZEtKS3VDR1VQN05jOVdRMlF4dFlGaVBDRXlrRWRxa1o1LVlfNHdWMmRuVDBFX1k2TG1mNC1KeDN0MWhTYVAwdFVuSGMyM3ptdmdLUXAtNUNCdl9kWjVQcU1ZcE45c1AwYWRHUjFqU0ktb0NHZWJROUg4UHFpdGJpdXJ2UHhscjc3LVBfaHVfWThIeFB1X2w2b1A4U0xaOERTUVJ6QnUxaDh6cGROUzY0WEluODlzZnVVeGdBemFkSy1OLXNVT19n0gHzAUFVX3lxTE55ZXJoWXRpcFFyZktwVjUwTEd4SDUzQUE5V1dlVGdBWndtWjI5ZFFManRZZUEwaUpiNlFtenh5d0k3azU2RzJlOHcxNUNWalI0WTY1SF9GcllUOEdlR2RKendjQlFwZkdlRXNqaWVnWmtrWHE5N1dEdnJjTExMUTFMQWdQUFY0Yi1CM1FjdzJXZG9aLWxjc2VkUHFMNmVWa2RPTFVCQVJaejZUanRaQjVVWGlIa2NISmE1UnVJU2U3a0tWSF95OGlQU2xPNTlCV3hXNW1xUktuWHpfaEU3TjF1RkxSb05teWw3SXJOaHRtUVhGaw?oc=5",
-    "at": "2026-12-11T13:30"
-   },
-   {
-    "k": "news",
     "ty": "rating",
     "t": "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
     "src": "Livemint",
@@ -30628,6 +30852,7 @@
   ]
  },
  "SYNGENE": {
+  "2025-12-30": [],
   "2026-01-23": [
    {
     "k": "news",
@@ -30907,6 +31132,7 @@
  },
  "TATACHEM": {
   "2025-12-24": [],
+  "2025-12-30": [],
   "2026-01-07": [],
   "2026-01-21": [
    {
@@ -31231,6 +31457,7 @@
   ]
  },
  "TATAELXSI": {
+  "2025-12-30": [],
   "2026-01-07": [
    {
     "k": "news",
@@ -31648,6 +31875,7 @@
   ]
  },
  "TATATECH": {
+  "2025-12-30": [],
   "2026-01-07": [],
   "2026-01-19": [],
   "2026-02-06": [],
@@ -32306,6 +32534,7 @@
  },
  "TECHNOE": {
   "2025-12-23": [],
+  "2025-12-30": [],
   "2026-01-02": [],
   "2026-02-18": [],
   "2026-05-21": [],
@@ -32335,6 +32564,7 @@
  },
  "TEGA": {
   "2025-12-22": [],
+  "2025-12-30": [],
   "2026-02-04": [],
   "2026-02-13": [],
   "2026-02-23": [],
@@ -32745,6 +32975,7 @@
  "TITAGARH": {
   "2025-12-22": [],
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-04-07": [
    {
     "k": "news",
@@ -33419,6 +33650,7 @@
  },
  "TRITURBINE": {
   "2025-12-24": [],
+  "2025-12-30": [],
   "2026-01-19": [],
   "2026-01-30": [],
   "2026-02-03": [],
@@ -33455,7 +33687,8 @@
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObFZMN1FkTUMwenNHLUxfX3RYbjdqanVxYW9OZDdzSzQtQm9HdTU1b25Fa1FtQkJXVno1eko0dW92WmZjRHZkS19nd2pOeXcwUmszQi1pZEhwSzVrMXhuVXh1Q3lzaWFScDNtUTI0Wm9zRjJ2RkpuSWs3dXJVNkh5eVpiSzcwY3huQnRhTkswcmVWVTFoS280bGVtZWROZkMwRGp4TFIwaVhpZkoyX0dOaHYwdHdxVnptWTVBQ0l0ZnNDZUdadXJxMDJTZDNkODZvWWl0SVE3dTNCTEFw0gHiAUFVX3lxTFB6WXJPVUI1anRudV8wZzJaRDhvMjhidHlQelduZG94UjhNVmN1MTlvYl9hY1R0NVc0R0xMTWJENXF5Mnh6OGp5bHFtUlBUYTJYSFZhU1Y4WjczVWliUTBSc2lhNFFuR1BpLVNENnNnV2VYWTlLRlhnNTVqWGQzd3lET1ZJNmdIYTR0QkJrY1NlcnpRZTg3bkJFYlVaTFRJbHRWczQ5bFhteE1KOHhLeGZKNE5MMThqeXgydGtxbWloTDNNQ0tTMDR5T1ltMUVBMWZIbjZYZUpMNEpTc2tzUW9ybFE?oc=5",
     "at": "2026-08-11T12:30"
    }
-  ]
+  ],
+  "2026-11-06": []
  },
  "TTML": {
   "2026-01-30": [],
@@ -33505,6 +33738,7 @@
  },
  "TVSMOTOR": {
   "2025-12-29": [],
+  "2025-12-30": [],
   "2026-01-28": [
    {
     "k": "news",
@@ -33779,6 +34013,7 @@
   ]
  },
  "UNIONBANK": {
+  "2025-12-30": [],
   "2026-01-05": [
    {
     "k": "news",
@@ -34131,6 +34366,7 @@
   ]
  },
  "URBANCO": {
+  "2025-12-30": [],
   "2026-03-04": [],
   "2026-03-18": [
    {
@@ -34474,6 +34710,7 @@
  },
  "VEDL": {
   "2025-12-24": [],
+  "2025-12-30": [],
   "2026-01-14": [
    {
     "k": "news",
@@ -34769,9 +35006,20 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGV5cVRDQjJmYUZpMVpMRFI0SWRiZE9CdTJJRGZDMkViM245Tmp3UUh3TFZSWjRuc2tXeEdmUF9aR1dxLXV5blExQVg0cTR2TDBuQVpvNHhRdjZNQkxqWE1JRzV3TDdlRmFXX1ZFSEFiVWlxczdsWUVPYkZScW1Dcm5FdFFZZlNpYXlESG1QNXZrNjRxN01UVjc0NFpMOEJO?oc=5",
     "at": "2026-12-21T13:35"
    }
+  ],
+  "2027-01-01": [
+   {
+    "k": "news",
+    "ty": "other",
+    "t": "Vedanta Oil and Gas Shares Jump Nearly 9% as Crude Tops $90",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3VVcUdZTEpnNk9VWENGWDJTQUhvMHgtMWJLeHZUaTZwSG5CUzZ6ZksxX1V1b01LVmR2NGx6bGZGdXZsdmlYYmEzcVpCOWF0U1BNYTV5dktmNHVqYk5jUFYtX3FQQjdRVXVYSUF4RERzMmdpLTNZbDd3SHBIeGt5Q2dpaXJBczh1MTVFSk9KT2U?oc=5",
+    "at": "2027-01-01T13:15"
+   }
   ]
  },
  "VOLTAS": {
+  "2025-12-30": [],
   "2026-01-05": [],
   "2026-01-23": [],
   "2026-01-30": [
@@ -35402,6 +35650,7 @@
   ]
  },
  "WOCKPHARMA": {
+  "2025-12-30": [],
   "2026-04-01": [
    {
     "k": "news",
@@ -35725,6 +35974,7 @@
  },
  "ZENSARTECH": {
   "2025-12-26": [],
+  "2025-12-30": [],
   "2026-01-08": [],
   "2026-01-22": [],
   "2026-01-27": [],
@@ -35909,14 +36159,6 @@
    {
     "k": "news",
     "ty": "other",
-    "t": "Zen Technologies surges 12%, hits 52-week high on huge volume; here's why",
-    "src": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS3ZnMjVsQXpSMUxXcnZjVlY0SHF1U01tOVUtTGRqdERRLUpfSm1WVGRkZ0dKTmk3NG1hbm1hMFlmQWJVcnN2c09nN2JJSk9EVGY4NWI0V3Q0bHh5NGpLbzJsUzhGNVc5bGRrbWVxazF2UTlCTGY5T1J3MHItQ2ltTm5WdUpkdGVMUjQ2NXEzOHR1M3AtOGdvN0F4Zk5ETlo0aHVQcFVkNm5fTXRnZmpBajROcDBWTVBXU2g1SE9tbDNmaFpJdXNROVlFWVViSy1NbzZz0gHYAUFVX3lxTE9TVjhhbU43NkFMd0F1bmdTS2p5MlFYMU5fcTRiZl9XS3hncFdrV0JTQzNuRmxkX0RFeHM0VEpENTBhYk9VazZMeDJ2UU5BdUZtVXZNZGItWnIxX3d2TXNqSXNQSFROTHdVSW8ydGtIeWxiTkZRVGZKLTVVT3FsM3FqRFJESXhFd1Z3Q25KWFYyNlRiNFZaRWEzanVJRGRfZ1dRWEZwWDFFNmhtdHRMZ0hGemw3c3lmVGV3YlBaSm44ZjlrVXY3MGVqWVhUdHNTdmM0QlZRRUJvWA?oc=5",
-    "at": "2026-12-09T13:30"
-   },
-   {
-    "k": "news",
-    "ty": "other",
     "t": "Zen Technologies Shares: Stock Jumps 12 Per Cent to 18-Month High After VYOMRAK Drone Interceptor Launch",
     "src": "theopenpress.in",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDRwdGM4Q2lGOU05SHFpOUtUZEVIbFc1UHFOdkZsYV91YVlJSS1Kb24yTUlETVQtQXNVWTRMNmM4eDNOWk9MTnM3NFhrUmIyX2QxUWVUR2NMWjNqV3dMcEpsZFliZnExMFdDbGV5aUlCdE9KN1NxZ29DbkdFWE4tUWlQZkNpNzN2ZnpRbE1TOTVXOFpONWp0LUloZ3BFdkNlRV9KMGhpTQ?oc=5",
@@ -36056,19 +36298,19 @@
    },
    {
     "k": "news",
-    "ty": "approval",
-    "t": "Zydus Lifesciences rises after USFDA closes inspection of Moraiya plant",
-    "src": "Dailyhunt",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOW5RaXRybGJUUmc5OEt6Vmw4WlIwdXFfSl9zRE1OWmVzUTVfZjhBSzZaNHZIR1BqakY4TVJMbjBxdE5yUk5odmMtbVgyazFZYmktTmdUZjFkYXFPSDUyT1pjUmZyeVRNT3B4OUFMZi1aaGdpTFduREtDY2F5M09NVU9iVHJVZXIzMGtQU2FsdmZNV05YeDIxeUtnVWJkRnp1SGdMSHRjemNOYW1QWWRVYUVjeDkybGxCbms0NUx4MHhTV04wamY2b2lMWTM4YUY5aExmTGY5UEZBWEd4Y3VuODBmak5Za1BGU2FTQUN6RUEtUQ?oc=5",
-    "at": "2026-12-17T12:53"
-   },
-   {
-    "k": "news",
     "ty": "other",
     "t": "Zydus Lifesciences surges 8% on huge volumes; here's why",
     "src": "Business Standard",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNei1lZGZ2bFhkOFVEaXc0MjNDWWVGRTNfYzJMSmtrS1JsNjhLLThubGh5a3dIaXpoaXdZQzA4MlA4dUhFekEzSTc4RnRUOXczSzk2VlFaYUoycmxMeVZqMVZUZTRYZjJ6MWZJeWFrbWo1SFJZOGN0aDdCNmd4TU0xQTA5a0pZeXZjdFhjVTB0QklHR01LdDV3cVF0NjN3RW5lbmRiZ2FYN05mMWd3aUNYVVBaSzJsRnVEZkxaVTdB0gHDAUFVX3lxTE1uWFBTdHVVNnY5dTZCQjBVQWlKS0trbWFFSDA0X3U2R0xuUjhocWJsWUpTSEtwS3kweTF2ejF6alZZeXJDRmlXb3lMZDZqS0V5RFVYWWxHWU5Ba2NvRWhPRkFEVnBiNUcxcGdBbDVvNjFNcUp2cW41Z0ZkdUtrWEJPUkpRak95V2dOTTc4RktNdEVDZ0gtZDNTVVNXOGhJOTlTMi1YTU5KNDF4ZDFhWHc0ck1SVnFPUzI2ejdsWk9pWFJ4QQ?oc=5",
     "at": "2026-12-17T14:29"
+   },
+   {
+    "k": "news",
+    "ty": "approval",
+    "t": "Zydus Lifesciences Gets Cancer Drug Approval; Potential Revenue Estimated",
+    "src": "FlipItMoney",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmRwTGZ4MEFKZHVoQnJQeVZoYnUzRGstTnRzY2FzbC1faHlWbldQSTJid2tEazRoLS03ai1ReEFtOHVzM0dPRUlVQmEtMnl4UjdLMUFodnhUWFQwM2x4bjdLcU83ODdBZXFXelFhQVlvTXJXQzlxaFZ1NGEtTWhOdVg2NU12UGV2Y0poOTQ1ZE9RUVhtUjJFb211bHJXLWMy?oc=5",
+    "at": "2026-12-17T18:24"
    }
   ]
  },

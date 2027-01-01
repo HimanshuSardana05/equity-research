@@ -1,5 +1,189 @@
 [
  {
+  "symbol": "BHARATCOAL",
+  "name": "Bharat Coking Coal Ltd.",
+  "industry": "Oil Gas & Consumable Fuels",
+  "date": "2027-01-01",
+  "ret": 0.0787,
+  "market": 0.0,
+  "z": 4.4905,
+  "volx": 27.53,
+  "close": 29.33,
+  "state": "traded",
+  "type": "results",
+  "score": 86,
+  "parts": {
+   "price": 35,
+   "volume": 20,
+   "buzz": 20,
+   "event": 11
+  },
+  "news_n": 9,
+  "news_usual": 0.7,
+  "record": "biggest one-day gain since 16 Apr 2026",
+  "links": [
+   {
+    "t": "Coal India subsidiary Bharat Coking shares jump over 5% after strong Q3 business update",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1VoNTloS2VzUFZxaG5Sd2tCeUpwclpSTFVQbl9nYkpObURnRlFCWXB2SkhCRmpwMVhSMUhZVHdTWTRPN3pVVm4tbmZwYi1lbGJOWG5RWVVDbTZ4WkpvM2E5ZHc5N1E1WmJpd0JzLXJXMVVpbnlqMWQwMDJHbmJ4MVBsbVljY3lld2k0by1pUUM0VUd5Z0c5RUJXcTc0ZktBSnV3dG5RYU5JQ29mbUtPbm9sMUpiZ1pWWGVMbTUydlRTTHVTdVFCbWVHbWRBb3EtbTEzMzhBemE0RkdOZEdLSEtzeWR0SUl0dkFEak9Zb2lMZ9IB9wFBVV95cUxPT2lUUWl4NlYzMnNlQVI1YV95X3FRV3pEVG5DSE94MTllb04yNE1WM2RzalBoOFFMVDBjeTktT3RyQ0QzcnQyellrazJxM21TZUpRZnV3em1TeU83enRJOElmRElRS2FqVUphWFZGMlhzc0pBcHZNSFVRTFJoYmhrLXRLYVVuMWNrcktXNmdCUjlYMGpTMDRzTDVFNklBUTk0VU5wcGNqRnNqLUQwUi03dmlhTWwzcmtkRVF4TmVRMFFkb0hjQXBGZW5NMkFQb2xiMHZuZzlNX1hpZWFBZmpNb1cyaDZhSC1qaUFRdDVUY1Iwd2lLYjdZ?oc=5",
+    "at": "2027-01-01T14:33"
+   },
+   {
+    "t": "Here’s why Bharat Coking Coal shares jumped up to 12% on Friday",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFQYUFibzdNUkJFUVY1a2hpMUdmS2tnSHZVZVVwUU95Nno2Q3pPQkhmT2V1bnR3Y1JZeldNTnJEenZxTDNNTjF2WXFLYUQ1dUIxbXY2UXhQaUx5X3cwMUs0dUtpWkxEU09PSmpoQmFOMkNWMkJyb0ZiNDRLZC1iMEZaQWdldDE5aXdrdm92VzZGN01HRFg4OThDOXJUY0xua21iMFp4NVJzd0I5cm80OUVsaG01Y1RNQWfSAb8BQVVfeXFMTU5UZ0QzOV9nbVRCVE8wNG85ajJNdEExVWd1UUtFMEZJXzBCNk1OWXBEYlZxcThnRGJ1S3Fna3prbnVULTljTkJLYkZiZGdMQk5rTFdwczVoOFlNLTdnQ1JJTDMtdnJJTE5EUk91UGtEcWdxRjNSSGt1ODdXbmNCQ29JMlMyS3lpdlpOZjdEZ0dLWWdiV1VjdjZwbENuV1BFclluRE5oOWxRdWZ1Y282Q19Dc0psZ3lFbkItRFlNVUk?oc=5",
+    "at": "2027-01-01T15:43"
+   },
+   {
+    "t": "Bharat Coking Coal Ltd Surges 10.43% to Day's High of Rs 29.7 — Outperforms Sector by 7.85 Percentage Points",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdnVOTE1IMHBPZks4ckFxNkZSMjBhYjVGb2hxdUZObmpmRTBLdjJ6ei1NX0RxakNiR3NGdF8xQnRra2ljSTlveUZ4aXpWa01hcmpBYVUxVmlkR2ZRNThtS0hyYmRqemI1MURTZmdQdVo0TWlKV0Q1Ty1xRkVxYmtiWlRXYW4xYS00VkNOa2VwUFI5VDM0TUhSalZjZkhMN3V0aHpuNGxlRy0yMUJZelFNUGRnX2ZEeWZnRUFUZk9hQzJXSXI0OVVwZw?oc=5",
+    "at": "2027-01-01T14:49"
+   },
+   {
+    "t": "Bharat Coking Coal Reports 11.3% Rise in December 2026 Raw Coal Output to 3.66 MT",
+    "src": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWmRPSUdMYnJkd044RU9rcVd6VUdQWHlCVHRBcHM3d3dfTTRKclZfUjdrV0pxaU92Y29Tb01ZNTBPV2FobFdNR3dKZnh3NC1SWUpEUUxERGJZaHJYTmxzX05vX1VxaF9DOF9DVkJzU3JTMm5yMi1veWpscU1PX3lMbl9yVVQ1cmZOd0hGaFVraWlFZEJMSnVCQ2hHeEN1YkhsUGxnREx5eGJyUQ?oc=5",
+    "at": "2027-01-01T13:31"
+   }
+  ]
+ },
+ {
+  "symbol": "DELHIVERY",
+  "name": "Delhivery Ltd.",
+  "industry": "Services",
+  "date": "2027-01-01",
+  "ret": -0.073,
+  "market": 0.0,
+  "z": -4.3024,
+  "volx": 6.6088,
+  "close": 430.15,
+  "state": "traded",
+  "type": "other",
+  "score": 73,
+  "parts": {
+   "price": 33,
+   "volume": 18,
+   "buzz": 17,
+   "event": 5
+  },
+  "news_n": 8,
+  "news_usual": 1.4,
+  "record": "biggest one-day fall since 6 Nov 2025",
+  "links": [
+   {
+    "t": "Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns;...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMWM5blFLUENjUHJQVll3eEl4TjBNejhMZmg2RHc0dVd2bU9FMEpUdTNQZzZWdThibFlhcGtGZ1EtcEpQQ05mdDhsWWRZZ0lSbUNnWlBSMksxTEFzdG5jaDJlQ3IyMm03RUJsNG5iYm1wT3drSkw3QW9Cd3QwQ194WkhTa01KSHhwaGxGWEtHUjd1YWVvNF9FSUY3VVByanYwUFd0YjB5eXVJdFpXYlJ1V3NTT1NueElSWHExcnNjLTN2ejZYQ2o0czZRa3JKdVJUTXhESjNfR3JpSU5vMjJFSkJUNE1rOEtOZHFQME12ZE1RdzYwRFVzR1hUUktNR1FCSnBJ0gGIAkFVX3lxTE52dzB1dDhXNVJiUDRNb3pKQmo3Sm9qWGItYnllRzlWYXhMT3JUWVlvQ0JxbkNUdktPV1hBVmk4TWUtRTVzYkRxbFh4VEFNZ296SWNsbFdnYXZHUTRUdHpLSGp2UE5Nb3haS1ZoM0hoNEVCWUZpMGQ1eEtkUVoyc3h4X3JyNzczRVZTY0lnTjNMYndPd2VldnZaSk5HY2NVaWRvVzhKZlRvSWZ2MmNzdTdhTGVObkVpSzRQMnQ4QmlvRnNpb1NaWW5wdnJFcUtRNVpnOXBadHdtOElEVjBOUHVwNTFTLW1fRlZ1M1dpaEx3cHJTWkdmQjk3N0NPX2Y5MW1aTnphaF9EUA?oc=5",
+    "at": "2027-01-01T11:14"
+   },
+   {
+    "t": "Swiggy shares slide over 8%, Delhivery falls 7%; what's dragging these stocks?",
+    "src": "Zee Business",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0oxVEpic3Z1TnBkS1pfQkZoRy1saUI4dlZGSE1jMXZ0eHdTQ05VdzhTbVpUbDU3ekpDMjltN0pJVlhxNVZ2d2NXY3RtZExlOVJIWGhkUkNlN3o3OHNveHJXaFZoaXFVaEFLZzZ1UF9EeDc1LWtiOU9DTmk5TXpqUWhoS25HVmh3Mi1VOEhoNlZnbEtIeDRrdVB5V3J4RDhSZGhzQ0x4bnlaNGlEYk9tZHNISS1SNVVUWFpVaVV3UQ?oc=5",
+    "at": "2027-01-01T15:13"
+   },
+   {
+    "t": "Delhivery Shares Fall Over 6% to Day’s Low of Rs 438",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTdqSThwQUlYY0FRYjBPUGZDMTVpNm42UTBfSlc4SEY0c21wLUZzeUxIZGJXXzRJUmxmN1gwUXBRdk5VTWkzd0pDTTNDblhyTmRIYVdGbE1lT3ZaLVdlZ0M1QXV5ZXNFOTRBNlBab1NPSVVTQk9JYnhGbm1SX3J2MTRsM3libWs?oc=5",
+    "at": "2027-01-01T11:42"
+   },
+   {
+    "t": "Delhivery share price falls 5% as Kotak warns on Meesho insourcing; Shadowfax cut to Reduce",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMFJGRlFEN1BwQ2tIY29ScUdPWW4zOEV1ZkJRb2FFeW8zSS1POG92NUF0clhUaUx2V2wwQkVEd01yWVh5ZHI0b3FSYXdHUWlNX25LUXR3U09BUVc1TDZjcldGX0dLZGFKZGU2SEtJdjdnX0QwelZ6MmZtbEZTdGQwcHlSTndoX0ZjTjc3WTI2b3hpeTZhSUY0NzBGdjVFV2JFcU1fTVJOTVlJWGxZNmd1VkF2YkhXTE0taFRERl9aQ0hxdmh1UFVYVm9QTW90M01scXBETDR5VHNEREVqNUQxcUMtai1fYnhQQlg4?oc=5",
+    "at": "2027-01-01T11:18"
+   }
+  ]
+ },
+ {
+  "symbol": "AFFLE",
+  "name": "Affle 3i Ltd.",
+  "industry": "Information Technology",
+  "date": "2027-01-01",
+  "ret": 0.0939,
+  "market": 0.0,
+  "z": 3.3774,
+  "volx": 16.9889,
+  "close": 1681.1,
+  "state": "traded",
+  "type": "deal",
+  "score": 67,
+  "parts": {
+   "price": 24,
+   "volume": 20,
+   "buzz": 7,
+   "event": 17
+  },
+  "news_n": 2,
+  "news_usual": 0.5,
+  "record": "",
+  "links": [
+   {
+    "t": "Affle 3i progresses with Perion Network acquisition",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWpIT3NBTkFDYnpXZEhsOWFJZHhLaS1kaHhZVk9BS05senNwU1BsNVpyQUJFVXZaUTdDUFNWR3JtNEJET2hBblVVYnVDeWJRX0dybGVjbW1NTXlqV1QtQklLVmhUTkxwUG52UlBiUU5VR1gzVHVxNkYzb2lETzYxOVVTSF9OYWdNaGhpNWxvVFptZw?oc=5",
+    "at": "2027-01-01T08:25"
+   },
+   {
+    "t": "Affle 3i Ltd Surges 7.45% to Day's High of Rs 1647.4 — Outperforms Sector by 6.71 Percentage Points",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlZINFBJbWlrS1poMThsSEJxZFBWeUpXRFh4QTJ4SjloMmJzS0JGSzVIaUIwdnlFVmZlT0R1Z3dqSHcxU3BuTk4zWEkxNUJDN05MZ0hxaGVVWjJpLS0ybkwxbTJLcnBmZU9mTy1jakpBM0taWWVqclA0MkxKMHNKT29lbFpHZHJza3o4ZVY3TzlxMGwyelY0NUZhRk84RERvZjQ5Rm9PMmZCVERpTTktNGE4QXNyNHJiV0E?oc=5",
+    "at": "2027-01-01T12:19"
+   }
+  ]
+ },
+ {
+  "symbol": "EICHERMOT",
+  "name": "Eicher Motors Ltd.",
+  "industry": "Automobile and Auto Components",
+  "date": "2027-01-01",
+  "ret": 0.0425,
+  "market": 0.0,
+  "z": 2.8277,
+  "volx": 3.6155,
+  "close": 8846.0,
+  "state": "traded",
+  "type": "results",
+  "score": 54,
+  "parts": {
+   "price": 18,
+   "volume": 12,
+   "buzz": 12,
+   "event": 11
+  },
+  "news_n": 14,
+  "news_usual": 4.0,
+  "record": "",
+  "links": [
+   {
+    "t": "Eicher Motors shares rise 5% to hit record high on Royal Enfield's best ever monthly sales",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOGFtMXU4emxfSFpzMXRvcDR4ME5RdkN0azFFb0RrNHJobnZieVltYnYzSHlXdndSSkU0WnNxMFNGeFRKM3lPUWhFdGdVaUxISjZtOU1waU9iT3lCN0hoZ2gxYXpEaUxfNDFkSVVISFdPNGd1LWtaQXR3enJJYlpkc1B3b3l4czVPNGI3RXoxeUg2Nzl3WWFhTFh6VjMwcTNFSm9BUjJLdHhkaHQzTm9pbnpXZUhvNElVZEJmdmx4eHA5LVFTVjdKSXl2RWJtZU5kZkM2SHc3SUxTemJzSnFLd1ZPNTdfRFk0Y29VeC1KQjZmcXVLVVk3Y9IB_gFBVV95cUxOdktNVDl0WXYyNXA5V0VHV0swNjVET2JNUXJLaXcyY1hXODVkUlNQZVdkT19TN21wdG9KU05LaWYxeWVMeWwxLUZXcGFvSmt5OUtGQ0FUOWQ4WDR6bDdpT0N5WENiaUtRaEFyRFpMdkZMNmU3b1lYUUdlaEdHWkZTSlljSW5LUmFxZGxFRWNWSkU5aXhkRjIyRXNYME9zUEhweW1XdFBUR3k5Yzg4aG9WcDYzZ0xDTWN1RHlvbFJidmZKZ0pIY3ZrRUJ5ZTMwanlOMk0zWkwxczhRaWdQR2N6NGpGNHUzTTU0NEphRzdDNFBTd0YzOFZ4SGVqb2dCUQ?oc=5",
+    "at": "2027-01-01T13:46"
+   },
+   {
+    "t": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWUFSNXFkdmdSYVFtck5rbUxkX05xSVlGNXd2OUVNV2dOUXN2bHNMYTVna1Q5dlJfcGRtRUFWajZXenhTY05vMDNVTjE0TlZHdUxRLWczMHFXcFphWFZmb0hDX3RFWWZ6bTJDWC1mWGJGZ0VQUjhuX2FuOUJlenI5M3VYMi0tbTZzUTFmRUctaXZnUlhWWEtNYjNBQnF0QkFRR0l5MGFleUJRX29nekY3cWYzeWhBSEM3ZkNvanJPcTN2VER2b1RmU1pzU0RpdWMweTRudHllYjJiSzdBMzBMOTY0TU5TdGJvUEtnU2hpeVc5NDdRNE9tSTFR0gH_AUFVX3lxTE5UQlZVQjJYUlVnZ0xJekVOeG1jN2pEUDI5SUNFZVBkU0pIbWRhRVFjWXpEMDlmVlRJNFdXSVN1R0NMeWE3Z0JvUHd1ck1XVGxYcEdMZzNmRzVrd29PdFpwNC01X1ViaHM4cERVRFE0dTVQT2pDUmdPNU83OHI5dm9mMm1saHNoQ3B1OG1PN0FFOXhCVk1kbVY5VHhBdERXNkFJelBFT2ZWLVRNU1ExOUpqdmRjMEpfakpPQnJCN2lLUGdHM3RxZVU3Njc5RVRhS244ckFwNnlMTmpFLWs2Y3NYWnR1eEZQeWE4dTZTajRwaml4QVpCcUFLMWFscktNYw?oc=5",
+    "at": "2027-01-01T12:26"
+   },
+   {
+    "t": "Eicher Motors shares climb 4% as motorcycle sales jump 46%, international business grows 24% YoY",
+    "src": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd09JRFVNS3J2MkxDSE8xcm02cG1TZVo2NjAwR0dJT2oxeWt4TVM0MFBrd1UzM0tZR19RUkVDVUVsdVpiME1OZTRvUjRRa0FUdU1udEtEYm8tOGNHM0Z0R2h1NmFEZGZUU2RmbGJ0cjZ1OFE2X09JMDdtOTBoYWNoT2RNdXc2Y0Rpc0x0b2o5YW9XNUlqR3B6ZE9jdndIUzVzME9VM2Nuci1oWTc4QWNBNlVVUHBEWFVUNndEckNwd1BEYmc1ME1nZkdid1hwS01xeXFEN244VnlqRTRKRHkyZXRMbGRzZ3BmTGpabUlJZ29mUmFzRnNScU1B0gH_AUFVX3lxTE1iU1FjaUl0MjhyY0EtbzNRZFJoSnMtaGNoLThTVzdvVC1TVDcwQUhOMldtUU1lcnlQNGRKNWFYVDVmeEIzbVRpR0NMMl9NVjg5eWFrQk5zSVdBcTNvWC1Dc0ZfLTk1Y1MwTVVvNFFiY3BoZ2xvUTZfM09oaXMwWW5wZFp3TFNkN2FYZ1NfbE5nUktFVms5Vmp4MEh3UmtCeHM4MTEyTHYtUGo1VEE0QTM5bFdlOHplSTNVbUwzS3dEVG1GT0RIV3Q3bG5Ea21ZZXpFenVDZVJFbjlEQ21JZG4yclFSb2N1anZCZnFQZ1N4azhuZzh6NmlxOVVMdGNyZw?oc=5",
+    "at": "2027-01-01T13:28"
+   },
+   {
+    "t": "Large-Cap Segment Sees Mixed Performance as Eicher Motors Leads Gains",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMEY3MGs5NkpQOUJERmJOd0txeUM0TzNoM21sc2pZMV9LR0M1RmViTWlGOTQyRUdIRzNYQVpBXzZfelZpZVowSkpwaGV5NlBIbG1RZzhHZTRVazBaODVaSmZoaDBDQlk2Tm1VcGhqNjhEU3JwTnhXU20wQmtFWHp3SlBwSzJjVlQ3QTZ3eWxudXNfaVUtUWU0MUd1amd5TmhuamFHVHoxdjRIMjg0ODlsVEJkZHBPRnVYN0RhOHpTV2tRTUd2Qmtz?oc=5",
+    "at": "2027-01-01T13:00"
+   }
+  ]
+ },
+ {
   "symbol": "POLYCAB",
   "name": "Polycab India Ltd.",
   "industry": "Capital Goods",
@@ -18,7 +202,7 @@
    "buzz": 20,
    "event": 5
   },
-  "news_n": 6,
+  "news_n": 7,
   "news_usual": 0.6,
   "record": "biggest one-day gain since 19 Mar 2025",
   "links": [
@@ -35,16 +219,16 @@
     "at": "2026-12-31T13:01"
    },
    {
+    "t": "Polycab India Share Price",
+    "src": "Upstox",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBldjI2Wm81OFlVS1pReklJU3JKZGwweE9xTWlFY2xHLTNvX0lndWN6eFFGakJ1cDNDY2NiMHNDclFIdV96Tnp3ZFM4TWZEVDU5NEdBaDdiWlUteHd2OTZTclZxcXNzRXVWSFBCcA?oc=5",
+    "at": "2026-12-31T16:19"
+   },
+   {
     "t": "Polycab India Ltd (POLYCAB) Financials: Income Statement, Balance Sheet and Cash Flow",
     "src": "TechGraph",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nM1pOODc1OUUzZWx6c09MOVdYYUpuTTUwU285aXYteXJidnZBbEM3eXQ3REVVXy1Hc2F3XzFnTVM1YVVGa2prS2gzajlHUFhITEw2ZUlubE5Ma2p3a2w1RTJIaVFuWVRpSVI1N1NaMA?oc=5",
     "at": "2026-12-31T09:49"
-   },
-   {
-    "t": "Why Are Polycab India, KEI Industries, RR Kabel and Other Cable Stocks Rallying Up to 11% Today?",
-    "src": "Trade Brains",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGgzVTc3SGwxUV94N21wOWloTzZsaGVsdklMZWdvb3VfM1VNYkZ1QjRCQmdIMWM2SGNJTExqeDFKbE9GTnhtVVJUY2U0SjJKZW5xb0dEMDRmRW85U1diUXdmajB0N0s3RThzbExyYkxBa015OWFhYUdpRmZvMWlpaVlRUnUtLVJvMXV1MHhtR3ZtV3M2THNNZkNRMHdFVXZPdzJfNVdCdXdkMXZpM09jcm0yek9Sd3B5Sjc4OGNUcnlaNjIzNTVyMHlTaldhWEtVeGlIbWtB?oc=5",
-    "at": "2026-12-31T11:30"
    }
   ]
  },
@@ -67,8 +251,8 @@
    "buzz": 20,
    "event": 15
   },
-  "news_n": 34,
-  "news_usual": 1.8,
+  "news_n": 36,
+  "news_usual": 1.7,
   "record": "biggest one-day gain since 17 Aug 2026",
   "links": [
    {
@@ -165,8 +349,8 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 45,
-  "news_usual": 3.0,
+  "news_n": 41,
+  "news_usual": 0.5,
   "record": "",
   "links": [
    {
@@ -318,55 +502,6 @@
   ]
  },
  {
-  "symbol": "CUPID",
-  "name": "Cupid Ltd.",
-  "industry": "Fast Moving Consumer Goods",
-  "date": "2026-12-30",
-  "ret": -0.23,
-  "market": -0.0131,
-  "z": -6.3158,
-  "volx": 6.5422,
-  "close": 292.05,
-  "state": "traded",
-  "type": "results",
-  "score": 89,
-  "parts": {
-   "price": 40,
-   "volume": 18,
-   "buzz": 20,
-   "event": 11
-  },
-  "news_n": 23,
-  "news_usual": 0.5,
-  "record": "biggest one-day fall in its price history",
-  "links": [
-   {
-    "t": "Cupid Shares Plunge 20% Following Disappointing Quarterly Results",
-    "src": "FlipItMoney",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUl9WNDNsT0Z1WGZtOGdWZ3Y2VTE5aTZYOUVqTmswNVF1LWYxZ3N6bVZvZkY1NlhKcU5HLTh3cXM3N2RsRUZnNTR2ZVF1bi1SRFUtSVJJbXNSb3pCckFIb0RLdGg0T0JfRUcxb0xFaUNBVGJlQ2JqVHdON180RkdYc3FqeldpSE9qZXdBR29oaDNXaTRpT2c?oc=5",
-    "at": "2026-12-30T13:12"
-   },
-   {
-    "t": "Cupid share crash: Should you buy the dip after multibagger plunges 26%? Why technical indicators scream m",
-    "src": "The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTEsybWhjYXhfLVFpRW10MWxBTDBGLWZ5VUJ0X3FVbFZKRHBlTTlRWTlJR0ROX1lCdVRRLUR4eG1qdlFRS1ZUM0NBcWgxRW9hV3FJd0ZxQTU3NkFCV0xOVmo3ZTdjVmc2QzNnUmFIeGtKYlFKVkdJbmZNWWlSU1Z6RW9uNkdiTTNsTExWZkFLZkFnRHp0c3JTTGlha1AwMVE3V1FENXRMTTcxWG4wRmFKWUlZZnZsc0FzM3BnZ1NIVDdTcDV3V2poSkUtenpHdkZTOHlQQ0xPeGZvVTNmUFpPRU84YkpmVjREUjA4Wk9TR3dDOHkzamROdWpGcl9qYkR4UEwtWWhOSW5xS015YVZjdVhpSGlaVGlfcTUw0gGgAkFVX3lxTE9pWW9aZG9rWFdfbkc0QWxoMmNGemdORWhVVThaanFVR1U0RVc0UkxkQUtqX3VfT1ZWWnM5dzVmcGZHVktCazlHV3dRaDhGNW1UVnpBdjctLWl4b2JldUtIZlBIMHdSLXZKaGRxRHZZTHNrMDZKRzMxTnlpQUhjTWRNMnhOZnJqYmJNRm5POXdhV1o0TjdjRG16dEc0bng3MFJHLU9zdXF4XzdkR210bnFsTzEwa2tRR210bTN4bjVnaDVnMjMtS2ltVE1Lam9GbjN6OU1PeGZ5MVVDVm9fLVhQaXNNaVplUlpUdDd0Sy1KX0xJSjRnaVJUYXgxcG5TNjRoR2I2R2Vtc1RXWmRXOTdHOWQwNk02WFBSbURKd0w0Uw?oc=5",
-    "at": "2026-12-30T13:48"
-   },
-   {
-    "t": "Cupid shares crash 26% on F&O debut",
-    "src": "NewsBytes",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRXgtZjRQUG5MYmcyMmdoZ21QRm1OZ0J4Nl9xNWgyMXB5REx1d0xzeUdWaGlLR0lSc3JTbDRtamo0S1p6OEJXZ3NEQkkxR2tmcEtTUWp2R25ZeGU1czQwbzI3UzlTbm9VYTNlekFfYTF1Z1VCSHV0NFdDajE1d1VCNm8yMUlfZXJfdnJ3?oc=5",
-    "at": "2026-12-30T13:00"
-   },
-   {
-    "t": "Cupid Shares Fall 20% Despite 133% Profit Growth: Is the Multibagger Dream Run Over?",
-    "src": "NiftyTrader",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fNE92eEhUdml3Wl9JVl95NlZEbzRGcTc2MEhaZkltM1hOMWtwRXJSSGcxT3RTYVZlMXM4elc2ZkJ6YWxiYjhrS3F3bTBvTmJ0c3REdkVsOUVBc29MVkNBMjVBbmx6UkU?oc=5",
-    "at": "2026-12-30T13:48"
-   }
-  ]
- },
- {
   "symbol": "PATANJALI",
   "name": "Patanjali Foods Ltd.",
   "industry": "Fast Moving Consumer Goods",
@@ -378,15 +513,15 @@
   "close": 228.45,
   "state": "traded",
   "type": "capital",
-  "score": 86,
+  "score": 87,
   "parts": {
    "price": 40,
    "volume": 20,
-   "buzz": 14,
+   "buzz": 15,
    "event": 12
   },
   "news_n": 13,
-  "news_usual": 3.1,
+  "news_usual": 2.8,
   "record": "biggest one-day fall since 27 Jan 2020",
   "links": [
    {
@@ -412,6 +547,55 @@
     "src": "Moneylife",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaXpfSTVpLTRuTkkwYjExc053WGVBUWVkeXpYZTdMS1ZiUndjbzlacFg2eEVHaG5HX1NadXB4U2thNXNDdmxFb3JCaHJPVjhLdFdDMUtVbFliOFdPTkRwNTVaR3owenprc29nWnZDVW9RVWRmVTZpQ2F0Q3NHeFd3NXV3MlNuRmVvYnZNeE9sRldNY3FVTExGSGhibEp0NGxxLS05dXhvWnJSMVJYQnNfOTBGN3NFQXpDUGE4WGo0NzNJZGFuRFNGaDBwYXFrZk5hb2JFUGNHa0s?oc=5",
     "at": "2026-12-30T18:26"
+   }
+  ]
+ },
+ {
+  "symbol": "CUPID",
+  "name": "Cupid Ltd.",
+  "industry": "Fast Moving Consumer Goods",
+  "date": "2026-12-30",
+  "ret": -0.23,
+  "market": -0.0131,
+  "z": -6.3158,
+  "volx": 6.5422,
+  "close": 292.05,
+  "state": "traded",
+  "type": "other",
+  "score": 83,
+  "parts": {
+   "price": 40,
+   "volume": 18,
+   "buzz": 20,
+   "event": 5
+  },
+  "news_n": 7,
+  "news_usual": 0.5,
+  "record": "biggest one-day fall in its price history",
+  "links": [
+   {
+    "t": "Why Cupid shares crashed 26% after their F&O debut",
+    "src": "Mathrubhumi English",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUzVwbEROYnBVTG5BM1V4OXB4MldLeXlVY0tJdjdFb0U2Z2V3YmRnaGY3N1M5N1dSNlo2amo2ay1SNW04SnV6aXlmSkl2bkd6MkdaVnRtZWNXMGdMMzZMSVpjcEZDTXFSODJSalFweExEWUFvbGxkZUVDRE5wT0ZkTFpyZE4wbVY1QmNSaG9nZ05FcUx5dlNhM2xUU2YxS0hHb0wzdzNUV29MbUNGS2xhdjlQWFdBQy1yZUJEWHlXbVBhSTTSAcgBQVVfeXFMUDgtMTFuNEM0RV9xRk5BS3cxWDEtQU1fRW04YkJxZ1pMRC0xOWc4Z2N0NkZoOF9zMzFxdFJsVUlyRktkZmpxa196OGJBV09HaVVOU3NEbjN0UGZOdFpkbU5MT1U2OWJJOUJjUmlheXVGRlVDRWQyeVpGcGdidFJkVVZ5R3lLRGNYMld5SHV4MmExRy1sU09MQ0hydjJxWGZZQURzS1EtdUExTVhCVlAyY2J3cWVSdjlVT2tfeFJ6UGtHS2pmWHQ4QXE?oc=5",
+    "at": "2026-12-30T15:41"
+   },
+   {
+    "t": "Cupid Shares Crash 28% as F&O Debut Triggers Heavy Selling",
+    "src": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFdGd3MxcWVWWkNueGtXRWdKcm5xRFhlTUYzQjd5NVVJMlpxLVVVaWc5V2JFTGhocExLZ2Y1OFV5T0ZEMHpnVDh6eUR4Zks4cEVPQ3JpcmJQX2Z0SThtcmJxV2dlcVVzNHV1em5ISDVMejIxNXNXUGhfcUxXOFh0NWZJNkNjWjExNlF3ck9Pcw?oc=5",
+    "at": "2026-12-30T14:17"
+   },
+   {
+    "t": "Cupid Share Price Falls 20% on NSE F&O Debut; Why Are Shares Tanking Today?",
+    "src": "APAC Media",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2RacmRjTmhOWVFxc2hyM1ZMRjBNLXl5OXY2Y0J1TXVwYmxaa0VPcW8zN1pmck5UWFJyTnB0QVh4TWdCZmFjbUd4OS1obzhoblc3QWRKUWtEZTNQWEZFbGNRQ0VqNkRtVllBak1vTkpHQkZrRnlQUUNnRUJpNmsyWlh2ZkZtT3lZ?oc=5",
+    "at": "2026-12-30T17:51"
+   },
+   {
+    "t": "F&O debut, buyback limbo drag Cupid, Patanjali Foods shares down 23%",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnNjZ2hpRnpzRndiQXFrZ19MYnctUWdvc1JXbzVJTUxhbm9GUEdxRjJMaHZ6NkpDbkhrRUY4ekFXM3Jnc1FVZ05sM0FLNmp2b2lSN2JWLW5YeVhkandlNU9ReVJmMUdMSlozV0ltTWJWS3FWY1J3UXBsUFlrSHlzeWpudnRUNkJRbDMxUHhjbndETndqbTUxaWdEV1UyVWg1cGc2SjA4OFJzcmpfM1JpZWlSZlZ2azAxZkowa3V3eXlJOUctbEppOWFMN03SAdIBQVVfeXFMUE1tclRYZGJtcVVhWFRBTHdBU0laTFJmbi1zdGpqQUptZmRUdm9kaENRRjItNDJJZ0tNNldlQjJNSV9lajNuY2VFUkFVVTdvVGtuUV9NVG1JVUswVnRRVGRkaFRHZFNXVVN1VmJDUGFKVGEteHdrbHBUeWpqbERKdThDVE1uWUZXYmpzRk85SDRTWnI5YThzZTdKTDdrMVh2LXE3dGIxbkhBR0g5RTU2QXUwWHcxVVEtajFDSm1BWkQ2N0hjX1YyNmhDOU01N1lNNDl3?oc=5",
+    "at": "2026-12-30T22:51"
    }
   ]
  },
@@ -568,7 +752,7 @@
   "close": 2328.0,
   "state": "traded",
   "type": "other",
-  "score": 58,
+  "score": 59,
   "parts": {
    "price": 18,
    "volume": 19,
@@ -600,6 +784,67 @@
   ]
  },
  {
+  "symbol": "BHEL",
+  "name": "Bharat Heavy Electricals Ltd.",
+  "industry": "Capital Goods",
+  "date": "2026-12-30",
+  "ret": -0.0617,
+  "market": -0.0131,
+  "z": -2.1404,
+  "volx": 2.6483,
+  "close": 426.0,
+  "state": "traded",
+  "type": "order",
+  "score": 54,
+  "parts": {
+   "price": 11,
+   "volume": 9,
+   "buzz": 20,
+   "event": 13
+  },
+  "news_n": 5,
+  "news_usual": 0.5,
+  "record": "",
+  "links": [
+   {
+    "t": "BHEL Secures ₹150 Crore Preliminary Order, Eyes ₹10,000 Crore Odisha Thermal Power Project",
+    "src": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORy1GRFBDUzhWeVhHcnV0YmR5V2xVVF83V3VPOUozcFBhb2h4eXc0ZFJXSU5hanRmYW12RFVvUEQ5dHVBX1JmZjRLZjZydVM1WlBnT0lzU1o3OUNYVkctMG9qNmlRanRWWnd3bGJvd2UzaE9KUjBHRy1WSk5oeF81WmpsdlUxT0NEdVQzczVYajAwNWRrOW43cDZqak5nSUdKY2VFTHJ6dTQ4bUI2SmhFWHB0a29La1VtblVYNzc1N3pxN1Bxd1HSAcsBQVVfeXFMTVFxUVlkaUxvX20tam84a2k0R29POVp1UE5GZmFaZnBHTks0RUNNak0yYWZ0bkUzRDBiNlp0QmJFVDlsdWlNcWhEM2VHSS0zY2NGUEFjUG1iV1Z4aldCSmRPemdhQnBtdnEtMjNsYWpZc2hIRXY2MWxaRVVVU0xIVDRwb290NjJYV2EtLXM3cVM1QVIzNWozMy1WWGJ3VmRTVlZLb09adjNkT1RyOUZDUVAwQUdEVEU5SU01SHVoc2RCQjNlT1lTcjc2RFE?oc=5",
+    "at": "2026-12-30T18:37"
+   },
+   {
+    "t": "Bharat Heavy Electricals Ltd. Hits Intraday Low Amid Price Pressure on 30 Dec 2026",
+    "src": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbS0zRXd1X1Q3bmpJaXZfU0tSWGxKdDVka3M1MThTRDFzX3N4cDJOM1VYMWVGd2RSenM1SU1CNmxyUElacnJWTnVjZGp5eGtjTWd5VWxmQm0wajhwVWUwR3dzNkdqcDZMWVRnVHlZOWNpeEZNNWh4SC1uem9kaHpGZmZYM1BBaVYxR0RUNnlVc2ZlaGxORTR3Y3N2WUVjZHJUUWNFRGRLMjJGVGplN0VRdERydV9CMHhKdWkxMDlJYmg0NUNjNnpPN29JbXFycEZMdFk4TWtn?oc=5",
+    "at": "2026-12-30T11:32"
+   },
+   {
+    "t": "Bharat Heavy Electricals secures LNTP order from Odisha Power Generation Corporation",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa29CT0RpNUJtYkVMZnRvNjVTZHd3ZHJaX0Nkai1EZUF6UzBScWlTOThhcHQ1c2RrRkNvMTNoV1MzU19Kd20tVFFJQXNpeVF5c2djVzNleXlTUWFwaTFSTXR5OUtWM296UGk3YmZlbTVrTEcwWm1TaHN0Wk56d2ttbzdnMUdGeGo0TDJqVFYxNzRuc0lVNTBOQzctLXV5VDA5LTNvZUgwZnVTWHRRQnNLVElRb1JpQ2ZLdl9EYXhB?oc=5",
+    "at": "2026-12-30T17:46"
+   },
+   {
+    "t": "BHEL Q2FY27 Results: Net profit up 120% YoY to ₹810 crore",
+    "src": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEZwOG9jaEhLeW9tdWN6ZjN4WDRXRmtnR1JoZlNPS21HVFlrQUtJZ2ZSdkNibG4tNFNyWkZ5ajluN0hZejFnejNtdXBkeGx4emgxcmFSRzhyTjB1d1RkbVhtckh5V2tBY09peXVWcUVta2taeF9aVTlFOXZpWUtPTVNhTFZFbm9hTTI2dkRaQk0yUEVEZm5WOWpXN01RR095VGVWZ1FTWHlVbmI4YVE?oc=5",
+    "at": "2026-12-30T06:22"
+   },
+   {
+    "t": "Bagging/Receiving of orders/contracts",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1252_WebXMLFile_20261230_172801269.xml",
+    "at": "2026-12-30T17:28"
+   },
+   {
+    "t": "Bagging/Receiving of orders/contracts",
+    "src": "NSE filing",
+    "url": "https://nsearchives.nseindia.in/corporate/BHEL_30122026172308_order_opgcl30122026.pdf",
+    "at": "2026-12-30T17:23"
+   }
+  ]
+ },
+ {
   "symbol": "CPPLUS",
   "name": "Aditya Infotech Ltd.",
   "industry": "Capital Goods",
@@ -619,7 +864,7 @@
    "event": 5
   },
   "news_n": 3,
-  "news_usual": 1.5,
+  "news_usual": 1.6,
   "record": "biggest one-day gain since 1 Jun 2026",
   "links": [
    {
@@ -639,55 +884,6 @@
     "src": "MarketsMojo",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTDVEX2tMOEMzaE0wQW9ENWFxWGlFczhBSUUyMzdDT21aaV83X1AzUkcwMk5vOHRYX0s1azVoTEZoeHpxZ1Vodzc0QXV0VDd6enhWZUI1UjVRdGMzZDRPSlVsUk1QVEUtR2t3ejNvSHYtcnRnRzhiaDcxaGtrMWpQcTZjYUNEUlFja3A5V0xWNjRWcDJ1d0MyaFJ2R2lhdF9IX0EwRjAtbFBfWm5zdU5KVk1iT3BlR09FWThVYlB4Y3hXZEhFcHR4NDdRMnJUeF9KN3c?oc=5",
     "at": "2026-12-30T14:34"
-   }
-  ]
- },
- {
-  "symbol": "BHEL",
-  "name": "Bharat Heavy Electricals Ltd.",
-  "industry": "Capital Goods",
-  "date": "2026-12-30",
-  "ret": -0.0617,
-  "market": -0.0131,
-  "z": -2.1404,
-  "volx": 2.6483,
-  "close": 426.0,
-  "state": "traded",
-  "type": "results",
-  "score": 52,
-  "parts": {
-   "price": 11,
-   "volume": 9,
-   "buzz": 20,
-   "event": 11
-  },
-  "news_n": 6,
-  "news_usual": 0.5,
-  "record": "",
-  "links": [
-   {
-    "t": "BHEL Shares Tank 13% On Weak March Quarter Earnings",
-    "src": "NDTV Profit",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZk1IOFZHeXV3VzJZcVJHa0YwMlp4OTdyc0p1N1A4MTlZVmhIOG84TlJXMUZQOFpZc3BYSkNLWFF2cmtwV3dReks0YTlWUDNkM09EVFFjSklJdGZNRGY1RjZiVC1ySl8yTFptYUExTlVTVk01aVF1QWowVG14NDRrc2tDbW1SS3NKTi1naDNPTjZuZE1kN29vY25zVmQtOXhaaHhmX053?oc=5",
-    "at": "2026-12-30T23:04"
-   },
-   {
-    "t": "Bharat Heavy Electricals Ltd. Hits Intraday Low Amid Price Pressure on 30 Dec 2026",
-    "src": "MarketsMojo",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbS0zRXd1X1Q3bmpJaXZfU0tSWGxKdDVka3M1MThTRDFzX3N4cDJOM1VYMWVGd2RSenM1SU1CNmxyUElacnJWTnVjZGp5eGtjTWd5VWxmQm0wajhwVWUwR3dzNkdqcDZMWVRnVHlZOWNpeEZNNWh4SC1uem9kaHpGZmZYM1BBaVYxR0RUNnlVc2ZlaGxORTR3Y3N2WUVjZHJUUWNFRGRLMjJGVGplN0VRdERydV9CMHhKdWkxMDlJYmg0NUNjNnpPN29JbXFycEZMdFk4TWtn?oc=5",
-    "at": "2026-12-30T11:32"
-   },
-   {
-    "t": "BHEL Secures ₹150 Crore Preliminary Order, Eyes ₹10,000 Crore Odisha Thermal Power Project",
-    "src": "Free Press Journal",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORy1GRFBDUzhWeVhHcnV0YmR5V2xVVF83V3VPOUozcFBhb2h4eXc0ZFJXSU5hanRmYW12RFVvUEQ5dHVBX1JmZjRLZjZydVM1WlBnT0lzU1o3OUNYVkctMG9qNmlRanRWWnd3bGJvd2UzaE9KUjBHRy1WSk5oeF81WmpsdlUxT0NEdVQzczVYajAwNWRrOW43cDZqak5nSUdKY2VFTHJ6dTQ4bUI2SmhFWHB0a29La1VtblVYNzc1N3pxN1Bxd1HSAcsBQVVfeXFMTVFxUVlkaUxvX20tam84a2k0R29POVp1UE5GZmFaZnBHTks0RUNNak0yYWZ0bkUzRDBiNlp0QmJFVDlsdWlNcWhEM2VHSS0zY2NGUEFjUG1iV1Z4aldCSmRPemdhQnBtdnEtMjNsYWpZc2hIRXY2MWxaRVVVU0xIVDRwb290NjJYV2EtLXM3cVM1QVIzNWozMy1WWGJ3VmRTVlZLb09adjNkT1RyOUZDUVAwQUdEVEU5SU01SHVoc2RCQjNlT1lTcjc2RFE?oc=5",
-    "at": "2026-12-30T18:37"
-   },
-   {
-    "t": "BHEL Q2FY27 Results: Net profit up 120% YoY to ₹810 crore",
-    "src": "scanx.trade",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEZwOG9jaEhLeW9tdWN6ZjN4WDRXRmtnR1JoZlNPS21HVFlrQUtJZ2ZSdkNibG4tNFNyWkZ5ajluN0hZejFnejNtdXBkeGx4emgxcmFSRzhyTjB1d1RkbVhtckh5V2tBY09peXVWcUVta2taeF9aVTlFOXZpWUtPTVNhTFZFbm9hTTI2dkRaQk0yUEVEZm5WOWpXN01RR095VGVWZ1FTWHlVbmI4YVE?oc=5",
-    "at": "2026-12-30T06:22"
    }
   ]
  },
