@@ -2,14 +2,15 @@
    It opens the published site (branch "site") in a browser and uses the site's own drawing code, rules and data,
    so the charts always match the site and a new level of the trade logic shows up here without a change.
 
-   node report/daily_pdf.js OUT.pdf [--date YYYY-MM-DD] [--max-ranges 30]
+   node report/daily_pdf.js OUT.pdf [--date YYYY-MM-DD] [--max-ranges 30] [--drop SYM,SYM]
    --date: stop with exit code 3 when the site's prices are not from that day (holiday, or the update has not finished).
+   --drop: leave out the news line of these stocks (the headline search is by name, so read the printed news and drop wrong ones).
    Prints one line of JSON: as_of, pages and the symbols in each part. */
 "use strict";
 const { execFileSync } = require("child_process"), fs = require("fs"), os = require("os"), path = require("path");
 const { chromium } = require("playwright");
 const args = process.argv.slice(2), opt = (k, d) => { const i = args.indexOf(k); return i < 0 ? d : args[i + 1] };
-const OUT = args[0], DATE = opt("--date", null), MAX = +opt("--max-ranges", 30), REPO = path.resolve(__dirname, "..");
+const OUT = args[0], DATE = opt("--date", null), MAX = +opt("--max-ranges", 30), DROP = (opt("--drop", "") || "").split(",").filter(Boolean), REPO = path.resolve(__dirname, "..");
 if (!OUT || OUT.startsWith("--")) { console.error("usage: node report/daily_pdf.js OUT.pdf [--date YYYY-MM-DD] [--max-ranges 30]"); process.exit(2) }
 const git = (...a) => execFileSync("git", ["-C", REPO, ...a], { maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "pipe"] });
 const TYPES = { html: "text/html", js: "text/javascript", json: "application/json", css: "text/css", png: "image/png" };
@@ -49,14 +50,21 @@ async function plan(MAX) {
   const ses = (SP.sessions || [])[0];
   SP.picks.filter(x => x.date === ses || (x.state === "fresh" && x.date >= ses)).sort((a, b) => b.score - a.score).filter((x, i, a) => a.findIndex(y => y.symbol === x.symbol) === i)
     .forEach(x => out.push({ part: "Surprises", sym: x.symbol, name: x.short, close: x.last ?? x.close, tag: x.state === "fresh" ? "Not traded yet" : sg(x.ret), dir: x.state === "fresh" ? 0 : Math.sign(x.ret),
-      notes: [`${SP.types[x.type]}. ${spWhy(x)} Score ${x.score}.`], links: x.links.slice(0, 2).filter(l => safeUrl(l.url)), mark: x.state === "traded" ? { date: x.date, dir: x.ret, text: "" } : null }));
+      notes: [x.state === "fresh" ? "Came out after the close" : `${SP.types[x.type]} · ${x.volx >= 10 ? Math.round(x.volx) : x.volx.toFixed(1)}x volume${x.record ? " · " + x.record : ""}`], links: x.links.slice(0, 1).filter(l => safeUrl(l.url)), mark: x.state === "traded" ? { date: x.date, dir: x.ret, text: "" } : null }));
   // Best setups: what can still be bought, then what is running
   const order = { new: 0, part: 1, run: 2 }, px = p => "₹" + p.toLocaleString("en-IN", { maximumFractionDigits: 2 }), S0 = B.picks.map(x => ({ x, s: bestState(x, B.rules, 100000) }));
   S0.filter(q => q.s.k in order).sort((a, b) => order[a.s.k] - order[b.s.k] || (a.x.date < b.x.date ? 1 : -1)).forEach(({ x, s }) => {
     const hit = k => s.q && s.q.fills.some(f => f.k === k), dup = B.picks.find(y => y.sym === x.sym && y.date < x.date);
-    const notes = [`Buy ${px(x.e[0])}${hit(0) ? " (filled)" : ""} and ${px(x.e[1])}${hit(1) ? " (filled)" : ""}, stop ${px(x.sl)}, target ${px(s.target)}. ₹1 lakh: ${s.sh} each, risk ${rup(s.loss)}, reward ${rup(s.gain)}.`,
-      `${BS_KIND[x.combo] || ""}, picked ${dayName(x.date)}. ${s.s}${s.pnl != null ? ` Now ${rup(s.pnl)}.` : ""}${x.due ? ` Results due ${dayName(x.due)}.` : ""}${dup ? ` Also picked ${dayName(dup.date)}, hold only one.` : ""}`];
+    const notes = [`Buy ${px(x.e[0])}${hit(0) ? " (filled)" : ""} and ${px(x.e[1])}${hit(1) ? " (filled)" : ""}, stop ${px(x.sl)}, target ${px(s.target)}${s.pnl != null ? ` · Now ${rup(s.pnl)} on ₹1 lakh` : ""}${x.due ? ` · Results due ${dayName(x.due)}` : ""}${dup ? ` · Also picked ${dayName(dup.date)}, hold only one` : ""}`];
     out.push({ part: "Setups", sym: x.sym, name: short(x.name), close: x.last, tag: s.k === "run" ? "Running" : s.t, dir: 1, notes, best: { x, target: s.target, fills: [0, 1].map(k => !!hit(k)) } }) });
+  // the newest headline of the last two days that names the company, for the charts that have none yet
+  const from = new Date(Date.parse(R.as_of) - 864e5).toISOString().slice(0, 10), dull = /share price|stock price|52[- ]week|stocks? to (buy|watch)|top picks|best .*stocks|fundamental check|technical|price target today|live updates|\bvs\b|moving average|DMA|stocks? (in focus|that)|among|check (out|here)|F&O|option|\bhost|analyst meet|schedule/i;
+  for (const x of out.filter(x => !x.links)) {
+    let w; try { w = await getJSON("data/news/" + x.sym.replace(/&/g, "_") + ".json") } catch (e) { continue }
+    const full = short(x.name).toLowerCase(), one = full.split(/[ ,]/)[0], names = [x.sym.toLowerCase(), full, full.split(" ").slice(0, 2).join(" ")];
+    const ok = l => l.d.slice(0, 10) >= from && safeUrl(l.url) && !dull.test(l.t) && (names.some(n => l.t.toLowerCase().includes(n)) || (one.length > 5 && !/^(indian?|bharat|national|global|godrej|aditya|reliance|hindustan)$/.test(one) && l.t.toLowerCase().includes(one)));
+    const l = w.items.filter(ok).sort((a, b) => (a.theme === "Other") - (b.theme === "Other") || (a.d < b.d ? 1 : -1))[0]; if (l) x.links = [l];
+  }
   const levels = LV.levels.map(l => ({ n: l.n, name: l.name, per: l.all[0] ? l.all[1] / l.all[0] : 0, trades: l.all[0], steps: (l.steps || []).map(s => Array.isArray(s) ? s[0] : s.name) }));
   return { as_of: R.as_of, day: dayName(R.as_of), total: { Ranges: seen.size }, out, levels, version: B.rules.version,
     picks: S0.map(({ x, s }) => ({ sym: x.sym, date: dayName(x.date), t: s.t, pnl: s.pnl ?? null })) };
@@ -84,7 +92,7 @@ function html(P, shots) {
   const index = `<section class="ix"><h1>${esc(P.day)} ${P.as_of.slice(0, 4)}</h1>${parts.map(k => { const L = P.out.map((x, i) => ({ x, i })).filter(q => q.x.part === k), all = P.total[k]; return `<h2>${k} <small>${all > L.length ? `${L.length} of ${all}` : L.length}</small></h2><div class="ch">${L.map(({ x, i }) => `<a href="#p${i}"><b>${esc(x.sym)}</b> <span style="color:${col(x.dir)}">${esc(x.tag)}</span></a>`).join("") || "<span>None today</span>"}</div>` }).join("")}
     <p class="k">R, S and 5m: zones. SH, SL: swing levels. Blue bands: ranges, carried on to the right when extended. Dotted lines: pivots. Research only, not advice.</p></section>`;
   const vs = P.levels.map(l => l.per), lo = Math.min(0, ...vs), hi = Math.max(0, ...vs), W = 1000, n = P.levels.length, bw = Math.min(150, W / n * 0.5), Y = v => 40 + (hi - v) / ((hi - lo) || 1) * 210;
-  const evo = `<section class="ix"><h1>Your trade logic, level by level</h1><svg viewBox="0 0 ${W} ${320 + 17 * Math.min(6, Math.max(...P.levels.map(l => l.steps.length)))}">${P.levels.map((l, i) => { const x = W / n * (i + .5), a = Y(Math.max(0, l.per)), b = Y(Math.min(0, l.per)), c = col(l.per);
+  const evo = `<section class="ix"><h1>Trade logic, level by level</h1><svg viewBox="0 0 ${W} ${320 + 17 * Math.min(6, Math.max(...P.levels.map(l => l.steps.length)))}">${P.levels.map((l, i) => { const x = W / n * (i + .5), a = Y(Math.max(0, l.per)), b = Y(Math.min(0, l.per)), c = col(l.per);
     return `<rect x="${x - bw / 2}" y="${a}" width="${bw}" height="${Math.max(2, b - a)}" rx="4" fill="${c}"/><text x="${x}" y="${l.per < 0 ? b + 20 : a - 9}" fill="${c}" font-weight="700">${rup(l.per)}</text><text x="${x}" y="310" font-weight="600">${l.n}. ${esc(l.name)}</text>${l.steps.slice(0, 6).map((t, k) => `<text class="s" x="${x}" y="${330 + k * 17}">${esc(t)}</text>`).join("")}` }).join("")}<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#9aa5b5"/></svg>
     <p class="k">Average per ₹1 lakh trade since 2016, after costs. Rules were chosen after seeing this history.</p><h2>Every pick so far</h2><div class="ch">${P.picks.map(q => `<span><b>${esc(q.sym)}</b> ${esc(q.date)} · ${esc(q.t)}${q.pnl == null ? "" : ` <b style="color:${col(q.pnl)}">${rup(q.pnl)}</b>`}</span>`).join("")}</div></section>`;
   return `<!doctype html><meta charset="utf-8"><title>Trade setups ${P.as_of}</title><style>@page{size:A4 landscape;margin:0}*{box-sizing:border-box}body{margin:0;font:14px/1.4 "IBM Plex Sans",Arial,sans-serif;color:#131b2b}
@@ -109,7 +117,8 @@ function html(P, shots) {
       return r.abort() });
     await page.goto("http://report.local/#method", { waitUntil: "load", timeout: 60000 });
     await page.evaluate(() => document.fonts.ready.then(() => 0));
-    const P = await page.evaluate(plan, MAX), shots = [], bare = [];
+    const P = await page.evaluate(plan, MAX); P.out.forEach(x => { if (DROP.includes(x.sym) && x.part !== "Surprises") delete x.links });
+    const shots = [], bare = [];
     for (const x of P.out) {
       const d = await page.evaluate(draw, x); if (!d.zones && !d.swings) bare.push(x.sym); if (d.bars !== P.as_of) errs.push(`${x.sym} ends on ${d.bars}`);
       shots.push("data:image/jpeg;base64," + (await page.locator("#rp").screenshot({ type: "jpeg", quality: 82 })).toString("base64"));
@@ -119,6 +128,6 @@ function html(P, shots) {
     fs.mkdirSync(path.dirname(path.resolve(OUT)), { recursive: true });
     await pdf.pdf({ path: OUT, preferCSSPageSize: true, printBackground: true });
     const syms = k => P.out.filter(x => x.part === k).map(x => `${x.sym} (${x.tag})`);
-    console.log(JSON.stringify({ as_of: P.as_of, pages: P.out.length + 2, mb: +(fs.statSync(OUT).size / 1e6).toFixed(1), ranges: syms("Ranges"), ranges_all: P.total.Ranges, surprises: syms("Surprises"), setups: syms("Setups"), no_levels: bare }));
+    console.log(JSON.stringify({ as_of: P.as_of, pages: P.out.length + 2, mb: +(fs.statSync(OUT).size / 1e6).toFixed(1), ranges: syms("Ranges"), ranges_all: P.total.Ranges, surprises: syms("Surprises"), setups: syms("Setups"), news: P.out.filter((x, i, a) => x.links && x.links[0] && a.findIndex(y => y.sym === x.sym) === i).map(x => ({ part: x.part, sym: x.sym, tag: x.tag, t: x.links[0].t, src: x.links[0].src, url: x.links[0].url })), no_levels: bare }));
   } finally { await br.close() }
 })().catch(e => { console.error(e); process.exit(1) });
