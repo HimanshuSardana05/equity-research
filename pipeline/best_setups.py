@@ -32,9 +32,10 @@ def arrays(sym):
     return d.index, o, np.maximum.reduce([o, h, c]), np.minimum.reduce([o, l, c]), c, v
 
 
-def strength(syms):
-    """Each stock's return from 12 months to 1 month ago, ranked against the others (0 to 1), by day."""
-    p = pd.DataFrame({s: d["close"][d.volume > 0].tail(420) for s in syms if len(d := load_prices(s))}).sort_index()
+def rank_table(syms, last=420):
+    """Each stock's return from 12 months to 1 month ago, ranked against the others (0 to 1), by day. last=None: all history."""
+    get = lambda s: (lambda d: d["close"][d.volume > 0].tail(last or len(d)) if len(d) else None)(load_prices(s))  # noqa: E731
+    p = pd.DataFrame({s: d for s in syms if (d := get(s)) is not None}).sort_index()
     p = p[p.notna().sum(axis=1) > min(100, len(syms) / 2)]
     return (p.shift(21) / p.shift(252) - 1).rank(axis=1, pct=True)
 
@@ -71,7 +72,7 @@ def stock(a):
 def find(syms, since, rules=None, rank=None):
     """All picks since a day, newest first."""
     r = rules or read_json(RULES)
-    rank = strength(syms) if rank is None else rank
+    rank = rank_table(syms) if rank is None else rank
     with ProcessPoolExecutor(os.cpu_count()) as ex:
         found = [x for q in ex.map(stock, [(s, since, r) for s in syms], chunksize=8) for x in q]
     out = []
@@ -123,7 +124,7 @@ def results_due(after):
 
 def build(uni):
     r, syms = read_json(RULES), [u["symbol"] for u in uni]
-    rank = strength(syms)
+    rank = rank_table(syms)
     days = [f"{d:%Y-%m-%d}" for d in rank.index]
     log = update_log(read_json(LOG) or {}, r, days, lambda since: find(syms, since, r, rank))
     write_json(LOG, log, compact=False)
