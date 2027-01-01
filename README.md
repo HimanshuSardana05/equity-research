@@ -74,3 +74,10 @@ Valuation assumptions (risk-free rate, equity risk premium, terminal growth, Cof
 3. **Damodaran-style valuation**: reverse DCF (the growth the price implies), a two-stage FCFE value range, and relative value against the company's own history and a quality-adjusted sector regression.
 
 The verdict blends the three valuation signals and lists the reasons behind it.
+
+## Daily PDF
+
+`node report/daily_pdf.js out.pdf --date YYYY-MM-DD` makes the PDF that is emailed after market close: Ranges, Surprises and
+Best setups, one big chart a page with short notes under it, then the levels of the trade logic. It opens the published `site`
+branch and uses the site's own drawing code and data, so changes to levels, ranges or the trade logic show up without changing it.
+Exit code 3 means the site has no prices for that day (holiday, or the update has not finished). It needs Playwright with Chromium.
