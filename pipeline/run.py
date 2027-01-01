@@ -141,6 +141,11 @@ def main():
         print("best setups:", build_best(uni), flush=True)
     except Exception as e:
         print("best setups failed:", repr(e), flush=True)
+    try:  # every level of the trade logic (config/trade_levels.json) on the whole history
+        from levels_backtest import build as build_levels
+        print("levels:", build_levels(uni), flush=True)
+    except Exception as e:
+        print("levels failed:", repr(e), flush=True)
     try:  # what unusual candles did at a level, and the possible reasons (needs the company files from build_all)
         from reasons import build as build_reasons
         minutes = {"daily": 8, "full": 10, "weekly": 5}.get(a.mode, 0)  # for searching headlines of older candles

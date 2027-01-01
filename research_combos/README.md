@@ -35,3 +35,9 @@ Best setups is a page of the research site, not of this one: `pipeline/best_setu
 rebuilds the site, so Best setups follows at once. Then update the charts page (Trade logic text, plans.json). A rule of a new kind
 also needs code in best_setups.py, viewBest in app/page.html and `rule` in page/index.html. page/plan.js and app/assets/plan.js
 must stay the same file; tests/test_best_setups.py checks both copies. New setups view: `market.py`, `live.py`, `live_odds.js`.
+
+Levels (`#levels` in the site, "Backtest" beside Best setups): every version of the logic on the same past cases, in rupees. When the logic
+changes, add a level to `config/trade_levels.json` (n = version, date = made_live, steps = what changed, in order) in the same change as
+best_setups.json; a test fails otherwise. Move ideas that were tested and dropped into `tried`. `pipeline/levels_backtest.py` runs it in
+every site build. The history to 30 Nov 2026 is frozen in data/backtest/cases.json.gz; rebuild it with `python pipeline/level_cases.py`
+(about a minute) if pipeline/combos.py changes. A new kind of rule needs code in pipeline/levels_backtest.js (side or trade).

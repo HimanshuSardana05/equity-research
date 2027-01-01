@@ -276,8 +276,9 @@ body.feed-on main{padding:0;max-width:1000px}body.feed-on footer,body.feed-on .h
 <main class="wrap" id="view"><div class="empty">Loading Nifty 500 data…</div></main>
 <footer class="wrap">Research tool for personal use. It is not investment advice. Data: NSE public archives and RSS feeds, Yahoo Finance, and your own Screener.in exports. Figures can be wrong or late; check filings before acting.</footer>
 
-<script src="assets/nav.js?v=3"></script>
+<script src="assets/nav.js?v=4"></script>
 <script src="assets/plan.js?v=1"></script>
+<script src="assets/levels.js?v=1"></script>
 <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
 "use strict";
@@ -426,6 +427,7 @@ function routeView(h){
   if(h==="charts")return viewCharts();
   if(h==="today")return viewToday();
   if(h==="best")return viewBest();
+  if(h==="levels")return HisLevels.view();
   if(h==="setups")return viewSetups();
   if(h==="surprises")return viewSurprises();
   if(h==="ranges")return viewRanges();
@@ -1806,7 +1808,7 @@ async function viewBest(){
      <label class="row between">₹ for each trade <input id="bs-a" type="number" inputmode="numeric" min="1000" step="10000" value="${M.amt}" style="width:120px"></label>
      <p id="bs-n" style="margin:0"></p><div id="bs-r"></div>
      <details><summary style="cursor:pointer;font-weight:600">The rules, version ${R.version}</summary><ul style="padding-left:1.2em;margin:0;line-height:1.6"><li>Buy only, in the strongest ${Math.round((1-R.rank_min)*100)}% of the Nifty 500, by the return from 12 months ago to 1 month ago.</li><li>Price reaches a place where two chart markings meet. Breakouts are skipped.</li><li>The daily range has not grown more than ${Math.round((R.range_max-1)*100)}% over the 60 days before, and at least ₹${R.turnover_min_cr} crore trades in a day.</li><li>Half at the last close and half ${R.second_entry} of a daily range lower, with limit orders for ${R.order_days} sessions.</li><li>Stop ${R.stop} daily ranges below the average entry. Sell all at ${R.t2} times the risk, or after ${R.hold_days} sessions.</li></ul>
-    <p class="note" style="margin:10px 0 0">In ${R.past.cases} past cases these rules made about ${Math.round(R.past.avg_r*100)}% of the amount risked per trade, after live-market costs, and were positive in ${R.past.good_years} of ${R.past.years} years. They were chosen after seeing that history, so they are not proven. Research only, not advice.</p></details><p class="note" style="margin:0">Picked by your trade logic from the Long or short charts page. Prices to ${esc(dayName(D.as_of))}.</p>`});
+    <p class="note" style="margin:10px 0 0">In ${R.past.cases} past cases these rules made about ${Math.round(R.past.avg_r*100)}% of the amount risked per trade, after live-market costs, and were positive in ${R.past.good_years} of ${R.past.years} years. They were chosen after seeing that history, so they are not proven. Research only, not advice.</p></details><a href="#levels" style="font-weight:600">Backtest of every level of the logic</a><p class="note" style="margin:0">Picked by your trade logic from the Long or short charts page. Prices to ${esc(dayName(D.as_of))}.</p>`});
   const draw=()=>{const A=D.picks.map(x=>({x,s:bestState(x,R,M.amt)})),of=k=>A.filter(({s})=>k==="all"||(k==="open"?s.k==="new"||s.k==="part":k==="run"?s.k==="run":s.k==="done"||s.k==="off")),L=of(M.show),nOpen=of("open").length,nRun=of("run").length;
     $("#bs-n").innerHTML=`<b>${nOpen}</b> can still be entered and <b>${nRun}</b> ${nRun===1?"is":"are"} already running.`;
     const G=A.filter(({s})=>s.pnl!=null),lv=G.filter(({x})=>x.live),sum=l=>l.reduce((a,{s})=>a+s.pnl,0),line=(t,l)=>`<p style="margin:0 0 8px"><b>${t}:</b> ${l.length?`${l.length} filled, ${l.filter(({s})=>s.pnl>0).length} in profit, <b style="color:${col(sum(l))}">${m(sum(l),1)}</b> in total.`:"none has filled yet."}</p>`;
