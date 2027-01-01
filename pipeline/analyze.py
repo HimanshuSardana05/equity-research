@@ -21,6 +21,7 @@ from common import CONFIG, FUND, SITE_DATA, is_financial, now_iso, read_json, wr
 from events import is_routine, load_events
 from fundamentals import fiscal_years
 from prices import load_prices, unadjusted_split
+from range_edges import near_edges
 from levels import compute_levels_full, precompute, history_for
 from setups import find_setups, baseline, summarize, load_rules, PATTERNS
 from alerts import build_alerts
@@ -537,13 +538,17 @@ def verdict(c: dict, sec: dict, reg: dict) -> dict:
 
 
 def range_list(companies: dict, ended_within=20) -> dict:
-    """Stocks in a range or channel at the last candle, or that left one in the last ``ended_within`` candles."""
-    rows, latest = [], max((c["price"]["t"][-1] for c in companies.values() if c["price"]["t"]), default=None)
+    """Stocks in a range or channel at the last candle, or that left one in the last ``ended_within`` candles,
+    and the stocks close to an edge, extended edges of older ranges included."""
+    rows, near, latest = [], [], max((c["price"]["t"][-1] for c in companies.values() if c["price"]["t"]), default=None)
     for sym, c in companies.items():
         t = c["price"]["t"]
         if not t or t[-1] != latest:
             continue
         idx, close = {d: i for i, d in enumerate(t)}, c["price"]["c"][-1]
+        edges = near_edges(c["price"], c["levels"].get("ranges", []))
+        if edges:
+            near.append({"symbol": sym, "name": c["name"], **edges})
         for o in c["levels"].get("ranges", []):
             end = idx[o["to"]] if o["to"] else len(t) - 1
             if len(t) - 1 - end > ended_within:
@@ -556,7 +561,7 @@ def range_list(companies: dict, ended_within=20) -> dict:
             rows.append({"symbol": sym, "name": c["name"], "kind": o["kind"], "from": o["from"], "found": o["found"], "to": o["to"],
                          "out": out, "top": b[:2], "bottom": b[2:], "close": close,
                          "pos": round((price - b[2]) / (b[1] - b[2]), 3)})
-    return {"as_of": latest, "rows": rows}
+    return {"as_of": latest, "rows": rows, "near": near}
 
 
 def build_all(universe: list[dict]):
