@@ -7,7 +7,7 @@
   "ret": 0.0787,
   "market": 0.0,
   "z": 4.4905,
-  "volx": 27.53,
+  "volx": 27.5597,
   "close": 29.33,
   "state": "traded",
   "type": "results",
@@ -44,7 +44,7 @@
     "t": "Bharat Coking Coal Reports 11.3% Rise in December 2026 Raw Coal Output to 3.66 MT",
     "src": "Sahi",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWmRPSUdMYnJkd044RU9rcVd6VUdQWHlCVHRBcHM3d3dfTTRKclZfUjdrV0pxaU92Y29Tb01ZNTBPV2FobFdNR3dKZnh3NC1SWUpEUUxERGJZaHJYTmxzX05vX1VxaF9DOF9DVkJzU3JTMm5yMi1veWpscU1PX3lMbl9yVVQ1cmZOd0hGaFVraWlFZEJMSnVCQ2hHeEN1YkhsUGxnREx5eGJyUQ?oc=5",
-    "at": "2027-01-01T13:31"
+    "at": "2027-01-01T14:11"
    }
   ]
  },
@@ -56,18 +56,18 @@
   "ret": -0.073,
   "market": 0.0,
   "z": -4.3024,
-  "volx": 6.6088,
+  "volx": 6.6107,
   "close": 430.15,
   "state": "traded",
   "type": "other",
-  "score": 73,
+  "score": 74,
   "parts": {
    "price": 33,
    "volume": 18,
-   "buzz": 17,
+   "buzz": 18,
    "event": 5
   },
-  "news_n": 8,
+  "news_n": 9,
   "news_usual": 1.4,
   "record": "biggest one-day fall since 6 Nov 2025",
   "links": [
@@ -84,16 +84,16 @@
     "at": "2027-01-01T15:13"
    },
    {
+    "t": "Delhivery share price falls 5% as Kotak warns on Meesho insourcing; Shadowfax cut to Reduce",
+    "src": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMFJGRlFEN1BwQ2tIY29ScUdPWW4zOEV1ZkJRb2FFeW8zSS1POG92NUF0clhUaUx2V2wwQkVEd01yWVh5ZHI0b3FSYXdHUWlNX25LUXR3U09BUVc1TDZjcldGX0dLZGFKZGU2SEtJdjdnX0QwelZ6MmZtbEZTdGQwcHlSTndoX0ZjTjc3WTI2b3hpeTZhSUY0NzBGdjVFV2JFcU1fTVJOTVlJWGxZNmd1VkF2YkhXTE0taFRERl9aQ0hxdmh1UFVYVm9QTW90M01scXBETDR5VHNEREVqNUQxcUMtai1fYnhQQlg4?oc=5",
+    "at": "2027-01-01T14:34"
+   },
+   {
     "t": "Delhivery Shares Fall Over 6% to Day’s Low of Rs 438",
     "src": "Equitypandit",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTdqSThwQUlYY0FRYjBPUGZDMTVpNm42UTBfSlc4SEY0c21wLUZzeUxIZGJXXzRJUmxmN1gwUXBRdk5VTWkzd0pDTTNDblhyTmRIYVdGbE1lT3ZaLVdlZ0M1QXV5ZXNFOTRBNlBab1NPSVVTQk9JYnhGbm1SX3J2MTRsM3libWs?oc=5",
     "at": "2027-01-01T11:42"
-   },
-   {
-    "t": "Delhivery share price falls 5% as Kotak warns on Meesho insourcing; Shadowfax cut to Reduce",
-    "src": "Business Upturn",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMFJGRlFEN1BwQ2tIY29ScUdPWW4zOEV1ZkJRb2FFeW8zSS1POG92NUF0clhUaUx2V2wwQkVEd01yWVh5ZHI0b3FSYXdHUWlNX25LUXR3U09BUVc1TDZjcldGX0dLZGFKZGU2SEtJdjdnX0QwelZ6MmZtbEZTdGQwcHlSTndoX0ZjTjc3WTI2b3hpeTZhSUY0NzBGdjVFV2JFcU1fTVJOTVlJWGxZNmd1VkF2YkhXTE0taFRERl9aQ0hxdmh1UFVYVm9QTW90M01scXBETDR5VHNEREVqNUQxcUMtai1fYnhQQlg4?oc=5",
-    "at": "2027-01-01T11:18"
    }
   ]
  },
@@ -105,7 +105,7 @@
   "ret": 0.0939,
   "market": 0.0,
   "z": 3.3774,
-  "volx": 16.9889,
+  "volx": 16.9906,
   "close": 1681.1,
   "state": "traded",
   "type": "deal",
@@ -142,27 +142,21 @@
   "ret": 0.0425,
   "market": 0.0,
   "z": 2.8277,
-  "volx": 3.6155,
+  "volx": 3.6156,
   "close": 8846.0,
   "state": "traded",
-  "type": "results",
-  "score": 54,
+  "type": "rating",
+  "score": 61,
   "parts": {
    "price": 18,
    "volume": 12,
-   "buzz": 12,
-   "event": 11
+   "buzz": 20,
+   "event": 10
   },
-  "news_n": 14,
-  "news_usual": 4.0,
+  "news_n": 27,
+  "news_usual": 2.4,
   "record": "",
   "links": [
-   {
-    "t": "Eicher Motors shares rise 5% to hit record high on Royal Enfield's best ever monthly sales",
-    "src": "Business Today",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOGFtMXU4emxfSFpzMXRvcDR4ME5RdkN0azFFb0RrNHJobnZieVltYnYzSHlXdndSSkU0WnNxMFNGeFRKM3lPUWhFdGdVaUxISjZtOU1waU9iT3lCN0hoZ2gxYXpEaUxfNDFkSVVISFdPNGd1LWtaQXR3enJJYlpkc1B3b3l4czVPNGI3RXoxeUg2Nzl3WWFhTFh6VjMwcTNFSm9BUjJLdHhkaHQzTm9pbnpXZUhvNElVZEJmdmx4eHA5LVFTVjdKSXl2RWJtZU5kZkM2SHc3SUxTemJzSnFLd1ZPNTdfRFk0Y29VeC1KQjZmcXVLVVk3Y9IB_gFBVV95cUxOdktNVDl0WXYyNXA5V0VHV0swNjVET2JNUXJLaXcyY1hXODVkUlNQZVdkT19TN21wdG9KU05LaWYxeWVMeWwxLUZXcGFvSmt5OUtGQ0FUOWQ4WDR6bDdpT0N5WENiaUtRaEFyRFpMdkZMNmU3b1lYUUdlaEdHWkZTSlljSW5LUmFxZGxFRWNWSkU5aXhkRjIyRXNYME9zUEhweW1XdFBUR3k5Yzg4aG9WcDYzZ0xDTWN1RHlvbFJidmZKZ0pIY3ZrRUJ5ZTMwanlOMk0zWkwxczhRaWdQR2N6NGpGNHUzTTU0NEphRzdDNFBTd0YzOFZ4SGVqb2dCUQ?oc=5",
-    "at": "2027-01-01T13:46"
-   },
    {
     "t": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
     "src": "Moneycontrol.com",
@@ -170,16 +164,22 @@
     "at": "2027-01-01T12:26"
    },
    {
+    "t": "Eicher Motors shares rise 5% to hit record high on Royal Enfield's best ever monthly sales",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOGFtMXU4emxfSFpzMXRvcDR4ME5RdkN0azFFb0RrNHJobnZieVltYnYzSHlXdndSSkU0WnNxMFNGeFRKM3lPUWhFdGdVaUxISjZtOU1waU9iT3lCN0hoZ2gxYXpEaUxfNDFkSVVISFdPNGd1LWtaQXR3enJJYlpkc1B3b3l4czVPNGI3RXoxeUg2Nzl3WWFhTFh6VjMwcTNFSm9BUjJLdHhkaHQzTm9pbnpXZUhvNElVZEJmdmx4eHA5LVFTVjdKSXl2RWJtZU5kZkM2SHc3SUxTemJzSnFLd1ZPNTdfRFk0Y29VeC1KQjZmcXVLVVk3Y9IB_gFBVV95cUxOdktNVDl0WXYyNXA5V0VHV0swNjVET2JNUXJLaXcyY1hXODVkUlNQZVdkT19TN21wdG9KU05LaWYxeWVMeWwxLUZXcGFvSmt5OUtGQ0FUOWQ4WDR6bDdpT0N5WENiaUtRaEFyRFpMdkZMNmU3b1lYUUdlaEdHWkZTSlljSW5LUmFxZGxFRWNWSkU5aXhkRjIyRXNYME9zUEhweW1XdFBUR3k5Yzg4aG9WcDYzZ0xDTWN1RHlvbFJidmZKZ0pIY3ZrRUJ5ZTMwanlOMk0zWkwxczhRaWdQR2N6NGpGNHUzTTU0NEphRzdDNFBTd0YzOFZ4SGVqb2dCUQ?oc=5",
+    "at": "2027-01-01T13:46"
+   },
+   {
+    "t": "Eicher Motors shares gain 5% as Kotak retains 'Add' rating, raises fair value",
+    "src": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUk2MTJNbkN1elg1LXF3bU5NdXVYcDJUZVduX3ByTEJnUktpdXJ0UENQYjdJN0UtQkxDaWplSUhqTFc1cElQSW1MdHIyRFUxaDBodXVheENlTmZLa3BTT0N0TkNsTUg5elNzbHp2bE9LSHMyaV9OZ0ZucFZreEFUWlZCMW81b2hkcUVjSzhMeUZJbmJoSWdDQ1hGSDlidHpQOUQxM0ViOWdZM2lLcF9YcTViZldTY19CYVZOSl9zRFFtSnE4dzV2aE0ydzlyRUlZQ3BldmtlVTLSAd4BQVVfeXFMT1BmM1dpYzNiMkdwbVBkckxCci1FUmE3eTRkWUpfbFQtYUQxeWVwM0xhQlJvWTF1UmtNUnJwNDMyNVdmd18xT1RnaUV5LXVfNVh6UldLZ25PMDczR3g5VlEyb2U4eFp0Z3E4c25GeHVEeDNEMFYzaGQyRmNQSVA2Z084a1ZUU3dENV9lTFh5TW8wNVYzOWJhTkJtTVd2Q0N2OTJVX3dHdUN2cm83VjJsNEh5eG1tQlQ3N2lkQ0RFMG9xUzNvczRObWtjaTVnVUJjZVdNYm1ScGoxeWlFdHZ3?oc=5",
+    "at": "2027-01-01T16:22"
+   },
+   {
     "t": "Eicher Motors shares climb 4% as motorcycle sales jump 46%, international business grows 24% YoY",
     "src": "The Economic Times",
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd09JRFVNS3J2MkxDSE8xcm02cG1TZVo2NjAwR0dJT2oxeWt4TVM0MFBrd1UzM0tZR19RUkVDVUVsdVpiME1OZTRvUjRRa0FUdU1udEtEYm8tOGNHM0Z0R2h1NmFEZGZUU2RmbGJ0cjZ1OFE2X09JMDdtOTBoYWNoT2RNdXc2Y0Rpc0x0b2o5YW9XNUlqR3B6ZE9jdndIUzVzME9VM2Nuci1oWTc4QWNBNlVVUHBEWFVUNndEckNwd1BEYmc1ME1nZkdid1hwS01xeXFEN244VnlqRTRKRHkyZXRMbGRzZ3BmTGpabUlJZ29mUmFzRnNScU1B0gH_AUFVX3lxTE1iU1FjaUl0MjhyY0EtbzNRZFJoSnMtaGNoLThTVzdvVC1TVDcwQUhOMldtUU1lcnlQNGRKNWFYVDVmeEIzbVRpR0NMMl9NVjg5eWFrQk5zSVdBcTNvWC1Dc0ZfLTk1Y1MwTVVvNFFiY3BoZ2xvUTZfM09oaXMwWW5wZFp3TFNkN2FYZ1NfbE5nUktFVms5Vmp4MEh3UmtCeHM4MTEyTHYtUGo1VEE0QTM5bFdlOHplSTNVbUwzS3dEVG1GT0RIV3Q3bG5Ea21ZZXpFenVDZVJFbjlEQ21JZG4yclFSb2N1anZCZnFQZ1N4azhuZzh6NmlxOVVMdGNyZw?oc=5",
     "at": "2027-01-01T13:28"
-   },
-   {
-    "t": "Large-Cap Segment Sees Mixed Performance as Eicher Motors Leads Gains",
-    "src": "MarketsMojo",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMEY3MGs5NkpQOUJERmJOd0txeUM0TzNoM21sc2pZMV9LR0M1RmViTWlGOTQyRUdIRzNYQVpBXzZfelZpZVowSkpwaGV5NlBIbG1RZzhHZTRVazBaODVaSmZoaDBDQlk2Tm1VcGhqNjhEU3JwTnhXU20wQmtFWHp3SlBwSzJjVlQ3QTZ3eWxudXNfaVUtUWU0MUd1amd5TmhuamFHVHoxdjRIMjg0ODlsVEJkZHBPRnVYN0RhOHpTV2tRTUd2Qmtz?oc=5",
-    "at": "2027-01-01T13:00"
    }
   ]
  },
@@ -202,7 +202,7 @@
    "buzz": 20,
    "event": 5
   },
-  "news_n": 7,
+  "news_n": 8,
   "news_usual": 0.6,
   "record": "biggest one-day gain since 19 Mar 2025",
   "links": [
@@ -300,8 +300,8 @@
    "buzz": 20,
    "event": 15
   },
-  "news_n": 15,
-  "news_usual": 0.5,
+  "news_n": 16,
+  "news_usual": 0.6,
   "record": "biggest one-day gain since 4 Aug 2026",
   "links": [
    {
@@ -349,7 +349,7 @@
    "buzz": 20,
    "event": 17
   },
-  "news_n": 41,
+  "news_n": 40,
   "news_usual": 0.5,
   "record": "",
   "links": [
@@ -452,15 +452,15 @@
   "close": 11590.0,
   "state": "traded",
   "type": "raid",
-  "score": 56,
+  "score": 57,
   "parts": {
    "price": 17,
    "volume": 5,
-   "buzz": 15,
+   "buzz": 16,
    "event": 18
   },
   "news_n": 9,
-  "news_usual": 1.9,
+  "news_usual": 1.7,
   "record": "biggest one-day fall since 23 Mar 2026",
   "links": [
    {
@@ -513,15 +513,15 @@
   "close": 228.45,
   "state": "traded",
   "type": "capital",
-  "score": 87,
+  "score": 86,
   "parts": {
    "price": 40,
    "volume": 20,
-   "buzz": 15,
+   "buzz": 14,
    "event": 12
   },
   "news_n": 13,
-  "news_usual": 2.8,
+  "news_usual": 2.9,
   "record": "biggest one-day fall since 27 Jan 2020",
   "links": [
    {
@@ -569,7 +569,7 @@
    "buzz": 20,
    "event": 5
   },
-  "news_n": 7,
+  "news_n": 5,
   "news_usual": 0.5,
   "record": "biggest one-day fall in its price history",
   "links": [
@@ -578,12 +578,6 @@
     "src": "Mathrubhumi English",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUzVwbEROYnBVTG5BM1V4OXB4MldLeXlVY0tJdjdFb0U2Z2V3YmRnaGY3N1M5N1dSNlo2amo2ay1SNW04SnV6aXlmSkl2bkd6MkdaVnRtZWNXMGdMMzZMSVpjcEZDTXFSODJSalFweExEWUFvbGxkZUVDRE5wT0ZkTFpyZE4wbVY1QmNSaG9nZ05FcUx5dlNhM2xUU2YxS0hHb0wzdzNUV29MbUNGS2xhdjlQWFdBQy1yZUJEWHlXbVBhSTTSAcgBQVVfeXFMUDgtMTFuNEM0RV9xRk5BS3cxWDEtQU1fRW04YkJxZ1pMRC0xOWc4Z2N0NkZoOF9zMzFxdFJsVUlyRktkZmpxa196OGJBV09HaVVOU3NEbjN0UGZOdFpkbU5MT1U2OWJJOUJjUmlheXVGRlVDRWQyeVpGcGdidFJkVVZ5R3lLRGNYMld5SHV4MmExRy1sU09MQ0hydjJxWGZZQURzS1EtdUExTVhCVlAyY2J3cWVSdjlVT2tfeFJ6UGtHS2pmWHQ4QXE?oc=5",
     "at": "2026-12-30T15:41"
-   },
-   {
-    "t": "Cupid Shares Crash 28% as F&O Debut Triggers Heavy Selling",
-    "src": "Equitypandit",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFdGd3MxcWVWWkNueGtXRWdKcm5xRFhlTUYzQjd5NVVJMlpxLVVVaWc5V2JFTGhocExLZ2Y1OFV5T0ZEMHpnVDh6eUR4Zks4cEVPQ3JpcmJQX2Z0SThtcmJxV2dlcVVzNHV1em5ISDVMejIxNXNXUGhfcUxXOFh0NWZJNkNjWjExNlF3ck9Pcw?oc=5",
-    "at": "2026-12-30T14:17"
    },
    {
     "t": "Cupid Share Price Falls 20% on NSE F&O Debut; Why Are Shares Tanking Today?",
@@ -596,6 +590,12 @@
     "src": "Business Standard",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnNjZ2hpRnpzRndiQXFrZ19MYnctUWdvc1JXbzVJTUxhbm9GUEdxRjJMaHZ6NkpDbkhrRUY4ekFXM3Jnc1FVZ05sM0FLNmp2b2lSN2JWLW5YeVhkandlNU9ReVJmMUdMSlozV0ltTWJWS3FWY1J3UXBsUFlrSHlzeWpudnRUNkJRbDMxUHhjbndETndqbTUxaWdEV1UyVWg1cGc2SjA4OFJzcmpfM1JpZWlSZlZ2azAxZkowa3V3eXlJOUctbEppOWFMN03SAdIBQVVfeXFMUE1tclRYZGJtcVVhWFRBTHdBU0laTFJmbi1zdGpqQUptZmRUdm9kaENRRjItNDJJZ0tNNldlQjJNSV9lajNuY2VFUkFVVTdvVGtuUV9NVG1JVUswVnRRVGRkaFRHZFNXVVN1VmJDUGFKVGEteHdrbHBUeWpqbERKdThDVE1uWUZXYmpzRk85SDRTWnI5YThzZTdKTDdrMVh2LXE3dGIxbkhBR0g5RTU2QXUwWHcxVVEtajFDSm1BWkQ2N0hjX1YyNmhDOU01N1lNNDl3?oc=5",
     "at": "2026-12-30T22:51"
+   },
+   {
+    "t": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTFR0TEl5QlFMSjF2RFVTOFVtblliUHBzUk1SSmQwR2tTSGV4eGluV081eWl5VGZYNk1oYTJUVzJ2Y05IWEF6d2hkMHN5RDRpUTEyWmtFU2N4WW1oOU83cUZubzFXTFhpR3NzMzA4NU9iOW9YUmRHU1hKM29GbGlpOVVxTlJNMWx1TzNLdm9rcUpzcW1LNDhycVVUclNWRTRacl84dHlCV3J6MzExMEhBbklGTy1FQ1R6X2RkdmFLTmZIMWx2NXB0cG9pN0l6c3pzazZibUlzb09RbUNCM0xoaWYtRWhPdHQ5YmtIcGNWZmtQMmVvR2hEVzR4dk5kcHJTLXZVRmh3MmJnWXgw0gGSAkFVX3lxTFBwWWwzVUtqbVJmUWVuMFJXaFpsclNmc2MxdGxkQVdmd2Jxdm5nb21nN3owdGllUnN3WVVHM25reThKZDNHclFzWjV1SzdfOXRKWEFTRFhubXJtendBbWJZbzB1UkZXcU03eE0tOTRSWFVtZTB1aXQxeUtvZlByRzRjNkNCLUR5aDFCMHVfaF8wZlI4SzY4VjNQVVdpTEVxYXlYbm9mNmZWOFFKYy1HZkZaMHkwME5vVjd3TTRSZkhzZkZxQ1RXRE8xREFqcVdLRC1WTEVoUEFOMzhjVk9OWkhhMGs2dmNtbzhSZ2pjUThjSXJUMnBWdFlHYXZ3em80a2RuV3NXWXRGN25YM2JENWRkaEE?oc=5",
+    "at": "2026-12-30T17:45"
    }
   ]
  },
@@ -991,7 +991,7 @@
   "close": 153.96,
   "state": "traded",
   "type": "other",
-  "score": 60,
+  "score": 61,
   "parts": {
    "price": 20,
    "volume": 20,
@@ -999,7 +999,7 @@
    "event": 5
   },
   "news_n": 8,
-  "news_usual": 1.7,
+  "news_usual": 1.6,
   "record": "",
   "links": [
    {
